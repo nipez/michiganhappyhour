@@ -579,6 +579,7 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 .bg{display:inline-block;padding:5px 14px;border-radius:20px;font-size:15px;font-weight:600}
 .badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .hh{background:linear-gradient(135deg,#EFF6FF,#F5F7FA);border-radius:12px;padding:20px;margin-bottom:20px}
+.hh-deals{margin-top:14px;padding-top:14px;border-top:1px solid #D8E2EA}
 .di{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;font-size:17px;line-height:1.5}
 .da{color:#E8614D;font-weight:700;flex-shrink:0}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 16px}
@@ -595,8 +596,12 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 .map-label{font-size:14px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin:8px 0 10px}
 @media(max-width:600px){
   .w{padding:0 16px}
-  .cd{padding:20px 18px}
-  .actions{flex-direction:column;margin-top:20px}
+  .bc{padding:10px 0;font-size:13px}
+  .cd{padding:16px 14px}
+  .hh{padding:14px;margin-bottom:14px}
+  .hh-deals{margin-top:10px;padding-top:10px}
+  .di{font-size:15px;margin-bottom:4px}
+  .actions{flex-direction:column;margin-top:16px}
   .bt{flex:1 1 auto;width:100%}
 }
 </style>
@@ -610,27 +615,20 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
     : ""
 } &rarr; ${escapeHtml(name)}</div>
 <div class="cd">
-<div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px">
+<div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px">
 <div>
-<h1 class="sf" style="font-size:clamp(28px,5vw,36px);font-weight:800;margin-bottom:6px">${escapeHtml(name)} Happy Hour</h1>
-<div style="font-size:17px;color:#6B8A9E">${escapeHtml(town)}, MI${address ? " &middot; " + escapeHtml(address) : ""}</div>
+<h1 class="sf" style="font-size:clamp(24px,5vw,36px);font-weight:800;margin-bottom:4px;line-height:1.15">${escapeHtml(name)} Happy Hour</h1>
+<div style="font-size:16px;color:#6B8A9E">${escapeHtml(town)}, MI${address ? " &middot; " + escapeHtml(address) : ""}</div>
 </div>
 <div class="badges"><span class="bg" style="background:#EFF6FF;color:#2D6A8F">${escapeHtml(category)}</span>${claimedBadge}${featuredBadge}${dogBadge}</div>
 </div>
 <div class="hh">
-<div style="font-size:14px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">Happy Hour</div>
-<div style="font-size:24px;font-weight:800;color:#E8614D">${hoursDisplay || "Hours TBD — call ahead"}</div>
-${hoursDisplay && daysText ? `<div style="font-size:16px;color:#4A6274;margin-top:4px">${escapeHtml(daysText)}</div>` : ""}
+<div style="font-size:13px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px">Happy Hour</div>
+<div style="font-size:clamp(22px,5vw,24px);font-weight:800;color:#E8614D">${hoursDisplay || "Hours TBD — call ahead"}</div>
+${hoursDisplay && daysText ? `<div style="font-size:15px;color:#4A6274;margin-top:2px">${escapeHtml(daysText)}</div>` : ""}
 ${openHoursBlock}
-</div>
-<p style="font-size:17px;color:#4A6274;line-height:1.65;margin:0 0 20px">${escapeHtml(about)}</p>
-${
-  vibe && !/midweek pour|openstreetmap|not verified|auto-discovered/i.test(vibe)
-    ? `<p style="font-size:18px;color:#4A6274;font-style:italic;line-height:1.6;margin-bottom:20px">&ldquo;${escapeHtml(vibe)}&rdquo;</p>`
-    : ""
-}
-<div style="margin-bottom:4px">
-<div style="font-size:14px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px">Deals &amp; Specials</div>
+<div class="hh-deals">
+<div style="font-size:13px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">Deals &amp; Specials</div>
 ${dealsHtml}
 ${
   showPlaceholderDeals
@@ -638,6 +636,13 @@ ${
     : ""
 }
 </div>
+</div>
+<p style="font-size:17px;color:#4A6274;line-height:1.65;margin:0 0 20px">${escapeHtml(about)}</p>
+${
+  vibe && !/midweek pour|openstreetmap|not verified|auto-discovered/i.test(vibe)
+    ? `<p style="font-size:18px;color:#4A6274;font-style:italic;line-height:1.6;margin-bottom:20px">&ldquo;${escapeHtml(vibe)}&rdquo;</p>`
+    : ""
+}
 <div class="actions">
 ${phoneBtn}
 ${websiteBtn}

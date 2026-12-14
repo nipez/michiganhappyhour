@@ -11,17 +11,17 @@ export function buildHomeSeo(count) {
   const n = Number.isFinite(count) && count > 0 ? Math.floor(count) : 1270;
   const countLabel = n.toLocaleString("en-US");
 
-  // Keep brand + near-me intent left of the pipe; count for specificity.
-  let title = `Happy Hour Near Me in MI | ${countLabel} Spots`;
+  // CTR test: day-intent + city/day framing (keep ≤60).
+  let title = "Happy Hour Near Me Today: Michigan Deals by City & Day";
   if (title.length > 60) {
-    title = `Happy Hour Near Me | ${countLabel} Michigan Spots`.slice(0, 60);
+    title = title.slice(0, 60);
   }
 
-  // Keep under ~155 chars (countLabel length varies slightly).
+  // Lead with today's deals in major metros; keep under ~155 chars.
   let desc =
-    `Today's happy hour near you — ${countLabel} MI spots with deals in Detroit, Grand Rapids, Ann Arbor, Traverse City & more. Verified hours & maps.`;
+    `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City — ${countLabel} MI spots with verified hours, specials & maps by city and day.`;
   if (desc.length > 155) {
-    desc = `Today's happy hour near you — ${countLabel} MI spots in Detroit, Grand Rapids, Ann Arbor, TC & more. Verified hours & maps.`;
+    desc = `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City — ${countLabel} MI spots with verified hours & maps.`;
   }
   if (desc.length > 155) {
     desc = desc.slice(0, 152).replace(/\s+\S*$/, "") + "…";

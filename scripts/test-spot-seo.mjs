@@ -87,8 +87,9 @@ const home = buildHomeSeo(1270);
 assert(home.title.length <= 60, `Home title length ${home.title.length}`);
 assert(home.desc.length <= 155, `Home desc length ${home.desc.length}`);
 assert(/near me/i.test(home.title), `Home near-me: ${home.title}`);
-assert(home.title.includes("1,270") || home.desc.includes("1,270"), `Home count: ${home.title} / ${home.desc}`);
-assert(/Detroit|Grand Rapids|Traverse City/i.test(home.desc), `Home cities: ${home.desc}`);
+assert(/Today/i.test(home.title), `Home today: ${home.title}`);
+assert(home.desc.includes("1,270"), `Home count: ${home.desc}`);
+assert(/Detroit/i.test(home.desc) && /Grand Rapids/i.test(home.desc) && /Ann Arbor/i.test(home.desc) && /Traverse City/i.test(home.desc), `Home cities: ${home.desc}`);
 
 console.log("OK spot + home SEO");
 console.log("  Prost :", prost.title);
