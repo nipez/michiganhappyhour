@@ -69,21 +69,27 @@ export const REGION_META = {
     emoji: "🍺",
     blurb:
       "Beer City USA happy hours deliver serious value — brewery pints, Wealthy Street cocktails, and downtown after-work deals.",
-    blog: "/blog/grand-rapids-happy-hour-guide"
+    blog: "/blog/grand-rapids-happy-hour-guide",
+    neighborhoodBlog: "/blog/grand-rapids-neighborhood-happy-hour-guide",
+    neighborhoodBlogAnchor: "Grand Rapids neighborhood guide"
   },
   "ann-arbor": {
     name: "Ann Arbor",
     emoji: "🎓",
     blurb:
       "College-town energy meets serious dining. Main Street, Kerrytown, and campus-adjacent spots with real hours and specials.",
-    blog: "/blog/ann-arbor-happy-hour-guide"
+    blog: "/blog/ann-arbor-happy-hour-guide",
+    neighborhoodBlog: "/blog/ann-arbor-neighborhood-happy-hour-guide",
+    neighborhoodBlogAnchor: "Ann Arbor neighborhood guide"
   },
   detroit: {
     name: "Detroit",
     emoji: "🏭",
     blurb:
       "From Corktown speakeasies to Midtown taprooms and Greektown taverns — real weekday hours and drink specials so you can plan after-work without guessing.",
-    blog: "/blog/detroit-happy-hour-guide"
+    blog: "/blog/detroit-happy-hour-guide",
+    neighborhoodBlog: "/blog/royal-oak-ferndale-happy-hour-guide",
+    neighborhoodBlogAnchor: "Royal Oak & Ferndale neighborhood guide"
   },
   kalamazoo: {
     name: "Kalamazoo",
@@ -348,7 +354,13 @@ export function renderRegionPage(regionId, venues, allRegionCounts = {}, sponsor
         meta.blogAnchor || `Read the ${name} happy hour guide`
       )}</a> ${escapeHtml(
         meta.blogSuffix || "for itineraries, neighborhoods, and standout deals."
-      )}
+      )}${
+        meta.neighborhoodBlog
+          ? ` Also see the <a href="${escapeAttr(meta.neighborhoodBlog)}" style="color:#E8614D;font-weight:700">${escapeHtml(
+              meta.neighborhoodBlogAnchor || "neighborhood guide"
+            )}</a>.`
+          : ""
+      }
 </div>`
     : "";
 
