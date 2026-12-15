@@ -1,8 +1,8 @@
 /**
  * Optional owner inbox alerts via Resend HTTP API.
  *
- * Silent no-op when RESEND_API_KEY, LEAD_ALERT_EMAIL, or LEAD_ALERT_FROM are unset
- * so production keeps working before secrets are configured.
+ * Graceful no-op when RESEND_API_KEY, LEAD_ALERT_EMAIL (notify inbox), or
+ * LEAD_ALERT_FROM are unset — logs a warning and never fails the user request.
  *
  * Alerts go only to LEAD_ALERT_EMAIL (never venue owners / the public).
  */
@@ -16,22 +16,38 @@ import {
 const DEFAULT_ORIGIN = "https://michiganhappyhour.com";
 
 /** Submission types that warrant an owner alert. */
-export const LEAD_ALERT_SUBMISSION_TYPES = new Set(["claim_request", "new_listing"]);
+export const LEAD_ALERT_SUBMISSION_TYPES = new Set([
+  "claim_request",
+  "new_listing",
+  "update"
+]);
+
+/** Notify / owner inbox: LEAD_ALERT_EMAIL, with NOTIFY_EMAIL as an optional alias. */
+export function leadAlertNotifyTo(env) {
+  return String(env?.LEAD_ALERT_EMAIL || env?.NOTIFY_EMAIL || "").trim();
+}
 
 export function leadAlertConfigured(env) {
-  return Boolean(
-    resendSendConfigured(env) && String(env?.LEAD_ALERT_EMAIL || "").trim()
-  );
+  return Boolean(resendSendConfigured(env) && leadAlertNotifyTo(env));
+}
+
+function logLeadAlertSkip(reason) {
+  console.warn(`[lead-alert-email] skipped: ${reason}`);
 }
 
 /**
- * Send one plain-text alert email to LEAD_ALERT_EMAIL. Never throws.
+ * Send one plain-text alert email to LEAD_ALERT_EMAIL / NOTIFY_EMAIL. Never throws.
  * @returns {Promise<{ ok: boolean, skipped?: boolean, status?: number, error?: string }>}
  */
 export async function sendLeadAlertEmail(env, { subject, text } = {}) {
-  if (!leadAlertConfigured(env)) return { ok: true, skipped: true };
+  if (!leadAlertConfigured(env)) {
+    logLeadAlertSkip(
+      "RESEND_API_KEY, LEAD_ALERT_FROM, and/or LEAD_ALERT_EMAIL (notify) unset"
+    );
+    return { ok: true, skipped: true };
+  }
   return sendResendEmail(env, {
-    to: String(env.LEAD_ALERT_EMAIL).trim(),
+    to: leadAlertNotifyTo(env),
     subject,
     text
   });
@@ -39,17 +55,22 @@ export async function sendLeadAlertEmail(env, { subject, text } = {}) {
 
 /**
  * Fire-and-forget via context.waitUntil so the user request never waits on email.
- * Safe no-op when secrets are missing or waitUntil is absent.
+ * Safe no-op when secrets are missing or waitUntil is absent (logs, never throws).
  */
 export function queueLeadAlert(context, env, alert) {
-  if (!leadAlertConfigured(env)) return;
+  if (!leadAlertConfigured(env)) {
+    logLeadAlertSkip(
+      "RESEND_API_KEY, LEAD_ALERT_FROM, and/or LEAD_ALERT_EMAIL (notify) unset"
+    );
+    return;
+  }
   if (!alert || (!alert.subject && !alert.text)) return;
 
   queueResendEmail(
     context,
     env,
     {
-      to: String(env.LEAD_ALERT_EMAIL).trim(),
+      to: leadAlertNotifyTo(env),
       subject: alert.subject,
       text: alert.text
     },
@@ -78,7 +99,9 @@ export function formatSubmissionLeadAlert(row, { id = null, origin = DEFAULT_ORI
   const place = town ? `${name} (${town})` : name;
 
   let eventLabel = "New listing submission";
-  if (type === "claim_request") {
+  if (type === "update") {
+    eventLabel = "Listing update tip";
+  } else if (type === "claim_request") {
     const cat = String(row?.category || "").toLowerCase();
     if (cat.includes("sponsor")) eventLabel = "Local sponsor inquiry / checkout started";
     else if (cat.includes("featured")) eventLabel = "Featured listing inquiry / checkout started";

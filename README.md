@@ -196,17 +196,17 @@ Optional lead alerts:
 printf '%s' 'https://hooks.zapier.com/...' | npx wrangler pages secret put LEAD_WEBHOOK_URL --project-name=nwmichhappyhour
 ```
 
-2. **Email to your inbox** (Resend) — fires for new listing submissions, venue claim / for-business leads, and completed Featured or local-sponsor Stripe checkouts. Silent no-op until all three are set:
+2. **Email to your inbox** (Resend) — fires for new listing submissions, **update tips**, venue claim / for-business leads, and completed Featured or local-sponsor Stripe checkouts. Logs a warning and no-ops (never fails the form) until all three are set:
 
 ```bash
-# One-time: verify a sender domain in Resend (https://resend.com/domains),
-# e.g. alerts@michiganhappyhour.com or a subdomain you control.
+# One-time: verify a sender domain in Resend (https://resend.com/domains).
+# elementlongevity.com is verified — use e.g. alerts@elementlongevity.com.
 printf '%s' 're_...' | npx wrangler pages secret put RESEND_API_KEY --project-name=nwmichhappyhour
 printf '%s' 'you@example.com' | npx wrangler pages secret put LEAD_ALERT_EMAIL --project-name=nwmichhappyhour
-printf '%s' 'Michigan Happy Hour <alerts@michiganhappyhour.com>' | npx wrangler pages secret put LEAD_ALERT_FROM --project-name=nwmichhappyhour
+printf '%s' 'Michigan Happy Hour <alerts@elementlongevity.com>' | npx wrangler pages secret put LEAD_ALERT_FROM --project-name=nwmichhappyhour
 ```
 
-`LEAD_ALERT_EMAIL` is the only recipient for **owner** alerts (not venue owners or the public). Emails are sent in the background via `waitUntil` so form/checkout responses never wait on or fail because of Resend.
+`LEAD_ALERT_EMAIL` is the notify / owner inbox (only recipient for **owner** alerts — not venue owners or the public). Optional alias: `NOTIFY_EMAIL` if `LEAD_ALERT_EMAIL` is unset. Emails are sent in the background via `waitUntil` so form/checkout responses never wait on or fail because of Resend.
 
 3. **Customer thank-you / payment receipts** (same Resend key + From) — short plain-text emails **to the submitter’s email** (never to `LEAD_ALERT_EMAIL`) when we have a usable address:
 
