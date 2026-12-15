@@ -75,18 +75,12 @@ export async function onRequestGet(context) {
 
     const countRow = await env.DB.prepare(`SELECT COUNT(*) AS total FROM events`).first();
 
+    // Aggregate count only — never return submission PII on this public endpoint.
+    // Admins read submissions via GET /api/admin/submissions (or authenticated GET /api/submit).
     let totalSubmissions = 0;
-    let recentSubmissions = [];
     try {
       const subCount = await env.DB.prepare(`SELECT COUNT(*) AS total FROM submissions`).first();
       totalSubmissions = subCount?.total ?? 0;
-      const subs = await env.DB.prepare(
-        `SELECT id, created_at, status, submission_type, name, town, email, source
-         FROM submissions
-         ORDER BY id DESC
-         LIMIT 10`
-      ).all();
-      recentSubmissions = subs.results || [];
     } catch {
       // submissions table may not exist yet on older DBs
     }
@@ -99,8 +93,7 @@ export async function onRequestGet(context) {
       total_submissions: totalSubmissions,
       totals: totals.results || [],
       by_spot: bySpot.results || [],
-      recent: recent.results || [],
-      recent_submissions: recentSubmissions
+      recent: recent.results || []
     });
   } catch (err) {
     return json({ ok: false, error: "Query failed", detail: String(err && err.message ? err.message : err) }, 500);

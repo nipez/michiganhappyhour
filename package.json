@@ -23,6 +23,7 @@
     "test:sponsors": "node scripts/test-sponsors-cache.mjs",
     "test:lead-alert": "node scripts/test-lead-alert-email.mjs",
     "test:customer-receipt": "node scripts/test-customer-receipt-email.mjs",
+    "test:submit-auth": "node scripts/test-submit-auth.mjs",
     "test:indexnow": "node scripts/test-indexnow.mjs"
   },
   "devDependencies": {
