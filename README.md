@@ -104,11 +104,9 @@ Then redeploy Pages (Git push is enough if connected). Confirm **Settings → Bi
 ### Verify
 
 - Browse the site and click Call / Directions on a few spots
-- Open `https://michiganhappyhour.com/api/stats`
+- Open `https://michiganhappyhour.com/api/stats` (event aggregates + submission count only; no PII)
 - Or `https://michiganhappyhour.com/api/stats?spot=The%20Little%20Fleet`
-- Listing submissions are stored in D1 (no email required yet):
-  - `https://michiganhappyhour.com/api/submit` (recent submissions)
-  - also summarized on `/api/stats` as `recent_submissions`
+- Listing submissions are stored in D1; read them from Admin → Submissions (`GET /api/admin/submissions` with `Authorization: Bearer <ADMIN_PASSWORD>`). Public `POST /api/submit` still accepts form tips.
 
 Local:
 

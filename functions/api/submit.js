@@ -1,3 +1,4 @@
+import { requireAdmin } from "./admin/_auth.js";
 import {
   LEAD_ALERT_SUBMISSION_TYPES,
   formatSubmissionLeadAlert,
@@ -12,7 +13,7 @@ import {
 const CORS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Headers": "Content-Type, Authorization",
   "Access-Control-Max-Age": "86400"
 };
 
@@ -35,11 +36,16 @@ export async function onRequestOptions() {
 }
 
 /**
- * GET /api/submit — recent submissions (testing helper).
+ * GET /api/submit — recent submissions (admin only).
+ * Authorization: Bearer <ADMIN_PASSWORD>
  * GET /api/submit?limit=50
  */
 export async function onRequestGet(context) {
   const { request, env } = context;
+
+  const auth = requireAdmin(request, env);
+  if (!auth.ok) return auth.response;
+
   if (!env.DB) return json({ ok: false, error: "DB binding missing" }, 500);
 
   const url = new URL(request.url);
