@@ -17,7 +17,7 @@ function assert(cond, msg) {
 
 assert(LEAD_ALERT_SUBMISSION_TYPES.has("claim_request"), "claim_request is a lead type");
 assert(LEAD_ALERT_SUBMISSION_TYPES.has("new_listing"), "new_listing is a lead type");
-assert(!LEAD_ALERT_SUBMISSION_TYPES.has("update"), "update tips are not money leads");
+assert(LEAD_ALERT_SUBMISSION_TYPES.has("update"), "update tips also alert the owner inbox");
 
 assert(!leadAlertConfigured({}), "empty env → not configured");
 assert(
@@ -31,6 +31,14 @@ assert(
     LEAD_ALERT_FROM: "MHH <alerts@example.com>"
   }),
   "all three set → configured"
+);
+assert(
+  leadAlertConfigured({
+    RESEND_API_KEY: "re_x",
+    NOTIFY_EMAIL: "notify@example.com",
+    LEAD_ALERT_FROM: "MHH <alerts@example.com>"
+  }),
+  "NOTIFY_EMAIL alias works when LEAD_ALERT_EMAIL unset"
 );
 
 const skipped = await sendLeadAlertEmail({}, { subject: "x", text: "y" });
@@ -67,6 +75,21 @@ const listing = formatSubmissionLeadAlert(
 );
 assert(listing.subject.includes("listing"), "new listing subject");
 assert(listing.text.includes("Petoskey"), "town in body");
+
+const updateTip = formatSubmissionLeadAlert(
+  {
+    submission_type: "update",
+    name: "Old Spot",
+    town: "Charlevoix",
+    email: "tipper@example.com",
+    deals: "Now $4 drafts Mon–Fri",
+    source: "submit_page"
+  },
+  { id: 99 }
+);
+assert(updateTip.subject.includes("update") || updateTip.subject.includes("Update"), "update subject");
+assert(updateTip.text.includes("Charlevoix"), "update town in body");
+assert(updateTip.text.includes("tipper@example.com"), "update email in body");
 
 const featured = formatCheckoutLeadAlert(
   {
@@ -142,6 +165,29 @@ try {
   const result = await queued;
   assert(result && result.ok === true, "queued send resolves ok");
   assert(fetchCalls === 1, "exactly one Resend request");
+
+  // NOTIFY_EMAIL alias (when LEAD_ALERT_EMAIL unset)
+  waitUntilCalls = 0;
+  queued = null;
+  fetchCalls = 0;
+  globalThis.fetch = async (url, init) => {
+    fetchCalls += 1;
+    const payload = JSON.parse(init.body);
+    assert(payload.to[0] === "notify@example.com", "to matches NOTIFY_EMAIL alias");
+    return new Response(JSON.stringify({ id: "email_notify" }), { status: 200 });
+  };
+  queueLeadAlert(
+    ctx,
+    {
+      RESEND_API_KEY: "re_x",
+      NOTIFY_EMAIL: "notify@example.com",
+      LEAD_ALERT_FROM: "MHH <alerts@example.com>"
+    },
+    { subject: "alias", text: "body" }
+  );
+  assert(waitUntilCalls === 1, "NOTIFY_EMAIL alias queues send");
+  await queued;
+  assert(fetchCalls === 1, "NOTIFY_EMAIL alias hits Resend once");
 } finally {
   globalThis.fetch = originalFetch;
 }
