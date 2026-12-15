@@ -160,6 +160,7 @@ export function renderTownPage(town, siblingTowns = [], sponsor = null) {
     .join("\n");
 
   const blogHref = regionMeta?.blog || "";
+  const neighborhoodHref = regionMeta?.neighborhoodBlog || "";
   const blogBlock = blogHref
     ? `<div style="margin:28px 0 8px;padding:16px 18px;background:#EFF6FF;border:1.5px solid #BFDBFE;border-radius:12px;font-size:16px;line-height:1.5">
 <strong>${isTraverseCity ? "City guide (primary)" : "Region guide"}:</strong> <a href="${escapeAttr(blogHref)}" style="color:#E8614D;font-weight:700">${
@@ -170,6 +171,12 @@ export function renderTownPage(town, siblingTowns = [], sponsor = null) {
         isTraverseCity
           ? "for Front Street, Commons, bayfront, and day-by-day picks. This town page lists verified hours only."
           : "for neighborhoods and itineraries."
+      }${
+        neighborhoodHref
+          ? ` Also see the <a href="${escapeAttr(neighborhoodHref)}" style="color:#E8614D;font-weight:700">${escapeHtml(
+              regionMeta.neighborhoodBlogAnchor || "neighborhood guide"
+            )}</a>.`
+          : ""
       }
 </div>`
     : "";

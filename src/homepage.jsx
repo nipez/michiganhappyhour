@@ -662,6 +662,23 @@ function App(){
 
   const townPages=useMemo(()=>qualifyingTownPages(listings),[listings]);
 
+  // Happening today: filter the already-fetched (cached) listings — no extra D1 read.
+  const happeningToday=useMemo(()=>{
+    const isPlaceholder=(d)=>{
+      const s=String(d||"").toLowerCase();
+      return !s||s.includes("ask about today")||s.includes("call for current")||s.includes("not verified")||s.includes("call ahead");
+    };
+    const score=(l)=>{
+      const deals=(l.deals||[]).filter(d=>!isPlaceholder(d));
+      const featured=l.feat?20:0;
+      return featured+deals.length*2+(l.hh&&l.hh.s?1:0);
+    };
+    return listings
+      .filter(l=>l.hh&&l.hh.s&&l.hh.e&&(l.hh.d||[]).includes(TODAY))
+      .sort((a,b)=>score(b)-score(a)||a.name.localeCompare(b.name))
+      .slice(0,8);
+  },[listings]);
+
   const grouped=useMemo(()=>{
     if(reg!=="all"||sort!=="region")return null;
     const g={};filtered.forEach(l=>{if(!g[l.reg])g[l.reg]=[];g[l.reg].push(l);});return g;
@@ -699,8 +716,8 @@ function App(){
         </div>
       </nav>
 
-      {/* HERO — brand-first, one primary CTA */}
-      <header style={{position:"relative",height:"72vh",minHeight:420,maxHeight:700,overflow:"hidden"}}>
+      {/* HERO — brand-first, one primary CTA (height leaves room for Happening today above the fold) */}
+      <header style={{position:"relative",height:"58vh",minHeight:340,maxHeight:560,overflow:"hidden"}}>
         <img src="img/hero.jpg" alt="Happy hour drinks in Michigan" style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",objectFit:"cover",objectPosition:"center 40%"}}/>
         <div style={{position:"absolute",top:0,left:0,right:0,bottom:0,background:"linear-gradient(to bottom, rgba(10,20,35,0.28) 0%, rgba(10,20,35,0.52) 42%, rgba(10,20,35,0.94) 100%)"}}/>
         <div style={{position:"relative",zIndex:1,height:"100%",display:"flex",flexDirection:"column",justifyContent:"flex-end",padding:"0 20px 36px",maxWidth:1200,margin:"0 auto"}}>
@@ -719,8 +736,32 @@ function App(){
 
       {/* MAIN */}
       <main style={{maxWidth:1200,margin:"0 auto",padding:"12px 16px 0"}}>
+        {/* Happening today — above the fold strip from cached listings (weekday = TODAY) */}
+        {happeningToday.length>0&&(
+          <section aria-label={`Happening today — ${TODAY}`} style={{margin:"4px 0 8px",padding:"14px 14px 12px",background:"linear-gradient(135deg,#FFF8F3,#EFF6FF)",border:"1.5px solid #F0D0C4",borderRadius:14}}>
+            <div style={{display:"flex",alignItems:"baseline",justifyContent:"space-between",gap:10,flexWrap:"wrap",marginBottom:10}}>
+              <h2 className="serif" style={{fontSize:20,fontWeight:800,color:"#1B2838",margin:0}}>Happening today</h2>
+              <span style={{fontSize:13,fontWeight:700,color:"#8AA3B5",textTransform:"uppercase",letterSpacing:"0.04em"}}>{TODAY} · {happeningToday.length}+ verified windows</span>
+            </div>
+            <div style={{display:"flex",gap:10,overflowX:"auto",paddingBottom:4,WebkitOverflowScrolling:"touch"}}>
+              {happeningToday.map(l=>{
+                const slug=l.spot_path?String(l.spot_path).split("/").pop().replace(/\.html$/,""):toSlug(l.name,l.town);
+                const deal=(l.deals||[]).find(d=>{const s=String(d||"").toLowerCase();return s&&!s.includes("ask about")&&!s.includes("call for")&&!s.includes("not verified");})||"";
+                return (
+                  <a key={l.id||slug} href={`/spots/${slug}`} style={{flex:"0 0 min(78%,260px)",background:"#fff",border:"1.5px solid #D8E2EA",borderRadius:12,padding:"12px 14px",textDecoration:"none",color:"inherit",scrollSnapAlign:"start"}}>
+                    <div style={{fontSize:15,fontWeight:800,color:"#1B2838",lineHeight:1.25,marginBottom:2}}>{l.name}</div>
+                    <div style={{fontSize:13,color:"#6B8A9E",marginBottom:6}}>{l.town} · {l.hh.s}–{l.hh.e}</div>
+                    {deal?<div style={{fontSize:13,color:"#E8614D",fontWeight:600,lineHeight:1.35}}>{deal}</div>:null}
+                  </a>
+                );
+              })}
+            </div>
+            <button type="button" onClick={()=>{setDay(TODAY);scrollToListings();}} style={{marginTop:10,border:"none",background:"transparent",color:"#2D6A8F",fontWeight:700,fontSize:14,cursor:"pointer",padding:0}}>Browse all {TODAY} deals →</button>
+          </section>
+        )}
+
         {/* Day selector */}
-        <div style={{display:"flex",gap:6,padding:"20px 0 18px",overflowX:"auto"}}>
+        <div style={{display:"flex",gap:6,padding:"14px 0 18px",overflowX:"auto"}}>
           {DAYS.map((d,i)=>{
             const isA=day===d,isC=i===TI;
             return <button key={d} onClick={()=>setDay(d)} style={{padding:"8px 14px",borderRadius:28,border:isA?"none":"1.5px solid #D8E2EA",background:isA?"linear-gradient(135deg,#2D6A8F,#E8614D)":"#fff",color:isA?"#fff":"#4A6274",fontWeight:isA?700:500,fontSize:15,cursor:"pointer",whiteSpace:"nowrap",flexShrink:0,boxShadow:isA?"0 4px 16px rgba(45,106,143,0.3)":"none",position:"relative"}}>
