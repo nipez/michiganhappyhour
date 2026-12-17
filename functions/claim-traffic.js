@@ -87,17 +87,15 @@ export async function onRequestGet(context) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>${escapeHtml(venue.name)} — Your traffic | Michigan Happy Hour</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <style>
 :root{--ink:#14202c;--muted:#5f7385;--line:#d5e0e8;--coral:#E8614D;--blue:#2D6A8F;--sand:#f3efe6}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'IBM Plex Sans',sans-serif;background:linear-gradient(165deg,#e8eef3 0%,var(--sand) 45%,#eef2f5 100%);color:var(--ink);padding:28px 16px 72px;min-height:100vh;-webkit-font-smoothing:antialiased}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:linear-gradient(165deg,#e8eef3 0%,var(--sand) 45%,#eef2f5 100%);color:var(--ink);padding:28px 16px 72px;min-height:100vh;-webkit-font-smoothing:antialiased}
 .wrap{max-width:720px;margin:0 auto}
 .brand{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
 .card{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:18px;padding:26px 22px;box-shadow:0 12px 40px rgba(20,32,44,.07)}
-h1{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,4.5vw,36px);line-height:1.15;margin:8px 0 8px}
+h1{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:clamp(26px,4.5vw,36px);line-height:1.15;margin:8px 0 8px}
 .meta{color:var(--muted);font-size:14px;line-height:1.55}
 .badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;margin-right:6px;margin-top:10px;background:#eef2f5;color:var(--muted)}
 .badge.ok{background:#ECFDF5;color:#059669}
@@ -105,7 +103,7 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,4.5vw,36px);line-heig
 .lead{margin:18px 0 6px;font-size:17px;line-height:1.5;color:#314455}
 .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:18px 0}
 .metric{background:#f4f7f9;border:1px solid var(--line);border-radius:12px;padding:12px}
-.metric .n{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:800;line-height:1}
+.metric .n{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:28px;font-weight:800;line-height:1}
 .metric .l{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
 .metric .d{font-size:12px;margin-top:6px;font-weight:600}
 .metric .d.up{color:#059669}.metric .d.down{color:var(--coral)}.metric .d.flat{color:var(--muted)}
@@ -113,7 +111,7 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,4.5vw,36px);line-heig
 a.btn{display:inline-flex;align-items:center;padding:13px 18px;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--coral));color:#fff;font-weight:700;text-decoration:none;font-size:15px}
 a.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .upsell{margin-top:20px;padding:16px;border-radius:12px;background:linear-gradient(135deg,rgba(45,106,143,.08),rgba(232,97,77,.08));border:1px solid var(--line)}
-.upsell strong{font-family:Fraunces,Georgia,serif;font-size:18px;display:block;margin-bottom:6px}
+.upsell strong{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:18px;display:block;margin-bottom:6px}
 .foot{margin-top:20px;font-size:12px;color:var(--muted);line-height:1.6}
 </style>
 </head>

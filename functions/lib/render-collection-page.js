@@ -6,28 +6,28 @@ export const COLLECTION_META = {
     name: "Best Brewery Happy Hours",
     emoji: "🍺",
     blurb:
-      "Michigan brewery and taproom happy hours — pints, flights, and pub bites from Beer City to the UP.",
+      "Michigan brewery and taproom happy hours: pints, flights, and pub bites from Beer City to the UP.",
     title: "Best Brewery Happy Hours in Michigan (2026)",
     description:
-      "Browse brewery and taproom happy hours across Michigan — Founders, Bell's, Short's, and local craft spots with hours, deals, and maps."
+      "Browse brewery and taproom happy hours across Michigan, from Founders and Bell's to Short's and local craft spots, with hours, deals, and maps."
   },
   "best-patios": {
     name: "Best Patios & Rooftops",
     emoji: "☀️",
     blurb:
-      "Michigan's best outdoor happy hours — rooftop bars, waterfront decks, beer gardens, and vineyard patios.",
+      "Michigan's best outdoor happy hours: rooftop bars, waterfront decks, beer gardens, and vineyard patios.",
     title: "Best Patios & Rooftops for Happy Hour in Michigan",
     description:
-      "Michigan's best outdoor happy hours — rooftop bars, waterfront decks, beachfront BBQ, beer gardens, and vineyard patios across the state."
+      "Michigan's best outdoor happy hours: rooftop bars, waterfront decks, beachfront BBQ, beer gardens, and vineyard patios across the state."
   },
   "best-late-night": {
     name: "Best Late-Night Happy Hours",
     emoji: "🌙",
     blurb:
-      "Happy hours that run late — after-dinner deals, nightcap specials, and spots still pouring after dark.",
+      "Happy hours that run late: after-dinner deals, nightcap specials, and spots still pouring after dark.",
     title: "Best Late-Night Happy Hours in Michigan",
     description:
-      "Find late-night happy hours in Michigan — after-dinner drink specials, nightcap deals, and bars still pouring past prime time."
+      "Find late-night happy hours in Michigan: after-dinner drink specials, nightcap deals, and bars still pouring past prime time."
   }
 };
 
@@ -125,7 +125,7 @@ export function renderCollectionPage(collectionId, venues) {
     .filter((id) => id !== collectionId)
     .map(
       (id) =>
-        `<a href="/collections/${id}" style="padding:10px 18px;border-radius:24px;border:1.5px solid #D8E2EA;background:#fff;color:#4A6274;font-size:15px;font-weight:500;text-decoration:none;display:inline-block">${COLLECTION_META[id].emoji} ${escapeHtml(COLLECTION_META[id].name)}</a>`
+        `<a href="/collections/${id}" style="padding:10px 18px;border-radius:6px;border:1px solid #D8E2EA;background:#fff;color:#4A6274;font-size:15px;font-weight:500;text-decoration:none;display:inline-block">${escapeHtml(COLLECTION_META[id].name)}</a>`
     )
     .join("\n");
 
@@ -168,25 +168,24 @@ export function renderCollectionPage(collectionId, venues) {
 <meta name="twitter:title" content="${escapeAttr(title)}">
 <meta name="twitter:description" content="${escapeAttr(desc)}">
 <meta name="twitter:image" content="https://michiganhappyhour.com/img/hero.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <script type="application/ld+json">${JSON.stringify(itemList)}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',-apple-system,sans-serif;background:#F5F7FA;color:#1B2838;-webkit-font-smoothing:antialiased}
-.sf{font-family:'Playfair Display',Georgia,serif}
+.sf{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.025em}
 a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 .w{max-width:800px;margin:0 auto;padding:0 20px}
 .bc{padding:16px 0;font-size:15px;color:#8AA3B5}.bc a{color:#6B8A9E}
-.hb{background:linear-gradient(135deg,#1B2838,#2D4A5E);padding:20px 0}
+.hb{background:#1B2838;padding:20px 0}
 .hb .w{display:flex;align-items:center;justify-content:space-between}
 .hb a{color:#E8614D;font-weight:700;font-size:18px}.hb .sn{color:#fff;font-size:20px;font-weight:700}
-.cd{background:#fff;border-radius:16px;border:1.5px solid #D8E2EA;padding:28px;margin-bottom:20px;box-shadow:0 2px 12px rgba(45,106,143,0.06)}
-.bg{display:inline-block;padding:5px 14px;border-radius:20px;font-size:15px;font-weight:600}
-.bt{display:inline-flex;align-items:center;gap:6px;padding:14px 24px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none}
-.bp{background:linear-gradient(135deg,#2D6A8F,#E8614D);color:#fff}
-.bo{background:#F5F7FA;border:2px solid #D8E2EA;color:#4A6274}
-.ft{border-top:2px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:40px;color:#8AA3B5;font-size:15px;line-height:2}
+.cd{background:#fff;border-radius:8px;border:1px solid #D8E2EA;padding:28px;margin-bottom:20px}
+.bg{display:inline-block;padding:4px 10px;border-radius:6px;font-size:14px;font-weight:600}
+.bt{display:inline-flex;align-items:center;gap:6px;padding:14px 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none}
+.bp{background:#2D6A8F;color:#fff}
+.bo{background:#F5F7FA;border:1px solid #D8E2EA;color:#4A6274}
+.ft{border-top:1px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:40px;color:#8AA3B5;font-size:15px;line-height:2}
 @media(max-width:600px){.w{padding:0 16px}.cd{padding:20px 18px}}
 </style>
 </head>
@@ -195,7 +194,6 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 <div class="w">
 <div class="bc"><a href="/">Home</a> &rarr; Collections &rarr; ${escapeHtml(meta.name)}</div>
 <div style="text-align:center;margin:32px 0 24px">
-<div style="font-size:48px;margin-bottom:8px">${meta.emoji}</div>
 <h1 class="sf" style="font-size:clamp(28px,5vw,38px);font-weight:800;margin-bottom:8px">${escapeHtml(meta.name)}</h1>
 <p style="font-size:18px;color:#6B8A9E;max-width:600px;margin:0 auto">${escapeHtml(meta.blurb)}</p>
 <div style="margin-top:12px;font-size:16px;color:#2D6A8F;font-weight:700">${count} spot${count === 1 ? "" : "s"} across Michigan</div>
@@ -204,7 +202,7 @@ ${sections || `<p style="color:#6B8A9E;text-align:center">No spots in this colle
 <h2 class="sf" style="font-size:22px;margin:32px 0 16px">More Collections</h2>
 <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px">${other}</div>
 <div style="text-align:center;margin:32px 0"><a href="/" class="bt bp" style="font-size:18px;padding:16px 32px">&larr; Browse All Happy Hours</a></div>
-<footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>Built by <a href="https://solutionstud.io/">Solution Studio</a><br>Visit our sister site, <a href="https://traversecitywinetour.com">Traverse City Wine Tour</a><br>Listings are community-sourced &middot; Hours and deals may change &mdash; <a href="/submit/" style="color:#E8614D">suggest an update</a><br><span style="color:#A8BFCC">&copy; ${new Date().getFullYear()} MichiganHappyHour.com</span></footer>
+<footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>Built by <a href="https://solutionstud.io/">Solution Studio</a><br>Visit our sister site, <a href="https://traversecitywinetour.com">Traverse City Wine Tour</a><br>Listings are community-sourced &middot; Hours and deals may change. <a href="/submit/" style="color:#E8614D">suggest an update</a><br><span style="color:#A8BFCC">&copy; ${new Date().getFullYear()} MichiganHappyHour.com</span></footer>
 </div>
 <script src="/js/cta-track.js" defer></script>
 </body>

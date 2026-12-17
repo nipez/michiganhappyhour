@@ -19,9 +19,9 @@ export function buildHomeSeo(count) {
 
   // Lead with today's deals in major metros; keep under ~155 chars.
   let desc =
-    `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City — ${countLabel} MI spots with verified hours, specials & maps by city and day.`;
+    `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City. ${countLabel} MI spots with verified hours, specials & maps by city and day.`;
   if (desc.length > 155) {
-    desc = `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City — ${countLabel} MI spots with verified hours & maps.`;
+    desc = `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City. ${countLabel} MI spots with verified hours & maps.`;
   }
   if (desc.length > 155) {
     desc = desc.slice(0, 152).replace(/\s+\S*$/, "") + "…";

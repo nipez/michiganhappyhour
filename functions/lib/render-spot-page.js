@@ -503,10 +503,10 @@ export function renderSpotPage(venue, related = [], opts = {}) {
   });
 
   const phoneBtn = phone
-    ? `<a href="tel:${escapeAttr(phone)}" class="bt bo" data-cta="cta_call" onclick='window.trackCta&&window.trackCta("cta_call",${trackBase})'>&#x1F4DE; ${escapeHtml(phone)}</a>`
+    ? `<a href="tel:${escapeAttr(phone)}" class="bt bo" data-cta="cta_call" onclick='window.trackCta&&window.trackCta("cta_call",${trackBase})'>Call ${escapeHtml(phone)}</a>`
     : "";
   const websiteBtn = websiteHref
-    ? `<a href="${escapeAttr(websiteHref)}" target="_blank" rel="noopener" class="bt bo" onclick='window.trackCta&&window.trackCta("cta_website",${trackBase})'>&#x1F310; Website</a>`
+    ? `<a href="${escapeAttr(websiteHref)}" target="_blank" rel="noopener" class="bt bo" onclick='window.trackCta&&window.trackCta("cta_website",${trackBase})'>Website</a>`
     : "";
 
   const claimedBadge = venue.claimed
@@ -561,38 +561,38 @@ export function renderSpotPage(venue, related = [], opts = {}) {
 <meta name="twitter:title" content="${escapeAttr(title)}">
 <meta name="twitter:description" content="${escapeAttr(desc)}">
 <meta name="twitter:image" content="https://michiganhappyhour.com/img/hero.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script type="application/ld+json">${JSON.stringify(breadcrumbLd)}</script>
 <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',-apple-system,sans-serif;background:#F5F7FA;color:#1B2838;-webkit-font-smoothing:antialiased}
-.sf{font-family:'Playfair Display',Georgia,serif}
+.sf{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.025em}
 a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 .w{max-width:800px;margin:0 auto;padding:0 20px}
 .bc{padding:16px 0;font-size:15px;color:#8AA3B5}.bc a{color:#6B8A9E}
-.hb{background:linear-gradient(135deg,#1B2838,#2D4A5E);padding:20px 0}
+.hb{background:#1B2838;padding:20px 0}
 .hb .w{display:flex;align-items:center;justify-content:space-between}
 .hb a{color:#E8614D;font-weight:700;font-size:18px}.hb .sn{color:#fff;font-size:20px;font-weight:700}
-.cd{background:#fff;border-radius:16px;border:1.5px solid #D8E2EA;padding:28px;margin-bottom:20px;box-shadow:0 2px 12px rgba(45,106,143,0.06)}
-.bg{display:inline-block;padding:5px 14px;border-radius:20px;font-size:15px;font-weight:600}
+.cd{background:#fff;border-radius:8px;border:1px solid #D8E2EA;padding:28px;margin-bottom:20px}
+.bg{display:inline-block;padding:4px 10px;border-radius:6px;font-size:14px;font-weight:600}
 .badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.hh{background:linear-gradient(135deg,#EFF6FF,#F5F7FA);border-radius:12px;padding:20px;margin-bottom:20px}
+.hh{background:#F0F4F8;border-radius:12px;padding:20px;margin-bottom:20px}
 .hh-deals{margin-top:14px;padding-top:14px;border-top:1px solid #D8E2EA}
 .di{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;font-size:17px;line-height:1.5}
 .da{color:#E8614D;font-weight:700;flex-shrink:0}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 16px}
-.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;flex:1 1 180px;min-height:52px;transition:opacity .15s,transform .15s}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;flex:1 1 180px;min-height:52px;transition:opacity .15s,transform .15s}
 .bt:hover{opacity:.92;transform:translateY(-1px)}
-.bp{background:linear-gradient(135deg,#2D6A8F,#E8614D);color:#fff}
-.bo{background:#F5F7FA;border:2px solid #D8E2EA;color:#4A6274}
+.bp{background:#2D6A8F;color:#fff}
+.bo{background:#F5F7FA;border:1px solid #D8E2EA;color:#4A6274}
 .note{margin:0;padding:12px 14px;background:#FFF8F0;border-radius:10px;border:1px solid #F0E0D0;font-size:13px;color:#8A7560;line-height:1.55}
 .note a{color:#E8614D;font-weight:600}
-.nc{display:block;background:#fff;border-radius:12px;border:1.5px solid #D8E2EA;padding:16px 18px;transition:all 0.2s;text-decoration:none;color:inherit}
-.nc:hover{border-color:#E8614D;box-shadow:0 4px 16px rgba(232,97,77,0.1)}
-.ft{border-top:2px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:40px;color:#8AA3B5;font-size:15px;line-height:2}
-.me{border-radius:12px;overflow:hidden;margin:8px 0 20px;border:1.5px solid #D8E2EA}
+.nc{display:block;background:#fff;border-radius:8px;border:1px solid #D8E2EA;padding:16px 18px;transition:border-color .15s;text-decoration:none;color:inherit}
+.nc:hover{border-color:#E8614D}
+.ft{border-top:1px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:40px;color:#8AA3B5;font-size:15px;line-height:2}
+.me{border-radius:12px;overflow:hidden;margin:8px 0 20px;border:1px solid #D8E2EA}
 .map-label{font-size:14px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin:8px 0 10px}
 @media(max-width:600px){
   .w{padding:0 16px}
@@ -607,7 +607,7 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 </style>
 </head>
 <body>
-<div class="hb"><div class="w"><a href="/" class="sn">🥂 Michigan Happy Hour</a><a href="/">&larr; All Spots</a></div></div>
+<div class="hb"><div class="w"><a href="/" class="sn">Michigan Happy Hour</a><a href="/">&larr; All Spots</a></div></div>
 <div class="w">
 <div class="bc"><a href="/">Home</a> &rarr; <a href="/regions/${escapeAttr(region)}">${escapeHtml(regionLabel)}</a>${
   townHref
@@ -624,7 +624,7 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 </div>
 <div class="hh">
 <div style="font-size:13px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px">Happy Hour</div>
-<div style="font-size:clamp(22px,5vw,24px);font-weight:800;color:#E8614D">${hoursDisplay || "Hours TBD — call ahead"}</div>
+<div style="font-size:clamp(22px,5vw,24px);font-weight:800;color:#E8614D">${hoursDisplay || "Hours TBD. Call ahead"}</div>
 ${hoursDisplay && daysText ? `<div style="font-size:15px;color:#4A6274;margin-top:2px">${escapeHtml(daysText)}</div>` : ""}
 ${openHoursBlock}
 <div class="hh-deals">
@@ -632,7 +632,7 @@ ${openHoursBlock}
 ${dealsHtml}
 ${
   showPlaceholderDeals
-    ? `<p style="font-size:14px;color:#8AA3B5;margin-top:8px;line-height:1.5">Know the current specials? <a href="/submit/?${submitParams.toString()}">Send an update</a>${REGION_GUIDES[region] ? ` or browse the <a href="${escapeAttr(REGION_GUIDES[region].href)}">${escapeHtml(REGION_GUIDES[region].label)}</a>` : ""} — help fellow Michigan drinkers.</p>`
+    ? `<p style="font-size:14px;color:#8AA3B5;margin-top:8px;line-height:1.5">Know the current specials? <a href="/submit/?${submitParams.toString()}">Send an update</a>${REGION_GUIDES[region] ? ` or browse the <a href="${escapeAttr(REGION_GUIDES[region].href)}">${escapeHtml(REGION_GUIDES[region].label)}</a>` : ""}. Help fellow Michigan drinkers.</p>`
     : ""
 }
 </div>
@@ -646,11 +646,11 @@ ${
 <div class="actions">
 ${phoneBtn}
 ${websiteBtn}
-<a href="${escapeAttr(mapsSearch)}" target="_blank" rel="noopener" class="bt bp" onclick='window.trackCta&&window.trackCta("cta_directions",${trackBase})'>&#x1F4CD; Get Directions</a>
+<a href="${escapeAttr(mapsSearch)}" target="_blank" rel="noopener" class="bt bp" onclick='window.trackCta&&window.trackCta("cta_directions",${trackBase})'>Get Directions</a>
 </div>
 <p class="note">Hours &amp; specials may vary. Call ahead to confirm, or <a href="/submit/?${submitParams.toString()}">suggest an update</a> if something&rsquo;s changed.</p>
 </div>
-<div class="cd" style="margin-top:16px;background:linear-gradient(135deg,#FFF8F3,#EFF6FF);border-color:#F0D0C4">
+<div class="cd" style="margin-top:16px;background:#F7F8FA;border-color:#D8E2EA">
 <div style="font-size:14px;font-weight:700;color:#8AA3B5;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">${venue.claimed ? "Owner tools" : "Own this spot?"}</div>
 <div class="sf" style="font-size:22px;font-weight:700;color:#1B2838;margin-bottom:8px">${claimCtaTitle}</div>
 <p style="font-size:16px;color:#4A6274;line-height:1.55;margin:0 0 14px;max-width:42ch">${claimCtaBody}</p>
@@ -670,11 +670,11 @@ ${(() => {
   const guide = REGION_GUIDES[region];
   const links = [
     guide
-      ? `<a href="${escapeAttr(guide.href)}" style="display:block;padding:14px 16px;border-radius:12px;border:1.5px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">${escapeHtml(guide.label)} →</a>`
+      ? `<a href="${escapeAttr(guide.href)}" style="display:block;padding:14px 16px;border-radius:8px;border:1px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">${escapeHtml(guide.label)} →</a>`
       : "",
-    `<a href="/blog/cheap-happy-hour-deals-michigan" style="display:block;padding:14px 16px;border-radius:12px;border:1.5px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">Best cheap ($5 &amp; under) deals →</a>`,
-    `<a href="/blog/waterfront-patio-happy-hours-michigan" style="display:block;padding:14px 16px;border-radius:12px;border:1.5px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">Waterfront &amp; patio happy hours →</a>`,
-    `<a href="/blog/" style="display:block;padding:14px 16px;border-radius:12px;border:1.5px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">All guides &amp; tips →</a>`
+    `<a href="/blog/cheap-happy-hour-deals-michigan" style="display:block;padding:14px 16px;border-radius:8px;border:1px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">Best cheap ($5 &amp; under) deals →</a>`,
+    `<a href="/blog/waterfront-patio-happy-hours-michigan" style="display:block;padding:14px 16px;border-radius:8px;border:1px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">Waterfront &amp; patio happy hours →</a>`,
+    `<a href="/blog/" style="display:block;padding:14px 16px;border-radius:8px;border:1px solid #D8E2EA;background:#fff;text-decoration:none;font-weight:700;color:#1B2838;font-size:15px">All guides &amp; tips →</a>`
   ]
     .filter(Boolean)
     .join("");
@@ -686,10 +686,10 @@ ${
     ? `<a href="${escapeAttr(townHref)}" class="bt bo" style="flex:0 1 260px">Happy hour in ${escapeHtml(town)}</a>`
     : ""
 }
-<a href="/regions/${escapeAttr(region)}" class="bt bo" style="flex:0 1 260px">Explore ${escapeHtml(regionLabel)}</a>
+<a href="/regions/${escapeAttr(region)}" class="bt bo" style="flex:0 1 260px">More in ${escapeHtml(regionLabel)}</a>
 <a href="/" class="bt bp" style="flex:0 1 260px">&larr; All Happy Hours</a>
 </div>
-<footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>Built by <a href="https://solutionstud.io/">Solution Studio</a><br>Visit our sister site, <a href="https://traversecitywinetour.com">Traverse City Wine Tour</a><br>Listings are community-sourced &middot; Hours and deals may change &mdash; <a href="/submit/" style="color:#E8614D">suggest an update</a><br><span style="color:#A8BFCC">&copy; 2026 MichiganHappyHour.com</span></footer>
+<footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>Built by <a href="https://solutionstud.io/">Solution Studio</a><br>Visit our sister site, <a href="https://traversecitywinetour.com">Traverse City Wine Tour</a><br>Listings are community-sourced &middot; Hours and deals may change. <a href="/submit/" style="color:#E8614D">suggest an update</a><br><span style="color:#A8BFCC">&copy; 2026 MichiganHappyHour.com</span></footer>
 </div>
 <script src="/js/cta-track.js" defer></script>
 </body>
