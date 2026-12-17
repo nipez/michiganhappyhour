@@ -1332,6 +1332,12 @@
   <url><loc>https://michiganhappyhour.com/collections/best-breweries</loc><priority>0.75</priority><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://michiganhappyhour.com/collections/best-patios</loc><priority>0.7</priority><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://michiganhappyhour.com/collections/best-late-night</loc><priority>0.7</priority><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://michiganhappyhour.com/deals/</loc><priority>0.85</priority><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://michiganhappyhour.com/deals/traverse-city/</loc><priority>0.8</priority><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://michiganhappyhour.com/deals/grand-rapids/</loc><priority>0.8</priority><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://michiganhappyhour.com/deals/detroit/</loc><priority>0.8</priority><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://michiganhappyhour.com/deals/burger-deals-traverse-city/</loc><priority>0.75</priority><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://michiganhappyhour.com/blog/fair-price-burger-fries-drink-northern-michigan</loc><priority>0.8</priority><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://michiganhappyhour.com/blog/</loc><priority>0.8</priority><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://michiganhappyhour.com/blog/detroit-happy-hour-guide</loc><priority>0.85</priority><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://michiganhappyhour.com/blog/grand-rapids-happy-hour-guide</loc><priority>0.85</priority><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>

@@ -13,6 +13,7 @@ Listings are community-sourced and updated regularly. Hours and deals may change
 ## Key pages
 
 - [Homepage](https://michiganhappyhour.com/): Browse tonight's deals by region and day of week.
+- [Meal deals](https://michiganhappyhour.com/deals/): Verified priced lunch specials, combos, and theme nights (Traverse City, Grand Rapids, Detroit).
 - [Map](https://michiganhappyhour.com/map/): Interactive map of every spot.
 - [Submit a spot / correction](https://michiganhappyhour.com/submit/): Suggest a venue or update.
 - [Sitemap](https://michiganhappyhour.com/sitemap.xml): All indexable pages.
