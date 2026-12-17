@@ -92,23 +92,21 @@ export async function onRequestGet(context) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>${escapeHtml(venue.name)} — Owner report | Michigan Happy Hour</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <style>
 :root{--ink:#14202c;--muted:#5f7385;--line:#d5e0e8;--coral:#E8614D;--blue:#2D6A8F}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'IBM Plex Sans',sans-serif;background:#eef2f5;color:var(--ink);padding:24px 16px 64px}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#eef2f5;color:var(--ink);padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 8px 28px rgba(20,32,44,.06)}
-h1{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,4vw,34px);margin:8px 0 6px}
+h1{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:clamp(26px,4vw,34px);margin:8px 0 6px}
 .meta{color:var(--muted);font-size:14px;line-height:1.5}
 .badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;margin-right:6px}
 .badge.ok{background:#ECFDF5;color:#059669}
 .badge.hot{background:#FFF0ED;color:var(--coral)}
 .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:18px 0}
 .metric{background:#f4f7f9;border:1px solid var(--line);border-radius:12px;padding:12px}
-.metric .n{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:800}
+.metric .n{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:28px;font-weight:800}
 .metric .l{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
 a.btn{display:inline-flex;padding:12px 16px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--coral));color:#fff;font-weight:700;text-decoration:none;margin-top:8px;margin-right:8px}
 a.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}

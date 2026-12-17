@@ -19,12 +19,12 @@ function escapeAttr(s) {
  * CSS shared by town/region pages for the sponsor slot.
  */
 export const SPONSOR_SLOT_CSS = `
-.mhh-sponsor{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:12px 14px;border:1px solid #D8E2EA;border-radius:12px;background:#fff;text-decoration:none;color:inherit;max-width:520px}
+.mhh-sponsor{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:12px 14px;border:1px solid #D8E2EA;border-radius:8px;background:#fff;text-decoration:none;color:inherit;max-width:520px}
 .mhh-sponsor:hover{border-color:#E8614D}
 .mhh-sponsor-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8AA3B5;margin-bottom:2px}
 .mhh-sponsor-name{font-size:16px;font-weight:700;color:#1B2838;line-height:1.25}
 .mhh-sponsor-tag{font-size:14px;color:#4A6274;margin-top:2px;line-height:1.4}
-.mhh-sponsor-logo{width:48px;height:48px;border-radius:10px;object-fit:contain;background:#F5F7FA;flex-shrink:0}
+.mhh-sponsor-logo{width:48px;height:48px;border-radius:6px;object-fit:contain;background:#F5F7FA;flex-shrink:0}
 .mhh-sponsor-cta{margin:0 0 18px;font-size:13px;color:#8AA3B5}
 .mhh-sponsor-cta a{color:#6B8A9E;text-decoration:underline;text-underline-offset:2px;font-weight:500}
 .mhh-sponsor-cta a:hover{color:#E8614D}

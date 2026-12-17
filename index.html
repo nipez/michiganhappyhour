@@ -12,25 +12,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Hour Near Me Today: Michigan Deals by City &amp; Day</title>
-<meta name="description" content="Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor &amp; Traverse City — 1,270 MI spots with verified hours, specials &amp; maps by city and day.">
+<meta name="description" content="Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor &amp; Traverse City. 1,270 MI spots with verified hours, specials &amp; maps by city and day.">
 <link rel="canonical" href="https://michiganhappyhour.com/">
 <meta property="og:title" content="Happy Hour Near Me Today: Michigan Deals by City &amp; Day">
-<meta property="og:description" content="Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor &amp; Traverse City — 1,270 MI spots with verified hours, specials &amp; maps by city and day.">
+<meta property="og:description" content="Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor &amp; Traverse City. 1,270 MI spots with verified hours, specials &amp; maps by city and day.">
 <meta property="og:url" content="https://michiganhappyhour.com/">
 <meta property="og:image" content="https://michiganhappyhour.com/img/hero.jpg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Michigan Happy Hour Guide">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Happy Hour Near Me Today: Michigan Deals by City &amp; Day">
-<meta name="twitter:description" content="Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor &amp; Traverse City — 1,270 MI spots with verified hours, specials &amp; maps by city and day.">
+<meta name="twitter:description" content="Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor &amp; Traverse City. 1,270 MI spots with verified hours, specials &amp; maps by city and day.">
 <meta name="twitter:image" content="https://michiganhappyhour.com/img/hero.jpg">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍻</text></svg>">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Michigan Happy Hour Guide","url":"https://michiganhappyhour.com/","description":"Find happy hour near you across Michigan — 1,270 bars and restaurants with verified hours, drink specials, and maps by city. Updated weekly.","publisher":{"@type":"Organization","name":"MichiganHappyHour.com","url":"https://michiganhappyhour.com"},"potentialAction":{"@type":"SearchAction","target":"https://michiganhappyhour.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Michigan Happy Hour Guide","url":"https://michiganhappyhour.com/","description":"Find happy hour near you across Michigan: 1,270 bars and restaurants with verified hours, drink specials, and maps by city. Updated weekly.","publisher":{"@type":"Organization","name":"MichiganHappyHour.com","url":"https://michiganhappyhour.com"},"potentialAction":{"@type":"SearchAction","target":"https://michiganhappyhour.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" media="print" onload="this.media='all'"/>
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/></noscript>
 <link rel="preload" as="image" href="/img/hero.jpg" fetchpriority="high">
@@ -43,27 +41,27 @@ input,select,button{font-family:inherit}
 ::-webkit-scrollbar{height:6px;width:6px}
 ::-webkit-scrollbar-track{background:transparent}
 ::-webkit-scrollbar-thumb{background:#E8614D40;border-radius:3px}
-.serif{font-family:'Playfair Display',Georgia,serif}
+.serif{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.025em}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
 @keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
 .fade-up{animation:fadeUp 0.6s ease both}
 .photo-strip{display:flex;gap:12px;overflow-x:auto;padding:0 24px 16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .photo-strip::-webkit-scrollbar{display:none}
-.photo-strip img{flex-shrink:0;scroll-snap-align:center;border-radius:16px;object-fit:cover;transition:transform 0.3s ease}
+.photo-strip img{flex-shrink:0;scroll-snap-align:center;border-radius:8px;object-fit:cover;transition:transform 0.3s ease}
 .photo-strip img:hover{transform:scale(1.02)}
 .card-hover{transition:all 0.3s cubic-bezier(0.25,0.46,0.45,0.94)}
-.card-hover:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(45,106,143,0.15)!important}
+.card-hover:hover{border-color:#E8614D!important}
 .btn-glow{position:relative;overflow:hidden}
-.btn-glow::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);animation:shimmer 3s infinite}
-.map-tooltip{position:absolute;z-index:50;width:320px;height:200px;border-radius:12px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,0.25);border:2px solid #E8614D;display:none}
+
+.map-tooltip{position:absolute;z-index:50;width:320px;height:200px;border-radius:8px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,0.18);border:2px solid #E8614D;display:none}
 .map-tooltip.show{display:block}
-.leaflet-popup-content-wrapper{border-radius:14px!important;padding:0!important;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.15)!important}
+.leaflet-popup-content-wrapper{border-radius:8px!important;padding:0!important;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,0.12)!important}
 .leaflet-popup-content{margin:0!important;min-width:240px;max-width:300px}
 .leaflet-popup-tip{border-top-color:#fff!important}
 .map-pin-popup{font-family:'Inter',sans-serif}
 .map-pin-popup .mpp-head{padding:14px 16px 10px;border-bottom:1px solid #EDF0F4}
-.map-pin-popup h4{font-family:'Playfair Display',Georgia,serif;font-size:18px;font-weight:700;color:#1B2838;margin:0 0 2px}
+.map-pin-popup h4{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:18px;font-weight:700;color:#1B2838;margin:0 0 2px}
 .map-pin-popup .mpp-meta{font-size:13px;color:#8AA3B5;margin:0;line-height:1.4}
 .map-pin-popup .mpp-body{padding:10px 16px 6px}
 .map-pin-popup .mpp-time{font-size:17px;font-weight:800;color:#E8614D}
@@ -77,9 +75,9 @@ input,select,button{font-family:inherit}
 /* ===== MOBILE RESPONSIVE ===== */
 .nav-links{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .card-actions{display:flex;gap:8px;margin-top:12px}
-.card-actions a,.card-actions button{flex:1;text-align:center;padding:12px 10px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;display:block;border:none}
-.card-actions .btn-details{background:linear-gradient(135deg,#2D6A8F,#E8614D);color:#fff}
-.card-actions .btn-directions{background:#FFF5F3;color:#E8614D;border:1.5px solid #E8614D}
+.card-actions a,.card-actions button{flex:1;text-align:center;padding:12px 10px;border-radius:8px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;display:block;border:none}
+.card-actions .btn-details{background:#2D6A8F;color:#fff}
+.card-actions .btn-directions{background:#FFF5F3;color:#E8614D;border:1px solid #E8614D}
 .card-meta-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:14px;font-weight:600}
 .card-meta-links button,.card-meta-links a{background:none;border:none;padding:0;color:#2D6A8F;cursor:pointer;font:inherit;font-weight:600;text-decoration:none}
 .card-meta-links button:hover,.card-meta-links a:hover{color:#E8614D}
@@ -104,8 +102,8 @@ input,select,button{font-family:inherit}
 <script defer src="/js/homepage.js"></script>
 <noscript>
 <div style="max-width:800px;margin:0 auto;padding:20px;font-family:Inter,sans-serif">
-<h1>Michigan Happy Hour Guide — 1,270 Happy Hours Across Michigan</h1>
-<p>The most comprehensive guide to happy hour deals in Michigan. From Detroit to the Upper Peninsula, find drink specials, food deals, and late-night happy hours at 1,270 bars, breweries, and restaurants — including Port Huron, Brighton &amp; Howell, Grand Haven, and more.</p>
+<h1>Michigan Happy Hour Guide: 1,270 Happy Hours Across Michigan</h1>
+<p>The most comprehensive guide to happy hour deals in Michigan. From Detroit to the Upper Peninsula, find drink specials, food deals, and late-night happy hours at 1,270 bars, breweries, and restaurants, including Port Huron, Brighton &amp; Howell, Grand Haven, and more.</p>
 <p><a href="/map/">View Interactive Map</a> · <a href="/blog/">Read Our Blog</a> · <a href="/submit/">Submit Your Spot</a> · <a href="/for-business/">For Businesses</a></p>
 <h2>City guides (updated November 2026)</h2>
 <ul>

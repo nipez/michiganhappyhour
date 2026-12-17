@@ -133,11 +133,11 @@ const L=[
   {id:32,name:"Bonobo Winery",cat:"Wine Bar",reg:"old-mission",town:"Old Mission",addr:"12011 Center Rd",hh:{s:"4:00 PM",e:"6:00 PM",d:["Wednesday","Thursday","Friday","Saturday"]},deals:["$5 wine by the glass","Small plate pairings","Sunset specials Fridays"],vibe:"Modern tasting room with a treehouse vibe overlooking the vines",ph:"(231) 282-9463",lat:44.8604,lng:-85.5234},
   {id:33,name:"2 Lads Winery",cat:"Wine Bar",reg:"old-mission",town:"Old Mission",addr:"16985 Smokey Hollow Rd",hh:{s:"4:00 PM",e:"6:00 PM",d:["Friday","Saturday"]},deals:["$5 reserve pours","Cheese board specials","$3 off bottles"],vibe:"Modern minimalist tasting room with panoramic peninsula views",ph:"(231) 223-7722",lat:44.9343,lng:-85.496,col:["patio"]},
   {id:40,name:"Ethanology",cat:"Distillery",reg:"elk-rapids",town:"Elk Rapids",addr:"119 Ames St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Wednesday","Thursday","Friday","Saturday"]},deals:["$7 craft cocktails","$5 spirit tastings","Small bites menu"],vibe:"Grain-to-glass distillery in a charming downtown space",feat:true,ph:"(231) 264-5755",lat:44.8970,lng:-85.4140},
-  {id:41,name:"Pearl's New Orleans Kitchen",cat:"Restaurant",reg:"elk-rapids",town:"Elk Rapids",addr:"617 Ames St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday"]},deals:["$6 hurricanes","$5 gumbo cups","$2 off wine & beer"],vibe:"Cajun soul food on the shores of Elk Lake — a hidden gem",ph:"(231) 264-0530",lat:44.8997,lng:-85.3959},
+  {id:41,name:"Pearl's New Orleans Kitchen",cat:"Restaurant",reg:"elk-rapids",town:"Elk Rapids",addr:"617 Ames St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday"]},deals:["$6 hurricanes","$5 gumbo cups","$2 off wine & beer"],vibe:"Cajun soul food on the shores of Elk Lake",ph:"(231) 264-0530",lat:44.8997,lng:-85.3959},
   {id:42,name:"Short's Torch Lake",cat:"Brewery",reg:"elk-rapids",town:"Alden",addr:"7 Bridge St",hh:{s:"3:00 PM",e:"5:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off all pints","$5 pub pretzels","Flight specials"],vibe:"Short's satellite taproom right on Torch Lake",ph:"(231) 331-4126",lat:44.8790,lng:-85.2680,col:["patio"]},
   {id:43,name:"Riverwalk Grill",cat:"Restaurant",reg:"elk-rapids",town:"Elk Rapids",addr:"105 Ames St",hh:{s:"3:30 PM",e:"5:30 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]},deals:["$5 house wines","$2 off drafts","Bruschetta specials"],vibe:"Riverside patio dining in the heart of downtown Elk Rapids",ph:"(231) 264-9133",lat:44.8968,lng:-85.4145,col:["patio"]},
   {id:50,name:"Stormcloud Brewing",cat:"Brewery",reg:"frankfort-benzie",town:"Frankfort",addr:"303 Main St",hh:{s:"3:00 PM",e:"5:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off pints","$2 off flights","Pretzel & mustard $4"],vibe:"Beloved Belgian-inspired brewery in the heart of downtown Frankfort",feat:true,ph:"(231) 352-0118",lat:44.6345,lng:-86.2310},
-  {id:51,name:"The Hotel Frankfort",cat:"Restaurant",reg:"frankfort-benzie",town:"Frankfort",addr:"231 Main St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]},deals:["$6 cocktails","$5 wine pours","Oyster specials Thursdays"],vibe:"Elevated pub fare in a beautifully restored historic hotel",ph:"(231) 352-4303",lat:44.6340,lng:-86.2315},
+  {id:51,name:"The Hotel Frankfort",cat:"Restaurant",reg:"frankfort-benzie",town:"Frankfort",addr:"231 Main St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]},deals:["$6 cocktails","$5 wine pours","Oyster specials Thursdays"],vibe:"Pub fare in a restored historic hotel",ph:"(231) 352-4303",lat:44.6340,lng:-86.2315},
   {id:52,name:"Iron Fish Distillery",cat:"Distillery",reg:"frankfort-benzie",town:"Thompsonville",addr:"14234 Dzuibanek Rd",hh:{s:"3:00 PM",e:"5:00 PM",d:["Thursday","Friday","Saturday"]},deals:["$7 signature cocktails","Distillery tour + tasting combo","$5 snacks"],vibe:"Farm distillery on 120 acres — the drive alone is worth it",ph:"(231) 378-3474",lat:44.5270,lng:-85.9470},
   {id:53,name:"Cold Creek Inn",cat:"Restaurant",reg:"frankfort-benzie",town:"Beulah",addr:"491 S Benzie Blvd",hh:{s:"4:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$5 wells","$4 domestic drafts","Half-off starters"],vibe:"Classic Up North lodge vibes on the shores of Crystal Lake",ph:"(231) 882-4341",lat:44.6310,lng:-86.0910,col:["patio"]},
   {id:60,name:"Beards Brewery",cat:"Brewery",reg:"charlevoix-petoskey",town:"Petoskey",addr:"215 E Lake St",hh:{s:"3:00 PM",e:"5:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off pints","$5 pub bites","Monday $3 pints all day"],vibe:"Laid-back downtown Petoskey brewery with a great patio",ph:"(231) 753-2221",lat:45.3745,lng:-84.9555,col:["patio"]},
@@ -160,9 +160,9 @@ const L=[
   {id:105,name:"Stella's Lounge",cat:"Cocktail Bar",reg:"grand-rapids",town:"Grand Rapids",addr:"53 Commerce Ave SW",hh:{s:"4:00 PM",e:"7:00 PM",d:["Monday","Tuesday","Wednesday","Thursday"]},deals:["$2 PBR drafts","$3 wells","$5 nachos","Thursday $5 off burgers"],vibe:"Retro pinball arcade bar with award-winning burgers and late-night vibes",ph:"(616) 742-2100",lat:42.9628,lng:-85.6726},
   {id:106,name:"The Green Well",cat:"Restaurant",reg:"grand-rapids",town:"Grand Rapids",addr:"924 Cherry St SE",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["Half-off appetizers","Half-off draft beers","Half-off house wines","Half-off classic cocktails"],vibe:"Farm-to-table warmth in the East Hills neighborhood — everything half off at happy hour",ph:"(616) 808-3566",lat:42.9561,lng:-85.6585},
   {id:107,name:"Brick and Porter",cat:"Restaurant",reg:"grand-rapids",town:"Grand Rapids",addr:"20 Monroe Ave NW",hh:{s:"2:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday"]},deals:["$3 wells","$4 select calls","Great artichoke dip","All day Thursday specials"],vibe:"Affordable downtown gem — lowkey vibes, killer burgers, artichoke dip worth the trip",ph:"(616) 608-6340",lat:42.9651,lng:-85.6714},
-  {id:108,name:"ROAM by Sanchez",cat:"Restaurant",reg:"grand-rapids",town:"Grand Rapids",addr:"250 Monroe Ave NW",hh:{s:"3:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday"]},deals:["Half-off menu: tostones, frites, hummus","Half-off mules & margaritas","Half-off beer & sangria"],vibe:"Global street food meets fine cocktails — hidden gem by DeVos Hall",ph:"(616) 805-5464",lat:42.9681,lng:-85.6721},
+  {id:108,name:"ROAM by Sanchez",cat:"Restaurant",reg:"grand-rapids",town:"Grand Rapids",addr:"250 Monroe Ave NW",hh:{s:"3:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday"]},deals:["Half-off menu: tostones, frites, hummus","Half-off mules & margaritas","Half-off beer & sangria"],vibe:"Global street food and cocktails near DeVos Hall",ph:"(616) 805-5464",lat:42.9681,lng:-85.6721},
   {id:109,name:"Archival Brewing",cat:"Brewery",reg:"grand-rapids",town:"Grand Rapids",addr:"701 Wealthy St SE",hh:{s:"3:00 PM",e:"5:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["25% off drinks","15% off appetizers"],vibe:"Inviting taproom and biergarten in the Wealthy Street corridor",ph:"(616) 466-1032",lat:42.9541,lng:-85.6564,col:["patio"]},
-  {id:110,name:"One Bourbon",cat:"Cocktail Bar",reg:"grand-rapids",town:"Grand Rapids",addr:"608 Bridge St NW",hh:{s:"4:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday","Saturday"]},deals:["Half off wine & beer","$2 off house cocktails","400+ bourbons & whiskeys"],vibe:"Bridge Street bourbon temple with 400+ whiskeys and elevated comfort food",ph:"(616) 214-5860",lat:42.9678,lng:-85.6837},
+  {id:110,name:"One Bourbon",cat:"Cocktail Bar",reg:"grand-rapids",town:"Grand Rapids",addr:"608 Bridge St NW",hh:{s:"4:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday","Saturday"]},deals:["Half off wine & beer","$2 off house cocktails","400+ bourbons & whiskeys"],vibe:"Bridge Street bourbon bar with 400+ whiskeys and comfort food",ph:"(616) 214-5860",lat:42.9678,lng:-85.6837},
   {id:111,name:"Bistro Bella Vita",cat:"Wine Bar",reg:"grand-rapids",town:"Grand Rapids",addr:"44 Grandville Ave SW",hh:{s:"3:00 PM",e:"5:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$4 draft beers","$6 select wines","$8 bistro martinis","$6 snacks & $11 pizzas"],vibe:"Beloved French-Italian fusion with an elegant American Apero happy hour",ph:"(616) 222-4600",lat:42.9615,lng:-85.6746,col:["patio"]},
   {id:112,name:"The Chop House",cat:"Restaurant",reg:"grand-rapids",town:"Grand Rapids",addr:"190 Monroe Ave NW",hh:{s:"5:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday"]},deals:["$7 select cocktails","$8 wines by the glass"],vibe:"Upscale steakhouse with a refined cocktail hour in downtown GR",ph:"(616) 451-6184",lat:42.9666,lng:-85.6716},
   {id:113,name:"Graydon's Crossing",cat:"Restaurant",reg:"grand-rapids",town:"Grand Rapids",addr:"1223 Plainfield Ave NE",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off wine by the glass","$2 off draught beer","$3 off cocktails","$5 off beer pitchers"],vibe:"Warm British-inspired pub in Creston with craft beer and worldly comfort food",ph:"(616) 818-8425",lat:42.9796,lng:-85.657},
@@ -193,7 +193,7 @@ const L=[
   {id:218,name:"Sava's",cat:"Restaurant",reg:"ann-arbor",town:"Ann Arbor",addr:"216 S State St",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$5 select cocktails","$4 draft beer","Half-off appetizers"],vibe:"Trendy State Street restaurant with eclectic American fare and a buzzy bar scene",ph:"(734) 623-2233",lat:42.2796,lng:-83.7432},
   {id:219,name:"Mothfire Brewing",cat:"Brewery",reg:"ann-arbor",town:"Ann Arbor",addr:"325 W Liberty St",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off pints","$2 off flights","Snack specials"],vibe:"Neighborhood microbrewery with creative small-batch beers and a chill taproom",ph:"(734) 929-4782",lat:42.2794,lng:-83.7518},
   {id:220,name:"Old Town",cat:"Cocktail Bar",reg:"ann-arbor",town:"Ann Arbor",addr:"122 W Liberty St",hh:{s:"10:00 PM",e:"12:00 AM",d:["Sunday","Monday","Tuesday","Wednesday","Thursday"]},deals:["50% off select drinks","Monday $1 off Michigan alcohol"],vibe:"Late-night happy hour spot with a funky vibe and cheap drinks after 10",ph:"(734) 662-9291",lat:42.2800,lng:-83.7503},
-  {id:301,name:"Grey Ghost",cat:"Restaurant",reg:"detroit",town:"Detroit",addr:"47 Watson St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$8 cocktails","$5 draft beers","$7 wine","Cheeseburger sliders & crispy pork belly"],vibe:"Upscale Brush Park gem — elevated comfort food and craft cocktails at happy hour prices",feat:true,ph:"(313) 262-6534",lat:42.3455,lng:-83.0530},
+  {id:301,name:"Grey Ghost",cat:"Restaurant",reg:"detroit",town:"Detroit",addr:"47 Watson St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$8 cocktails","$5 draft beers","$7 wine","Cheeseburger sliders & crispy pork belly"],vibe:"Brush Park restaurant with comfort food and craft cocktails at happy hour prices",feat:true,ph:"(313) 262-6534",lat:42.3455,lng:-83.0530},
   {id:302,name:"The Sugar House",cat:"Cocktail Bar",reg:"detroit",town:"Detroit",addr:"2130 Michigan Ave",hh:{s:"5:00 PM",e:"7:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$8 classic cocktails","$5 draft beer","Seasonal specials"],vibe:"Detroit's premier craft cocktail bar in Corktown — speakeasy vibes done right",ph:"(313) 962-0123",lat:42.3275,lng:-83.0714},
   {id:303,name:"Batch Brewing Company",cat:"Brewery",reg:"detroit",town:"Detroit",addr:"1400 Porter St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off pints","$2 off flights","Rotating food specials"],vibe:"Corktown microbrewery with creative small-batch beers and a neighborhood feel",ph:"(313) 338-8008",lat:42.3279,lng:-83.0679,col:["late"]},
   {id:304,name:"HopCat Detroit",cat:"Taproom",reg:"detroit",town:"Detroit",addr:"4265 Woodward Ave",hh:{s:"3:00 PM",e:"5:30 PM",d:["Monday","Tuesday","Wednesday","Thursday"]},deals:["50% off select apps","$4 draft beers","$6 specialty drinks","Thu $9 burger + fries + draft"],vibe:"Midtown outpost with 130 taps — Michigan's largest craft beer selection",ph:"(313) 769-8828",lat:42.3530,lng:-83.0653},
@@ -271,13 +271,13 @@ const L=[
   // === SAGINAW / BAY CITY / MIDLAND ===
   {id:901,name:"WhichCraft Taproom",cat:"Taproom",reg:"tri-cities",town:"Midland",addr:"124 Ashman St",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off all Michigan drafts","$2 off flights","Panini specials"],vibe:"80+ Michigan craft beers with 40 on tap — every single drink is made in Michigan",ph:"(989) 832-3395",lat:43.6156,lng:-84.2472,feat:true},
   {id:902,name:"Harvey's Grill & Bar",cat:"Restaurant",reg:"tri-cities",town:"Saginaw",addr:"3055 Tittabawassee Rd",hh:{s:"3:00 PM",e:"7:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$2 off cocktails","$4 domestic drafts","Discounted appetizers"],vibe:"Saginaw's go-to for after-work happy hour with generous portions and a full bar",ph:"(989) 793-0100",lat:43.4377,lng:-84.0160,col:["late"]},
-  {id:903,name:"Prost Wine Bar & Charcuterie",cat:"Wine Bar",reg:"tri-cities",town:"Bay City",addr:"1000 Saginaw St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday"]},deals:["$3 off wine flights","$5 featured wines","Charcuterie board specials"],vibe:"Bay City's upscale wine destination with curated boards and an intimate atmosphere",ph:"(989) 414-4010",lat:43.5947,lng:-83.8883},
+  {id:903,name:"Prost Wine Bar & Charcuterie",cat:"Wine Bar",reg:"tri-cities",town:"Bay City",addr:"1000 Saginaw St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday"]},deals:["$3 off wine flights","$5 featured wines","Charcuterie board specials"],vibe:"Bay City wine bar with cheese boards and an intimate room",ph:"(989) 414-4010",lat:43.5947,lng:-83.8883},
   {id:904,name:"Retro Rocks",cat:"Restaurant",reg:"tri-cities",town:"Saginaw",addr:"5800 Gratiot Rd",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$4 domestic bottles","$2 off craft drafts","Half-off select apps"],vibe:"Nostalgic tunes meet gourmet flavors — Saginaw's most unique dining and nightlife experience",ph:"(989) 249-9090",lat:43.4310,lng:-83.9570},
   {id:905,name:"Old City Hall",cat:"Restaurant",reg:"tri-cities",town:"Bay City",addr:"814 Saginaw St",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$2 off Michigan beers","$5 appetizer specials","Discounted wine pours"],vibe:"Bay City staple in a historic setting with a solid Michigan craft beer selection",ph:"(989) 893-4505",lat:43.5936,lng:-83.8877},
   {id:906,name:"Big Ugly Fish",cat:"Restaurant",reg:"tri-cities",town:"Saginaw",addr:"7387 Gratiot Rd",hh:{s:"3:00 PM",e:"6:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$5 swordfish skewers","$2 off all cocktails","$4 domestic drafts"],vibe:"Great river views and surprisingly elegant seafood — the swordfish skewer is a must",ph:"(989) 793-3474",lat:43.4250,lng:-83.9470,col:["patio"]},
   {id:907,name:"Merl's Tavern",cat:"Restaurant",reg:"tri-cities",town:"Saginaw",addr:"301 S Hamilton St",hh:{s:"3:00 PM",e:"7:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$3 wells","$2 PBR cans","$1 off all drafts"],vibe:"Cool destination dive bar with cheap drinks, a great atmosphere, and the friendliest staff in Saginaw",ph:"(989) 752-8050",lat:43.4185,lng:-83.9505,col:["late"]},
   {id:908,name:"Frick's Sports Bar",cat:"Restaurant",reg:"tri-cities",town:"Midland",addr:"4408 Saginaw Rd",hh:{s:"3:00 PM",e:"6:00 PM",d:["Tuesday","Wednesday","Thursday","Friday"]},deals:["$1 off all drinks","$5 loaded nachos","Wing specials"],vibe:"Midland's favorite sports bar with outdoor dining, arcade games, pool tables, and live music weekends",ph:"(989) 486-1712",lat:43.6100,lng:-84.2680},
-  {id:909,name:"The Public House",cat:"Cocktail Bar",reg:"tri-cities",town:"Bay City",addr:"901 Saginaw St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Wednesday","Thursday","Friday"]},deals:["$2 off craft cocktails","$5 select beers","Shareable plates specials"],vibe:"Upscale vibes meet tiki flair with craft cocktails and even vegan corn dogs — Bay City's hidden gem",ph:"(989) 891-0090",lat:43.5940,lng:-83.8880},
+  {id:909,name:"The Public House",cat:"Cocktail Bar",reg:"tri-cities",town:"Bay City",addr:"901 Saginaw St",hh:{s:"4:00 PM",e:"6:00 PM",d:["Wednesday","Thursday","Friday"]},deals:["$2 off craft cocktails","$5 select beers","Shareable plates specials"],vibe:"Craft cocktails with a tiki bent, plus vegan corn dogs, in Bay City",ph:"(989) 891-0090",lat:43.5940,lng:-83.8880},
   {id:910,name:"Timbers Bar & Grill",cat:"Restaurant",reg:"tri-cities",town:"Saginaw",addr:"8540 Gratiot Rd",hh:{s:"3:00 PM",e:"7:00 PM",d:["Monday","Tuesday","Wednesday","Thursday","Friday"]},deals:["$4 wells","$3 domestic drafts","Half-off appetizers"],vibe:"Friendly staff, affordable happy hour, and solid bar food — Saginaw's comfortable after-work spot",ph:"(989) 781-2811",lat:43.4200,lng:-83.9350,col:["late"]},
 
   // === FLINT & GENESEE COUNTY ===
@@ -295,8 +295,25 @@ const L=[
 ];
 
 
+
+function Icon({name,size=16,color="currentColor",stroke=1.75}){
+  const common={width:size,height:size,viewBox:"0 0 24 24",fill:"none",stroke:color,strokeWidth:stroke,strokeLinecap:"round",strokeLinejoin:"round","aria-hidden":"true",style:{display:"block",flexShrink:0}};
+  const paths={
+    search:<><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></>,
+    mapPin:<><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></>,
+    heart:<path d="M19.5 12.5 12 20l-7.5-7.5a4.5 4.5 0 0 1 6.4-6.3L12 7l1.1-.8a4.5 4.5 0 0 1 6.4 6.3z"/>,
+    sun:<><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></>,
+    moon:<path d="M21 14.5A8.5 8.5 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5z"/>,
+    dog:<><path d="M10 5.2 8 3.5 5.5 5 7 8v3"/><path d="M14 5.2 16 3.5 18.5 5 17 8v3"/><path d="M7 11v4a5 5 0 0 0 10 0v-4"/><path d="M9 18v3M15 18v3"/></>,
+    live:<circle cx="12" cy="12" r="5" fill={color} stroke="none"/>,
+    phone:<path d="M22 16.9v2a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 3.2 2 2 0 0 1 4.1 1h2a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L7.1 8.6a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/>,
+    check:<path d="m5 13 4 4L19 7"/>,
+  };
+  return <svg {...common}>{paths[name]||null}</svg>;
+}
+
 function Badge({children,color="#2D6A8F",bg="#EDF2F6"}){
-  return <span style={{display:"inline-block",padding:"6px 14px",borderRadius:24,fontSize:18,fontWeight:600,color,background:bg,letterSpacing:0.3,whiteSpace:"nowrap"}}>{children}</span>;
+  return <span style={{display:"inline-block",padding:"4px 9px",borderRadius:6,fontSize:13,fontWeight:600,color,background:bg,letterSpacing:0.2,whiteSpace:"nowrap"}}>{children}</span>;
 }
 
 function trackSpotCta(cta,l,source){
@@ -318,10 +335,10 @@ function Card({l,isT,onMapClick,highlighted,isFav,onToggleFav,dist,onClaim,isLiv
   const slug=toSlug(l.name,l.town);
   return(
     <div id={`card-${l.id}`} className="card-hover" style={{
-      background:"#fff",borderRadius:16,overflow:"hidden",
-      border:highlighted?"2px solid #E8614D":l.feat&&isT?"1.5px solid #E8614D":"1.5px solid #D8E2EA",
-      boxShadow:highlighted?"0 8px 32px rgba(232,97,77,0.2)":"0 2px 12px rgba(45,106,143,0.06)",
-      transition:"all 0.3s ease"
+      background:"#fff",borderRadius:8,overflow:"hidden",
+      border:highlighted?"2px solid #E8614D":l.feat&&isT?"1px solid #E8614D":"1px solid #D8E2EA",
+      boxShadow:"none",
+      transition:"border-color 0.15s ease"
     }}>
       <div style={{padding:"16px 16px 12px"}}>
         <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:10}}>
@@ -331,12 +348,12 @@ function Card({l,isT,onMapClick,highlighted,isFav,onToggleFav,dist,onClaim,isLiv
               <div style={{fontWeight:700,fontSize:"clamp(17px,3.5vw,21px)",color:"#1B2838",lineHeight:1.25,minWidth:0}}>
                 <a href={"/spots/"+slug} style={{color:"#1B2838",textDecoration:"none"}} onMouseOver={e=>e.target.style.color="#E8614D"} onMouseOut={e=>e.target.style.color="#1B2838"}>{l.name}</a>
               </div>
-              <button onClick={(e)=>{e.stopPropagation();onToggleFav(l.id);}} style={{background:"none",border:"none",cursor:"pointer",fontSize:18,padding:"2px",flexShrink:0}} title={isFav?"Remove from favorites":"Add to favorites"} aria-label="Favorite">{isFav?"❤️":"🤍"}</button>
+              <button onClick={(e)=>{e.stopPropagation();onToggleFav(l.id);}} style={{background:"none",border:"none",cursor:"pointer",padding:"2px",flexShrink:0,color:isFav?"#E8614D":"#8AA3B5"}} title={isFav?"Remove from favorites":"Add to favorites"} aria-label="Favorite"><Icon name="heart" size={18} color={isFav?"#E8614D":"#8AA3B5"}/></button>
             </div>
             <div style={{fontSize:15,color:"#6B8A9E",lineHeight:1.4,paddingLeft:16}}>
               {l.town}{l.addr?" · "+l.addr:""}
               {dist!=null&&<span style={{marginLeft:6,color:"#2D6A8F",fontWeight:700,fontSize:14}}>{dist<0.1?"< 0.1":dist.toFixed(1)} mi</span>}
-              {isLive&&<span style={{marginLeft:6,background:"#22C55E",color:"#fff",padding:"2px 8px",borderRadius:10,fontSize:11,fontWeight:700}}>LIVE</span>}
+              {isLive&&<span style={{marginLeft:6,background:"#22C55E",color:"#fff",padding:"2px 8px",borderRadius:8,fontSize:11,fontWeight:700}}>LIVE</span>}
             </div>
           </div>
           <div style={{textAlign:"right",flexShrink:0}}>
@@ -426,13 +443,13 @@ function HappyHourMap({listings,onPinClick,highlightId}){
           <p class="mpp-meta">${escapeMapHtml(l.town)}${l.addr?" · "+escapeMapHtml(l.addr):""} · <strong>${escapeMapHtml(l.cat||"")}</strong></p>
         </div>
         <div class="mpp-body">
-          <div class="mpp-time">${(l.hh&&l.hh.s&&l.hh.e)?escapeMapHtml(l.hh.s)+" – "+escapeMapHtml(l.hh.e):"Hours TBD — call ahead"}</div>
+          <div class="mpp-time">${(l.hh&&l.hh.s&&l.hh.e)?escapeMapHtml(l.hh.s)+" – "+escapeMapHtml(l.hh.e):"Hours TBD. Call ahead"}</div>
           ${vibe}
           ${dealsHtml}
         </div>
         <div class="mpp-btns">
           <a class="mpp-primary" href="/spots/${escapeMapHtml(slug)}" onclick='window.trackCta&&window.trackCta("cta_details",${trackPayload})'>View Details</a>
-          <a class="mpp-secondary" href="${mapsUrl}" target="_blank" rel="noopener" onclick='window.trackCta&&window.trackCta("cta_directions",${trackPayload})'>📍 Directions</a>
+          <a class="mpp-secondary" href="${mapsUrl}" target="_blank" rel="noopener" onclick='window.trackCta&&window.trackCta("cta_directions",${trackPayload})'>Directions</a>
         </div>
       </div>`,{maxWidth:300,minWidth:240});
       marker.on("click",()=>{
@@ -455,7 +472,7 @@ function HappyHourMap({listings,onPinClick,highlightId}){
     setTimeout(()=>m.openPopup(),150);
   },[highlightId]);
 
-  return <div ref={mapRef} style={{width:"100%",height:"100%",borderRadius:16}}/>;
+  return <div ref={mapRef} style={{width:"100%",height:"100%",borderRadius:8}}/>;
 }
 
 function ClaimModal({spot,onClose}){
@@ -513,17 +530,17 @@ function ClaimModal({spot,onClose}){
 
   return(
     <div onClick={onClose} style={{position:"fixed",top:0,left:0,right:0,bottom:0,background:"rgba(0,0,0,0.6)",backdropFilter:"blur(4px)",zIndex:1000,display:"flex",alignItems:"center",justifyContent:"center",padding:24}}>
-      <div onClick={e=>e.stopPropagation()} style={{background:"#fff",borderRadius:20,padding:"32px 20px",maxWidth:520,width:"100%",maxHeight:"85vh",overflow:"auto",boxShadow:"0 24px 80px rgba(0,0,0,0.3)"}}>
+      <div onClick={e=>e.stopPropagation()} style={{background:"#fff",borderRadius:8,padding:"28px 20px",maxWidth:520,width:"100%",maxHeight:"85vh",overflow:"auto",boxShadow:"0 12px 40px rgba(0,0,0,0.22)",border:"1px solid #D8E2EA"}}>
         <h3 className="serif" style={{fontSize:26,fontWeight:700,color:"#1B2838",marginBottom:4,textAlign:"center"}}>Claim {spot.name}</h3>
         <p style={{fontSize:16,color:"#8AA3B5",marginBottom:20,lineHeight:1.5,textAlign:"center"}}>Verify you manage this spot — claim is free. Featured placement is $79/mo after we confirm fit.</p>
         {ok ? (
           <div style={{textAlign:"center"}}>
             <div style={{fontSize:16,fontWeight:700,color:"#16A34A",marginBottom:16}}>Request saved. We’ll follow up shortly.</div>
-            <button onClick={onClose} style={{padding:"14px 24px",borderRadius:12,border:"none",background:"linear-gradient(135deg,#2D6A8F,#E8614D)",color:"#fff",fontWeight:700,fontSize:16,cursor:"pointer"}}>Done</button>
+            <button onClick={onClose} style={{padding:"14px 24px",borderRadius:8,border:"none",background:"#2D6A8F",color:"#fff",fontWeight:700,fontSize:16,cursor:"pointer"}}>Done</button>
           </div>
         ) : (
           <>
-            <div style={{background:"#EFF6FF",border:"1.5px solid #D8E2EA",borderRadius:12,padding:"16px 18px",marginBottom:20}}>
+            <div style={{background:"#EFF6FF",border:"1px solid #D8E2EA",borderRadius:8,padding:"16px 18px",marginBottom:20}}>
               <div style={{fontSize:15,fontWeight:700,color:"#2D6A8F",marginBottom:8}}>What you get</div>
               <div style={{fontSize:15,color:"#4A6274",lineHeight:1.8}}>
                 {["Update deals & hours with priority review","Monthly Call / Directions analytics","Verified owner path + optional $79/mo featured slot"].map((line,i)=><div key={i}>→ {line}</div>)}
@@ -531,7 +548,7 @@ function ClaimModal({spot,onClose}){
             </div>
             <div style={{marginBottom:14}}>
               <label style={{fontSize:15,fontWeight:600,color:"#4A6274",display:"block",marginBottom:4}}>Interest</label>
-              <select value={interest} onChange={e=>setInterest(e.target.value)} style={{width:"100%",padding:"12px 14px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:16,background:"#F5F7FA",boxSizing:"border-box"}}>
+              <select value={interest} onChange={e=>setInterest(e.target.value)} style={{width:"100%",padding:"12px 14px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:16,background:"#F5F7FA",boxSizing:"border-box"}}>
                 <option>Claim existing listing</option>
                 <option>Featured placement</option>
                 <option>Both claim + featured</option>
@@ -545,17 +562,17 @@ function ClaimModal({spot,onClose}){
             ].map(([label,val,set,type],i)=>(
               <div key={i} style={{marginBottom:14}}>
                 <label style={{fontSize:15,fontWeight:600,color:"#4A6274",display:"block",marginBottom:4}}>{label}</label>
-                <input type={type} value={val} onChange={e=>set(e.target.value)} placeholder={label.replace(" *","")} style={{width:"100%",padding:"12px 14px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:16,outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
+                <input type={type} value={val} onChange={e=>set(e.target.value)} placeholder={label.replace(" *","")} style={{width:"100%",padding:"12px 14px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:16,outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
               </div>
             ))}
             <div style={{marginBottom:14}}>
               <label style={{fontSize:15,fontWeight:600,color:"#4A6274",display:"block",marginBottom:4}}>How can we verify you manage this spot?</label>
-              <textarea rows={2} value={notes} onChange={e=>setNotes(e.target.value)} placeholder="e.g. I'm the owner — call the restaurant and ask for me" style={{width:"100%",padding:"12px 14px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:16,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
+              <textarea rows={2} value={notes} onChange={e=>setNotes(e.target.value)} placeholder="e.g. I'm the owner. Call the restaurant and ask for me" style={{width:"100%",padding:"12px 14px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:16,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
             </div>
             {err && <div style={{color:"#E8614D",fontWeight:600,fontSize:14,marginBottom:10}}>{err}</div>}
             <div style={{display:"flex",gap:12,marginTop:12,flexWrap:"wrap"}}>
-              <button onClick={onClose} style={{flex:1,minWidth:120,padding:"14px",borderRadius:12,border:"2px solid #D8E2EA",background:"transparent",color:"#4A6274",fontWeight:600,fontSize:16,cursor:"pointer"}}>Cancel</button>
-              <button disabled={busy} onClick={submit} style={{flex:1.2,minWidth:140,padding:"14px",borderRadius:12,border:"none",background:"linear-gradient(135deg,#2D6A8F,#E8614D)",color:"#fff",fontWeight:700,fontSize:16,cursor:busy?"wait":"pointer",opacity:busy?0.7:1}}>{busy?"Sending…":"Submit request"}</button>
+              <button onClick={onClose} style={{flex:1,minWidth:120,padding:"14px",borderRadius:8,border:"1px solid #D8E2EA",background:"transparent",color:"#4A6274",fontWeight:600,fontSize:16,cursor:"pointer"}}>Cancel</button>
+              <button disabled={busy} onClick={submit} style={{flex:1.2,minWidth:140,padding:"14px",borderRadius:8,border:"none",background:"#2D6A8F",color:"#fff",fontWeight:700,fontSize:16,cursor:busy?"wait":"pointer",opacity:busy?0.7:1}}>{busy?"Sending…":"Submit request"}</button>
             </div>
             <a href={deepLink} style={{display:"block",textAlign:"center",marginTop:14,fontSize:14,fontWeight:600,color:"#2D6A8F",textDecoration:"none"}}>Or continue on the full business form →</a>
           </>
@@ -722,12 +739,12 @@ function App(){
         <div style={{position:"absolute",top:0,left:0,right:0,bottom:0,background:"linear-gradient(to bottom, rgba(10,20,35,0.28) 0%, rgba(10,20,35,0.52) 42%, rgba(10,20,35,0.94) 100%)"}}/>
         <div style={{position:"relative",zIndex:1,height:"100%",display:"flex",flexDirection:"column",justifyContent:"flex-end",padding:"0 20px 36px",maxWidth:1200,margin:"0 auto"}}>
           <div className="fade-up" style={{maxWidth:740}}>
-            <h1 className="serif" style={{fontSize:"clamp(48px, 8vw, 84px)",fontWeight:900,color:"#fff",margin:"0 0 12px 0",lineHeight:0.98,letterSpacing:-1.8}}>Michigan Happy Hour</h1>
+            <h1 className="serif" style={{fontSize:"clamp(44px, 7.5vw, 76px)",fontWeight:800,color:"#fff",margin:"0 0 12px 0",lineHeight:0.98,letterSpacing:-1.6}}>Michigan Happy Hour</h1>
             <p style={{fontSize:"clamp(20px,3.4vw,28px)",color:"#F2F6F9",fontWeight:700,margin:"0 0 10px 0",lineHeight:1.25}}>#1 place to find your next happy hour in Michigan</p>
-            <p style={{fontSize:"clamp(16px,2.8vw,19px)",color:"#B8CBD9",margin:"0 0 22px 0",lineHeight:1.45,maxWidth:540}}>Real hours and specials from Detroit to Mackinac — filter by day, city, or what's live now.</p>
+            <p style={{fontSize:"clamp(16px,2.8vw,19px)",color:"#B8CBD9",margin:"0 0 22px 0",lineHeight:1.45,maxWidth:540}}>Real hours and specials from Detroit to Mackinac. Filter by day, city, or what's live now.</p>
             <div style={{display:"flex",gap:10,flexWrap:"wrap",marginBottom:14}}>
-              <button onClick={scrollToListings} style={{padding:"15px 24px",borderRadius:12,border:"none",background:"linear-gradient(135deg,#E8614D,#F0806E)",color:"#fff",fontWeight:800,fontSize:16,cursor:"pointer"}}>Browse {listings.length} spots</button>
-              <a href="/map/" style={{padding:"15px 22px",borderRadius:12,border:"1.5px solid rgba(255,255,255,0.28)",background:"rgba(255,255,255,0.1)",color:"#fff",fontWeight:700,fontSize:16,textDecoration:"none"}}>Open map</a>
+              <button onClick={scrollToListings} style={{padding:"15px 24px",borderRadius:8,border:"none",background:"#E8614D",color:"#fff",fontWeight:800,fontSize:16,cursor:"pointer"}} onMouseOver={e=>e.currentTarget.style.background="#D45542"} onMouseOut={e=>e.currentTarget.style.background="#E8614D"}>Browse {listings.length} spots</button>
+              <a href="/map/" style={{padding:"15px 22px",borderRadius:8,border:"1px solid rgba(255,255,255,0.28)",background:"rgba(255,255,255,0.1)",color:"#fff",fontWeight:700,fontSize:16,textDecoration:"none"}}>Open map</a>
             </div>
             <div style={{fontSize:14,color:"#8AA3B5",fontWeight:600}}>{REGIONS.length-1} regions · {listings.length} listings · Updated weekly</div>
           </div>
@@ -738,7 +755,7 @@ function App(){
       <main style={{maxWidth:1200,margin:"0 auto",padding:"12px 16px 0"}}>
         {/* Happening today — above the fold strip from cached listings (weekday = TODAY) */}
         {happeningToday.length>0&&(
-          <section aria-label={`Happening today — ${TODAY}`} style={{margin:"4px 0 8px",padding:"14px 14px 12px",background:"linear-gradient(135deg,#FFF8F3,#EFF6FF)",border:"1.5px solid #F0D0C4",borderRadius:14}}>
+          <section aria-label={`Happening today — ${TODAY}`} style={{margin:"4px 0 8px",padding:"14px 14px 12px",background:"#F7F8FA",border:"1px solid #D8E2EA",borderRadius:8}}>
             <div style={{display:"flex",alignItems:"baseline",justifyContent:"space-between",gap:10,flexWrap:"wrap",marginBottom:10}}>
               <h2 className="serif" style={{fontSize:20,fontWeight:800,color:"#1B2838",margin:0}}>Happening today</h2>
               <span style={{fontSize:13,fontWeight:700,color:"#8AA3B5",textTransform:"uppercase",letterSpacing:"0.04em"}}>{TODAY} · {happeningToday.length}+ verified windows</span>
@@ -748,7 +765,7 @@ function App(){
                 const slug=l.spot_path?String(l.spot_path).split("/").pop().replace(/\.html$/,""):toSlug(l.name,l.town);
                 const deal=(l.deals||[]).find(d=>{const s=String(d||"").toLowerCase();return s&&!s.includes("ask about")&&!s.includes("call for")&&!s.includes("not verified");})||"";
                 return (
-                  <a key={l.id||slug} href={`/spots/${slug}`} style={{flex:"0 0 min(78%,260px)",background:"#fff",border:"1.5px solid #D8E2EA",borderRadius:12,padding:"12px 14px",textDecoration:"none",color:"inherit",scrollSnapAlign:"start"}}>
+                  <a key={l.id||slug} href={`/spots/${slug}`} style={{flex:"0 0 min(78%,260px)",background:"#fff",border:"1px solid #D8E2EA",borderRadius:8,padding:"12px 14px",textDecoration:"none",color:"inherit",scrollSnapAlign:"start"}}>
                     <div style={{fontSize:15,fontWeight:800,color:"#1B2838",lineHeight:1.25,marginBottom:2}}>{l.name}</div>
                     <div style={{fontSize:13,color:"#6B8A9E",marginBottom:6}}>{l.town} · {l.hh.s}–{l.hh.e}</div>
                     {deal?<div style={{fontSize:13,color:"#E8614D",fontWeight:600,lineHeight:1.35}}>{deal}</div>:null}
@@ -764,7 +781,7 @@ function App(){
         <div style={{display:"flex",gap:6,padding:"14px 0 18px",overflowX:"auto"}}>
           {DAYS.map((d,i)=>{
             const isA=day===d,isC=i===TI;
-            return <button key={d} onClick={()=>setDay(d)} style={{padding:"8px 14px",borderRadius:28,border:isA?"none":"1.5px solid #D8E2EA",background:isA?"linear-gradient(135deg,#2D6A8F,#E8614D)":"#fff",color:isA?"#fff":"#4A6274",fontWeight:isA?700:500,fontSize:15,cursor:"pointer",whiteSpace:"nowrap",flexShrink:0,boxShadow:isA?"0 4px 16px rgba(45,106,143,0.3)":"none",position:"relative"}}>
+            return <button key={d} onClick={()=>setDay(d)} style={{padding:"8px 12px",borderRadius:6,border:isA?"1px solid #2D6A8F":"1px solid #D8E2EA",background:isA?"#2D6A8F":"#fff",color:isA?"#fff":"#4A6274",fontWeight:isA?700:500,fontSize:15,cursor:"pointer",whiteSpace:"nowrap",flexShrink:0,boxShadow:"none",position:"relative"}}>
               {d.slice(0,3)}
               {isC&&!isA&&<span style={{position:"absolute",bottom:4,left:"50%",transform:"translateX(-50%)",width:6,height:6,borderRadius:"50%",background:"#E8614D"}}/>}
             </button>;
@@ -773,7 +790,7 @@ function App(){
 
         {/* Region cards — each region is its own landing URL; All Regions filters homepage */}
         {(reg!=="all"||regionNote)&&(
-          <div style={{display:"flex",flexWrap:"wrap",alignItems:"center",gap:8,marginBottom:10,padding:"10px 12px",background:"#EFF6FF",border:"1.5px solid #BFDBFE",borderRadius:12}}>
+          <div style={{display:"flex",flexWrap:"wrap",alignItems:"center",gap:8,marginBottom:10,padding:"10px 12px",background:"#F0F4F8",border:"1px solid #D8E2EA",borderRadius:8}}>
             <span style={{fontSize:14,color:"#1B2838",fontWeight:600}}>
               {reg==="all"?"Statewide":`Showing ${REGIONS.find(r=>r.id===reg)?.name||reg}`}
               {regionNote?` · ${regionNote}`:""}
@@ -787,15 +804,14 @@ function App(){
           {REGIONS.map(r=>{
             const isA=reg===r.id,cnt=r.id==="all"?(rc.all||0):(rc[r.id]||0);
             const hub=r.id==="all"?null:`/regions/${r.id}`;
-            const shellStyle={padding:0,borderRadius:12,border:isA?"3px solid #E8614D":"2px solid transparent",background:"#000",cursor:"pointer",overflow:"hidden",position:"absolute",inset:0,width:"100%",height:"100%",transition:"all 0.2s ease",boxShadow:isA?"0 4px 20px rgba(232,97,77,0.3)":"0 2px 8px rgba(0,0,0,0.1)",display:"block",textDecoration:"none"};
+            const shellStyle={padding:0,borderRadius:6,border:isA?"2px solid #E8614D":"1px solid rgba(0,0,0,0.15)",background:"#000",cursor:"pointer",overflow:"hidden",position:"absolute",inset:0,width:"100%",height:"100%",transition:"border-color 0.15s ease",boxShadow:"none",display:"block",textDecoration:"none"};
             const cardInner=(
               <span style={{display:"block",position:"absolute",inset:0}}>
                 <img src={r.img} alt="" style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",objectFit:"cover",opacity:isA?0.35:0.3}}/>
                 <div style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",background:"linear-gradient(to top,rgba(0,0,0,0.7) 0%,rgba(0,0,0,0.3) 100%)"}}></div>
-                <div style={{position:"relative",zIndex:1,height:"100%",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:1,padding:"6px 10px"}}>
-                  <span style={{fontSize:18}} aria-hidden="true">{r.emoji}</span>
-                  <span style={{fontSize:"clamp(13px,2.5vw,16px)",fontWeight:isA?700:600,color:"#fff",textAlign:"center",lineHeight:1.2,textShadow:"0 1px 3px rgba(0,0,0,0.9),0 0 8px rgba(0,0,0,0.5)"}}>{r.name}</span>
-                  <span style={{fontSize:16,color:"#fff",fontWeight:700,textShadow:"0 1px 3px rgba(0,0,0,0.9),0 0 8px rgba(0,0,0,0.5)"}}>{cnt}</span>
+                <div style={{position:"relative",zIndex:1,height:"100%",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:2,padding:"8px 10px"}}>
+                  <span style={{fontSize:"clamp(13px,2.5vw,15px)",fontWeight:isA?700:600,color:"#fff",textAlign:"center",lineHeight:1.2,textShadow:"0 1px 3px rgba(0,0,0,0.9),0 0 8px rgba(0,0,0,0.5)"}}>{r.name}</span>
+                  <span style={{fontSize:13,color:"rgba(255,255,255,0.85)",fontWeight:600,textShadow:"0 1px 3px rgba(0,0,0,0.9)"}}>{cnt} spots</span>
                 </div>
               </span>
             );
@@ -809,27 +825,27 @@ function App(){
           })}
         </div>
         <div style={{display:"flex",flexWrap:"wrap",gap:10,alignItems:"center",margin:"-4px 0 16px"}}>
-          <p style={{fontSize:14,color:"#8AA3B5",fontWeight:500,margin:0,flex:1}}>Each region has its own page you can share — tap a card to open it.</p>
-          <button type="button" onClick={requestLocation} style={{padding:"8px 12px",borderRadius:10,border:"1.5px solid #D8E2EA",background:"#fff",color:"#2D6A8F",fontWeight:700,fontSize:13,cursor:"pointer",whiteSpace:"nowrap"}}>{locLoading?"Detecting…":"📍 Use my location"}</button>
+          <p style={{fontSize:14,color:"#8AA3B5",fontWeight:500,margin:0,flex:1}}>Each region has its own page you can share. Tap a card to open it.</p>
+          <button type="button" onClick={requestLocation} style={{padding:"8px 12px",borderRadius:8,border:"1px solid #D8E2EA",background:"#fff",color:"#2D6A8F",fontWeight:700,fontSize:13,cursor:"pointer",whiteSpace:"nowrap"}}>{locLoading?"Detecting…":"Use my location"}</button>
         </div>
 
         {/* Search & filters */}
-        <div id="listings-top" style={{background:"#fff",borderRadius:14,padding:"10px 12px",marginBottom:12,border:"1.5px solid #D8E2EA",boxShadow:"0 2px 12px rgba(45,106,143,0.04)"}}>
+        <div id="listings-top" style={{background:"#fff",borderRadius:8,padding:"10px 12px",marginBottom:12,border:"1px solid #D8E2EA"}}>
           <div style={{position:"relative"}}>
-            <span style={{position:"absolute",left:12,top:"50%",transform:"translateY(-50%)",fontSize:18,pointerEvents:"none"}}>🔍</span>
-            <input type="text" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search spots, towns, deals..." style={{width:"100%",padding:"12px 12px 12px 40px",borderRadius:10,border:"1.5px solid #D8E2EA",fontSize:16,color:"#1B2838",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}} onFocus={e=>e.target.style.borderColor="#E8614D"} onBlur={e=>e.target.style.borderColor="#D8E2EA"}/>
+            <span style={{position:"absolute",left:12,top:"50%",transform:"translateY(-50%)",pointerEvents:"none",color:"#8AA3B5"}}><Icon name="search" size={18}/></span>
+            <input type="text" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search spots, towns, deals..." style={{width:"100%",padding:"12px 12px 12px 40px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:16,color:"#1B2838",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}} onFocus={e=>e.target.style.borderColor="#E8614D"} onBlur={e=>e.target.style.borderColor="#D8E2EA"}/>
           </div>
           <div style={{display:"flex",gap:6,marginTop:8,alignItems:"center",overflowX:"auto",WebkitOverflowScrolling:"touch",scrollbarWidth:"none",msOverflowStyle:"none"}}>
-            <button onClick={()=>{setShowNow(!showNow);if(!showNow)setDay(TODAY);}} style={{padding:"8px 10px",borderRadius:10,border:showNow?"1.5px solid #22C55E":"1.5px solid #D8E2EA",background:showNow?"#ECFDF5":"#F5F7FA",color:showNow?"#16A34A":"#4A6274",cursor:"pointer",fontWeight:showNow?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}>{"🟢"} Live</button>
-            <button onClick={requestLocation} style={{padding:"8px 10px",borderRadius:10,border:sort==="near"?"1.5px solid #2D6A8F":"1.5px solid #D8E2EA",background:sort==="near"?"#EFF6FF":"#F5F7FA",color:sort==="near"?"#2D6A8F":"#4A6274",cursor:"pointer",fontWeight:sort==="near"?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}>{locLoading?"⏳":"📍"} Near</button>
-            <button onClick={()=>setShowFavs(!showFavs)} style={{padding:"8px 10px",borderRadius:10,border:showFavs?"1.5px solid #E8614D":"1.5px solid #D8E2EA",background:showFavs?"#FFF0ED":"#F5F7FA",color:showFavs?"#E8614D":"#4A6274",cursor:"pointer",fontWeight:showFavs?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}>{showFavs?"❤️":"🤍"}{favs.length>0?" "+favs.length:""}</button>
-            <button onClick={()=>setColFilter(colFilter==="patio"?null:"patio")} style={{padding:"8px 10px",borderRadius:10,border:colFilter==="patio"?"1.5px solid #F59E0B":"1.5px solid #D8E2EA",background:colFilter==="patio"?"#FFFBEB":"#F5F7FA",color:colFilter==="patio"?"#D97706":"#4A6274",cursor:"pointer",fontWeight:colFilter==="patio"?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}>{"☀️"} Patios</button>
-            <button onClick={()=>setColFilter(colFilter==="late"?null:"late")} style={{padding:"8px 10px",borderRadius:10,border:colFilter==="late"?"1.5px solid #2D6A8F":"1.5px solid #D8E2EA",background:colFilter==="late"?"#EFF6FF":"#F5F7FA",color:colFilter==="late"?"#2D6A8F":"#4A6274",cursor:"pointer",fontWeight:colFilter==="late"?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}>{"🌙"} Late</button>
-            <button onClick={()=>setDogOnly(!dogOnly)} style={{padding:"8px 10px",borderRadius:10,border:dogOnly?"1.5px solid #C2410C":"1.5px solid #D8E2EA",background:dogOnly?"#FFF7ED":"#F5F7FA",color:dogOnly?"#C2410C":"#4A6274",cursor:"pointer",fontWeight:dogOnly?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}>{"🐕"} Dogs</button>
-            <select value={cat} onChange={e=>setCat(e.target.value)} style={{padding:"8px 10px",borderRadius:10,border:"1.5px solid #D8E2EA",fontSize:14,color:"#4A6274",background:"#F5F7FA",cursor:"pointer",fontWeight:500,minWidth:0}}>
+            <button onClick={()=>{setShowNow(!showNow);if(!showNow)setDay(TODAY);}} style={{padding:"8px 10px",borderRadius:8,border:showNow?"1.5px solid #22C55E":"1.5px solid #D8E2EA",background:showNow?"#ECFDF5":"#F5F7FA",color:showNow?"#16A34A":"#4A6274",cursor:"pointer",fontWeight:showNow?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}><Icon name="live" size={10} color={showNow?"#16A34A":"#8AA3B5"}/> Live</button>
+            <button onClick={requestLocation} style={{padding:"8px 10px",borderRadius:8,border:sort==="near"?"1.5px solid #2D6A8F":"1.5px solid #D8E2EA",background:sort==="near"?"#EFF6FF":"#F5F7FA",color:sort==="near"?"#2D6A8F":"#4A6274",cursor:"pointer",fontWeight:sort==="near"?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}><Icon name="mapPin" size={14}/> Near</button>
+            <button onClick={()=>setShowFavs(!showFavs)} style={{padding:"8px 10px",borderRadius:8,border:showFavs?"1.5px solid #E8614D":"1.5px solid #D8E2EA",background:showFavs?"#FFF0ED":"#F5F7FA",color:showFavs?"#E8614D":"#4A6274",cursor:"pointer",fontWeight:showFavs?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}><Icon name="heart" size={14} color={showFavs?"#E8614D":"currentColor"}/>{favs.length>0?" "+favs.length:""}</button>
+            <button onClick={()=>setColFilter(colFilter==="patio"?null:"patio")} style={{padding:"8px 10px",borderRadius:8,border:colFilter==="patio"?"1.5px solid #F59E0B":"1.5px solid #D8E2EA",background:colFilter==="patio"?"#FFFBEB":"#F5F7FA",color:colFilter==="patio"?"#D97706":"#4A6274",cursor:"pointer",fontWeight:colFilter==="patio"?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}><Icon name="sun" size={14}/> Patios</button>
+            <button onClick={()=>setColFilter(colFilter==="late"?null:"late")} style={{padding:"8px 10px",borderRadius:8,border:colFilter==="late"?"1.5px solid #2D6A8F":"1.5px solid #D8E2EA",background:colFilter==="late"?"#EFF6FF":"#F5F7FA",color:colFilter==="late"?"#2D6A8F":"#4A6274",cursor:"pointer",fontWeight:colFilter==="late"?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}><Icon name="moon" size={14}/> Late</button>
+            <button onClick={()=>setDogOnly(!dogOnly)} style={{padding:"8px 10px",borderRadius:8,border:dogOnly?"1.5px solid #C2410C":"1.5px solid #D8E2EA",background:dogOnly?"#FFF7ED":"#F5F7FA",color:dogOnly?"#C2410C":"#4A6274",cursor:"pointer",fontWeight:dogOnly?700:500,fontSize:14,whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:4}}><Icon name="dog" size={14}/> Dogs</button>
+            <select value={cat} onChange={e=>setCat(e.target.value)} style={{padding:"8px 10px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:14,color:"#4A6274",background:"#F5F7FA",cursor:"pointer",fontWeight:500,minWidth:0}}>
               {CATS.map(c=><option key={c} value={c}>{c==="All"?"All Types":c}</option>)}
             </select>
-            <select value={sort} onChange={e=>setSort(e.target.value)} style={{padding:"8px 10px",borderRadius:10,border:"1.5px solid #D8E2EA",fontSize:14,color:"#4A6274",background:"#F5F7FA",cursor:"pointer",fontWeight:500,minWidth:0}}>
+            <select value={sort} onChange={e=>setSort(e.target.value)} style={{padding:"8px 10px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:14,color:"#4A6274",background:"#F5F7FA",cursor:"pointer",fontWeight:500,minWidth:0}}>
               <option value="region">By Region</option>
               <option value="near">Near Me</option>
               <option value="name">A–Z</option>
@@ -847,43 +863,43 @@ function App(){
             if(!fl||(!fl.hh.d.includes(day)&&!showFavs))return null;
             const isT=day===TODAY;
             const mono=fl.name.split(" ").filter(w=>!["the","a","an","&","by","of"].includes(w.toLowerCase())).slice(0,2).map(w=>w[0]).join("");
-            return <div style={{background:"#fff",borderRadius:16,overflow:"hidden",border:"1.5px solid #E8614D",boxShadow:"0 4px 24px rgba(232,97,77,0.08)"}}>
-              <div style={{background:"linear-gradient(135deg,#E8614D,#F0806E)",color:"#fff",padding:"6px 16px",fontSize:13,fontWeight:700,letterSpacing:0.5,display:"flex",alignItems:"center",gap:5}}>⭐ FEATURED HAPPY HOUR</div>
+            return <div style={{background:"#fff",borderRadius:8,overflow:"hidden",border:"1px solid #E8614D"}}>
+              <div style={{background:"#E8614D",color:"#fff",padding:"6px 16px",fontSize:13,fontWeight:700,letterSpacing:0.5,display:"flex",alignItems:"center",gap:5}}>FEATURED</div>
               <div style={{padding:"16px 16px 14px"}}>
                 <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:8}}>
-                  <div style={{width:40,height:40,borderRadius:10,background:"linear-gradient(135deg,#2D6A8F,#E8614D)",display:"flex",alignItems:"center",justifyContent:"center",color:"#fff",fontWeight:800,fontSize:16,flexShrink:0}}>{mono}</div>
+                  <div style={{width:40,height:40,borderRadius:6,background:"#2D6A8F",display:"flex",alignItems:"center",justifyContent:"center",color:"#fff",fontWeight:800,fontSize:16,flexShrink:0}}>{mono}</div>
                   <div style={{minWidth:0}}>
                     <div style={{fontWeight:700,fontSize:"clamp(18px,4vw,22px)",color:"#1B2838",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis"}}>{fl.name}</div>
-                    <div style={{fontSize:15,color:"#6B8A9E"}}>📍 {fl.town}, MI</div>
+                    <div style={{fontSize:15,color:"#6B8A9E"}}>{fl.town}, MI</div>
                   </div>
                 </div>
                 <p style={{fontSize:16,color:"#4A6274",fontStyle:"italic",margin:"10px 0",lineHeight:1.5}}>"{fl.vibe}"</p>
                 <div style={{display:"flex",flexWrap:"wrap",gap:"4px 12px",marginBottom:10}}>
-                  {fl.deals.slice(0,3).map((d,i)=><span key={i} style={{fontSize:14,color:"#2D6A8F",fontWeight:600,display:"flex",alignItems:"center",gap:4}}>✔️ {d}</span>)}
+                  {fl.deals.slice(0,3).map((d,i)=><span key={i} style={{fontSize:14,color:"#2D6A8F",fontWeight:600,display:"flex",alignItems:"center",gap:4}}><Icon name="check" size={14} color="#2D6A8F"/> {d}</span>)}
                 </div>
                 <div style={{fontSize:15,color:"#6B8A9E",marginBottom:12}}>
                   <span style={{fontWeight:700,color:isT?"#E8614D":"#4A6274"}}>Happy Hour: </span>{(fl.hh.s&&fl.hh.e)?(fl.hh.s+"–"+fl.hh.e):( "Hours TBD")} · {(fl.hh.s&&fl.hh.e)?(fl.hh.d.length===7?"Every day":fl.hh.d.length+" days/week"):"call ahead"}
                 </div>
                 <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>
-                  <button onClick={()=>{trackSpotCta("cta_call",fl,"featured");if(fl.ph)window.location.href="tel:"+fl.ph;}} style={{flex:"1 1 auto",minWidth:0,padding:"10px 14px",borderRadius:10,border:"1.5px solid #D8E2EA",background:"#F5F7FA",color:"#4A6274",fontWeight:600,fontSize:14,cursor:"pointer",display:"flex",alignItems:"center",justifyContent:"center",gap:5}}>📞 {fl.ph}</button>
-                  <button onClick={()=>{trackSpotCta("cta_details",fl,"featured");const el=document.getElementById("card-"+fl.id);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.style.boxShadow="0 0 0 3px #E8614D";setTimeout(()=>el.style.boxShadow="",2500);}}} style={{flex:"1 1 auto",minWidth:0,padding:"10px 14px",borderRadius:10,border:"none",background:"linear-gradient(135deg,#2D6A8F,#E8614D)",color:"#fff",fontWeight:600,fontSize:14,cursor:"pointer"}}>See Full Details ↓</button>
+                  <button onClick={()=>{trackSpotCta("cta_call",fl,"featured");if(fl.ph)window.location.href="tel:"+fl.ph;}} style={{flex:"1 1 auto",minWidth:0,padding:"10px 14px",borderRadius:8,border:"1px solid #D8E2EA",background:"#F5F7FA",color:"#4A6274",fontWeight:600,fontSize:14,cursor:"pointer",display:"flex",alignItems:"center",justifyContent:"center",gap:5}}><Icon name="phone" size={14}/> {fl.ph}</button>
+                  <button onClick={()=>{trackSpotCta("cta_details",fl,"featured");const el=document.getElementById("card-"+fl.id);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.style.boxShadow="0 0 0 3px #E8614D";setTimeout(()=>el.style.boxShadow="",2500);}}} style={{flex:"1 1 auto",minWidth:0,padding:"10px 14px",borderRadius:8,border:"none",background:"#2D6A8F",color:"#fff",fontWeight:600,fontSize:14,cursor:"pointer"}}>See Full Details ↓</button>
                 </div>
               </div>
             </div>;
           })()}
           {/* Promo Card */}
-          <div style={{background:"#fff",borderRadius:16,overflow:"hidden",border:"1.5px solid #D8E2EA",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",padding:"24px 20px",textAlign:"center",minHeight:160}}>
-            <div style={{fontSize:36,marginBottom:8}}>📣</div>
+          <div style={{background:"#fff",borderRadius:8,overflow:"hidden",border:"1px solid #D8E2EA",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",padding:"24px 20px",textAlign:"center",minHeight:160}}>
+            <div style={{fontSize:13,fontWeight:700,letterSpacing:"0.06em",textTransform:"uppercase",color:"#8AA3B5",marginBottom:8}}>For owners</div>
             <div style={{fontSize:18,fontWeight:700,color:"#1B2838",marginBottom:4}}>Feature Your Spot Here</div>
             <p style={{fontSize:15,color:"#6B8A9E",lineHeight:1.5,marginBottom:14,maxWidth:280}}>Claim free, or feature from $79/mo with monthly click stats and top placement in your region.</p>
-            <a href="/for-business/?interest=featured#claim" style={{padding:"10px 24px",borderRadius:10,border:"1.5px solid #E8614D",background:"transparent",color:"#E8614D",fontWeight:700,fontSize:15,textDecoration:"none",display:"inline-block"}}>Feature from $79/mo →</a>
+            <a href="/for-business/?interest=featured#claim" style={{padding:"10px 24px",borderRadius:8,border:"1px solid #E8614D",background:"transparent",color:"#E8614D",fontWeight:700,fontSize:15,textDecoration:"none",display:"inline-block"}}>Feature from $79/mo →</a>
           </div>
         </div>
 
         {/* Count */}
         <div style={{padding:"6px 4px 12px",display:"flex",justifyContent:"space-between",alignItems:"center"}}>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:6}}>
-            <span style={{fontSize:16,color:"#6B8A9E",fontWeight:600}}>{showNow?"🟢 ":showFavs?"❤️ ":colFilter==="patio"?"☀️ ":colFilter==="late"?"🌙 ":dogOnly?"🐕 ":""}{filtered.length} {showFavs?"favorite":colFilter==="patio"?"patio spot":colFilter==="late"?"late-night spot":dogOnly?"dog-friendly spot":"spot"}{filtered.length!==1?"s":""}{showNow?" live right now":" on "+day}{reg!=="all"?` in ${REGIONS.find(r=>r.id===reg)?.name}`:""}</span>
+            <span style={{fontSize:16,color:"#6B8A9E",fontWeight:600}}>{showNow?"Live · ":showFavs?"Favorites · ":colFilter==="patio"?"Patios · ":colFilter==="late"?"Late · ":dogOnly?"Dogs · ":""}{filtered.length} {showFavs?"favorite":colFilter==="patio"?"patio spot":colFilter==="late"?"late-night spot":dogOnly?"dog-friendly spot":"spot"}{filtered.length!==1?"s":""}{showNow?" live right now":" on "+day}{reg!=="all"?` in ${REGIONS.find(r=>r.id===reg)?.name}`:""}</span>
             <span style={{fontSize:12,color:"#A8BFCC",fontWeight:500}}>Updated weekly</span>
           </div>
         </div>
@@ -892,16 +908,14 @@ function App(){
         <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,500px),1fr))",gap:14,paddingBottom:32}}>
           {filtered.length===0?(
             <div style={{textAlign:"center",padding:"64px 24px",color:"#8AA3B5",gridColumn:"1/-1"}}>
-              <div style={{fontSize:56,marginBottom:16}}>🍷</div>
-              <div style={{fontSize:24,fontWeight:600,marginBottom:8,color:"#4A6274"}}>No happy hours found</div>
+              <div style={{fontSize:24,fontWeight:700,marginBottom:8,color:"#4A6274"}}>No happy hours found</div>
               <div style={{fontSize:19}}>Try a different day, region, or filter.</div>
             </div>
           ):grouped?Object.entries(grouped).map(([rid,lsts])=>{
             const rg=REGIONS.find(r=>r.id===rid);
             return <React.Fragment key={rid}>
-              <div style={{gridColumn:"1/-1",display:"flex",alignItems:"center",gap:12,padding:"20px 0 10px",borderBottom:"3px solid #D8E2EA"}}>
-                <span style={{fontSize:28}}>{rg?.emoji}</span>
-                <span className="serif" style={{fontSize:26,fontWeight:700,color:"#1B2838"}}>{rg?.name}</span>
+              <div style={{gridColumn:"1/-1",display:"flex",alignItems:"center",gap:12,padding:"20px 0 10px",borderBottom:"1px solid #D8E2EA"}}>
+                <span className="serif" style={{fontSize:22,fontWeight:700,color:"#1B2838"}}>{rg?.name}</span>
                 <span style={{fontSize:18,color:"#8AA3B5",fontWeight:500,marginLeft:"auto"}}>{lsts.length} spot{lsts.length!==1?"s":""}</span>
               </div>
               {lsts.map(l=><Card key={l.id} l={l} isT={day===TODAY} onMapClick={handleMapCardClick} highlighted={mapHighlight===l.id} isFav={favs.includes(l.id)} onToggleFav={toggleFav} dist={sort==="near"&&userLoc?getDist(l):null} onClaim={(spot)=>setClaimModal(spot)} isLive={isHappeningNow(l)}/>)}
@@ -910,15 +924,15 @@ function App(){
         </div>
 
         {/* ===== INTERACTIVE MAP ===== */}
-        <div id="map-section" style={{background:"#fff",borderRadius:20,overflow:"hidden",marginBottom:24,border:"1.5px solid #D8E2EA",boxShadow:"0 4px 20px rgba(45,106,143,0.08)"}}>
-          <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 20px",borderBottom:"1.5px solid #E2EBF0",gap:12,flexWrap:"wrap"}}>
+        <div id="map-section" style={{background:"#fff",borderRadius:8,overflow:"hidden",marginBottom:24,border:"1px solid #D8E2EA"}}>
+          <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 20px",borderBottom:"1px solid #E2EBF0",gap:12,flexWrap:"wrap"}}>
             <div>
-              <div className="serif" style={{fontSize:22,fontWeight:700,color:"#1B2838"}}>Explore the map</div>
+              <div className="serif" style={{fontSize:22,fontWeight:700,color:"#1B2838"}}>Happy hour map</div>
               <div style={{fontSize:14,color:"#8AA3B5",fontWeight:500,marginTop:2}}>{filtered.length} spots · click a pin for deals</div>
             </div>
             <div style={{display:"flex",gap:8,alignItems:"center"}}>
-              <a href="/map/" style={{padding:"8px 14px",borderRadius:20,border:"1.5px solid #D8E2EA",background:"#fff",fontSize:14,color:"#2D6A8F",fontWeight:700,textDecoration:"none"}}>Full map</a>
-              <button onClick={()=>setShowMap(!showMap)} style={{padding:"8px 16px",borderRadius:20,border:"1.5px solid #D8E2EA",background:"#F5F7FA",fontSize:14,color:"#4A6274",cursor:"pointer",fontWeight:600}}>{showMap?"Hide":"Show"}</button>
+              <a href="/map/" style={{padding:"8px 14px",borderRadius:6,border:"1px solid #D8E2EA",background:"#fff",fontSize:14,color:"#2D6A8F",fontWeight:700,textDecoration:"none"}}>Full map</a>
+              <button onClick={()=>setShowMap(!showMap)} style={{padding:"8px 16px",borderRadius:6,border:"1px solid #D8E2EA",background:"#F5F7FA",fontSize:14,color:"#4A6274",cursor:"pointer",fontWeight:600}}>{showMap?"Hide":"Show"}</button>
             </div>
           </div>
           {showMap && <div style={{height:"min(450px, 60vh)"}}><HappyHourMap listings={filtered} onPinClick={handlePinClick} highlightId={mapHighlight}/></div>}
@@ -936,7 +950,7 @@ function App(){
           </div>
           <div style={{display:"flex",flexWrap:"wrap",gap:8}}>
             {townPages.map(t=>(
-              <a key={t.slug} href={`/towns/${t.slug}`} style={{padding:"10px 16px",borderRadius:24,border:"1.5px solid #D8E2EA",background:"#fff",color:"#4A6274",fontSize:14,fontWeight:600,textDecoration:"none"}}>
+              <a key={t.slug} href={`/towns/${t.slug}`} style={{padding:"8px 12px",borderRadius:6,border:"1px solid #D8E2EA",background:"#fff",color:"#4A6274",fontSize:14,fontWeight:600,textDecoration:"none"}}>
                 {t.name} ({t.withHours})
               </a>
             ))}
@@ -951,103 +965,103 @@ function App(){
             <a href="/blog/" style={{fontSize:14,fontWeight:700,color:"#E8614D",textDecoration:"none"}}>All posts →</a>
           </div>
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,220px),1fr))",gap:10}}>
-            <a href="/blog/detroit-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/detroit-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>UPDATED · CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Detroit happy hours</div>
             </a>
-            <a href="/blog/grand-rapids-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/grand-rapids-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>UPDATED · CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Grand Rapids happy hours</div>
             </a>
-            <a href="/blog/traverse-city-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/traverse-city-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>UPDATED · CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Traverse City happy hours</div>
             </a>
-            <a href="/blog/holiday-new-years-eve-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/holiday-new-years-eve-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>NEW · SEASONAL</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Holiday & NYE happy hours</div>
             </a>
-            <a href="/blog/winter-patio-fireplace-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/winter-patio-fireplace-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>NEW · SEASONAL</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Winter patio & fireplace HH</div>
             </a>
-            <a href="/blog/super-bowl-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/super-bowl-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>NEW · SEASONAL</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Super Bowl watch parties</div>
             </a>
-            <a href="/blog/bay-city-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/bay-city-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Bay City happy hours</div>
             </a>
-            <a href="/blog/royal-oak-ferndale-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/royal-oak-ferndale-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Royal Oak & Ferndale HH</div>
             </a>
-            <a href="/blog/cheap-happy-hour-deals-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/cheap-happy-hour-deals-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>ROUNDUP</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>$5 & under deals</div>
             </a>
-            <a href="/blog/waterfront-patio-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/waterfront-patio-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>ROUNDUP</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Waterfront & patio HH</div>
             </a>
-            <a href="/blog/tri-cities-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/tri-cities-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Tri-Cities happy hours</div>
             </a>
-            <a href="/blog/charlevoix-petoskey-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/charlevoix-petoskey-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Petoskey & Charlevoix</div>
             </a>
-            <a href="/blog/dog-friendly-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/dog-friendly-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>ROUNDUP</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Dog-friendly happy hours</div>
             </a>
-            <a href="/blog/ann-arbor-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/ann-arbor-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Ann Arbor happy hours</div>
             </a>
-            <a href="/blog/lansing-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/lansing-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Lansing happy hours</div>
             </a>
-            <a href="/blog/kalamazoo-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/kalamazoo-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Kalamazoo happy hours</div>
             </a>
-            <a href="/blog/flint-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/flint-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Flint happy hours</div>
             </a>
-            <a href="/blog/holland-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/holland-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Holland happy hours</div>
             </a>
-            <a href="/blog/muskegon-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/muskegon-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Muskegon happy hours</div>
             </a>
-            <a href="/blog/marquette-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/marquette-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Marquette happy hours</div>
             </a>
-            <a href="/blog/detroit-patio-happy-hours" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/detroit-patio-happy-hours" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Detroit patio happy hours</div>
             </a>
-            <a href="/blog/late-night-happy-hour-michigan" style={{display:"block",padding:"16px",borderRadius:14,background:"#fff",border:"1.5px solid #D8E2EA",textDecoration:"none"}}>
+            <a href="/blog/late-night-happy-hour-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Late-night happy hours</div>
             </a>
-            <a href="/collections/best-breweries" style={{display:"block",padding:"16px",borderRadius:14,background:"#FFF7ED",border:"1.5px solid #D4A017",textDecoration:"none"}}>
+            <a href="/collections/best-breweries" style={{display:"block",padding:"16px",borderRadius:8,background:"#FFF7ED",border:"1px solid #D4A017",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#B45309",fontWeight:700,marginBottom:4}}>COLLECTION</div>
               <div style={{fontSize:16,fontWeight:700,color:"#92400E"}}>Best brewery happy hours</div>
             </a>
-            <a href="/collections/best-patios" style={{display:"block",padding:"16px",borderRadius:14,background:"#FFFBEB",border:"1.5px solid #F59E0B",textDecoration:"none"}}>
+            <a href="/collections/best-patios" style={{display:"block",padding:"16px",borderRadius:8,background:"#FFFBEB",border:"1px solid #F59E0B",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#B45309",fontWeight:700,marginBottom:4}}>COLLECTION</div>
               <div style={{fontSize:16,fontWeight:700,color:"#92400E"}}>Best patios & rooftops</div>
             </a>
-            <a href="/collections/best-late-night" style={{display:"block",padding:"16px",borderRadius:14,background:"#EFF6FF",border:"1.5px solid #2D6A8F",textDecoration:"none"}}>
+            <a href="/collections/best-late-night" style={{display:"block",padding:"16px",borderRadius:8,background:"#EFF6FF",border:"1px solid #2D6A8F",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#2D6A8F",fontWeight:700,marginBottom:4}}>COLLECTION</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Late-night happy hours</div>
             </a>
@@ -1055,22 +1069,22 @@ function App(){
         </div>
 
         {/* CTA */}
-        <div style={{position:"relative",borderRadius:20,overflow:"hidden",marginBottom:32,minHeight:280}}>
+        <div style={{position:"relative",borderRadius:8,overflow:"hidden",marginBottom:32,minHeight:280}}>
           <img src="img/chalkboard.jpg" alt="" style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",objectFit:"cover"}}/>
-          <div style={{position:"absolute",top:0,left:0,right:0,bottom:0,background:"linear-gradient(135deg,rgba(8,14,24,0.92),rgba(15,28,42,0.9))"}}/>
+          <div style={{position:"absolute",top:0,left:0,right:0,bottom:0,background:"rgba(10,18,28,0.9)"}}/>
           <div style={{position:"relative",zIndex:1,padding:"40px 24px",textAlign:"center"}}>
             <h3 className="serif" style={{color:"#fff",fontSize:"clamp(24px,5vw,32px)",fontWeight:700,margin:"0 0 12px 0"}}>Own a spot in Michigan?</h3>
-            <p style={{color:"#C5D4E0",fontSize:18,margin:"0 0 28px 0",lineHeight:1.5,maxWidth:480,marginLeft:"auto",marginRight:"auto"}}>List free — or claim &amp; feature your spot with monthly click analytics.</p>
+            <p style={{color:"#C5D4E0",fontSize:18,margin:"0 0 28px 0",lineHeight:1.5,maxWidth:480,marginLeft:"auto",marginRight:"auto"}}>List free, or claim and feature your spot with monthly click analytics.</p>
             <div style={{display:"flex",gap:12,justifyContent:"center",flexWrap:"wrap"}}>
-              <a className="btn-glow" href="/for-business/" style={{padding:"16px 28px",borderRadius:14,border:"none",background:"linear-gradient(135deg,#E8614D,#F0806E)",color:"#fff",fontWeight:700,fontSize:17,textDecoration:"none",boxShadow:"0 6px 24px rgba(232,97,77,0.4)",display:"inline-block"}}>For business</a>
-              <button onClick={()=>setModal(true)} style={{padding:"16px 28px",borderRadius:14,border:"1.5px solid rgba(255,255,255,0.4)",background:"rgba(255,255,255,0.08)",color:"#fff",fontWeight:700,fontSize:17,cursor:"pointer"}}>Quick free submit</button>
+              <a className="btn-glow" href="/for-business/" style={{padding:"16px 28px",borderRadius:8,border:"none",background:"#E8614D",color:"#fff",fontWeight:700,fontSize:17,textDecoration:"none",display:"inline-block"}}>For business</a>
+              <button onClick={()=>setModal(true)} style={{padding:"16px 28px",borderRadius:8,border:"1px solid rgba(255,255,255,0.4)",background:"rgba(255,255,255,0.08)",color:"#fff",fontWeight:700,fontSize:17,cursor:"pointer"}}>Quick free submit</button>
             </div>
             <div style={{marginTop:14}}><a href="/submit/" style={{fontSize:15,color:"#A8BFCC"}}>or use the full submission form &rarr;</a></div>
           </div>
         </div>
 
         {/* Footer */}
-        <footer style={{borderTop:"2px solid #D8E2EA",padding:"32px 0 48px",textAlign:"center"}}>
+        <footer style={{borderTop:"1px solid #D8E2EA",padding:"32px 0 48px",textAlign:"center"}}>
           <div className="serif" style={{fontSize:22,fontWeight:700,color:"#2D6A8F",marginBottom:8}}>MichiganHappyHour.com</div>
           <div style={{display:"flex",justifyContent:"center",gap:20,flexWrap:"wrap",marginBottom:16}}>
             <a href="/blog/" style={{color:"#4A6274",fontWeight:600,fontSize:16,textDecoration:"none"}}>Blog</a>
@@ -1083,19 +1097,19 @@ function App(){
             The most comprehensive happy hour guide in Michigan
             <br/>Built by <a href="https://solutionstud.io/" target="_blank" rel="noopener noreferrer" style={{color:"#E8614D",fontWeight:600,textDecoration:"none"}}>Solution Studio</a>
             <br/>Visit our sister site, <a href="https://traversecitywinetour.com" target="_blank" rel="noopener noreferrer" style={{color:"#E8614D",fontWeight:600,textDecoration:"none"}}>Traverse City Wine Tour</a>
-            <br/>Listings are community-sourced · Hours and deals may change — <a href="/submit/" style={{color:"#E8614D"}}>suggest an update</a>
+            <br/>Listings are community-sourced · Hours and deals may change. <a href="/submit/" style={{color:"#E8614D"}}>suggest an update</a>
             <br/><span style={{color:"#A8BFCC"}}>© 2026 MichiganHappyHour.com</span>
           </div>
         </footer>
 
         {/* Back to Top */}
-        {showTop&&<button onClick={()=>window.scrollTo({top:0,behavior:"smooth"})} style={{position:"fixed",bottom:28,right:28,width:52,height:52,borderRadius:"50%",background:"linear-gradient(135deg,#2D6A8F,#E8614D)",color:"#fff",border:"none",boxShadow:"0 4px 16px rgba(45,106,143,0.3)",cursor:"pointer",fontSize:24,display:"flex",alignItems:"center",justifyContent:"center",zIndex:999,transition:"opacity 0.3s",opacity:0.9}} onMouseOver={e=>e.target.style.opacity=1} onMouseOut={e=>e.target.style.opacity=0.9}>↑</button>}
+        {showTop&&<button onClick={()=>window.scrollTo({top:0,behavior:"smooth"})} style={{position:"fixed",bottom:28,right:28,width:52,height:52,borderRadius:"50%",background:"#2D6A8F",color:"#fff",border:"none",boxShadow:"0 2px 8px rgba(0,0,0,0.18)",cursor:"pointer",fontSize:24,display:"flex",alignItems:"center",justifyContent:"center",zIndex:999,transition:"opacity 0.3s",opacity:0.9}} onMouseOver={e=>e.target.style.opacity=1} onMouseOut={e=>e.target.style.opacity=0.9}>↑</button>}
       </main>
 
       {/* Modal */}
       {modal && (
         <div onClick={()=>setModal(false)} style={{position:"fixed",top:0,left:0,right:0,bottom:0,background:"rgba(0,0,0,0.6)",backdropFilter:"blur(4px)",zIndex:1000,display:"flex",alignItems:"center",justifyContent:"center",padding:24}}>
-          <div onClick={e=>e.stopPropagation()} style={{background:"#fff",borderRadius:20,padding:"32px 20px",maxWidth:520,width:"100%",maxHeight:"85vh",overflow:"auto",boxShadow:"0 24px 80px rgba(0,0,0,0.3)"}}>
+          <div onClick={e=>e.stopPropagation()} style={{background:"#fff",borderRadius:8,padding:"28px 20px",maxWidth:520,width:"100%",maxHeight:"85vh",overflow:"auto",boxShadow:"0 12px 40px rgba(0,0,0,0.22)",border:"1px solid #D8E2EA"}}>
             <h3 className="serif" style={{fontSize:28,fontWeight:700,color:"#1B2838",marginBottom:6}}>Submit Your Happy Hour</h3>
             <p style={{fontSize:18,color:"#8AA3B5",marginBottom:24,lineHeight:1.5}}>We'll verify and add your listing within 48 hours.</p>
             <div id="submit-form-fields">
@@ -1103,16 +1117,16 @@ function App(){
               <div key={i} style={{marginBottom:16}}>
                 <label style={{fontSize:18,fontWeight:600,color:"#4A6274",display:"block",marginBottom:6}}>{label}{["Restaurant / Bar Name","Town / City","Happy Hour Days & Times","Contact Email"].includes(label)&&<span style={{color:"#E8614D"}}> *</span>}</label>
                 {label==="Deals & Specials"?
-                  <textarea id={"sf-"+i} rows={3} placeholder="e.g. $5 wines, half-off apps..." style={{width:"100%",padding:"14px 16px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:18,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>:
+                  <textarea id={"sf-"+i} rows={3} placeholder="e.g. $5 wines, half-off apps..." style={{width:"100%",padding:"14px 16px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:18,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>:
                   label==="Happy Hour Days & Times"?
-                  <textarea id={"sf-"+i} rows={2} placeholder="e.g. Mon-Fri 3-6 PM" style={{width:"100%",padding:"14px 16px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:18,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>:
-                  <input id={"sf-"+i} type={label.includes("Email")?"email":"text"} placeholder={label} style={{width:"100%",padding:"14px 16px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:18,outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
+                  <textarea id={"sf-"+i} rows={2} placeholder="e.g. Mon-Fri 3-6 PM" style={{width:"100%",padding:"14px 16px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:18,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>:
+                  <input id={"sf-"+i} type={label.includes("Email")?"email":"text"} placeholder={label} style={{width:"100%",padding:"14px 16px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:18,outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
                 }
               </div>
             ))}
             <div style={{marginBottom:16}}>
               <label style={{fontSize:18,fontWeight:600,color:"#4A6274",display:"block",marginBottom:6}}>Category</label>
-              <select id="sf-cat" style={{width:"100%",padding:"14px 16px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:18,outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}>
+              <select id="sf-cat" style={{width:"100%",padding:"14px 16px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:18,outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}>
                 <option value="">Select one...</option>
                 <option>Restaurant</option><option>Brewery</option><option>Cocktail Bar</option><option>Wine Bar</option><option>Taproom</option><option>Distillery</option><option>Other</option>
               </select>
@@ -1126,11 +1140,11 @@ function App(){
             </div>
             <div style={{marginBottom:16}}>
               <label style={{fontSize:18,fontWeight:600,color:"#4A6274",display:"block",marginBottom:6}}>Anything else we should know?</label>
-              <textarea id="sf-notes" rows={2} placeholder="Website URL, vibe description, signature drinks..." style={{width:"100%",padding:"14px 16px",borderRadius:10,border:"2px solid #D8E2EA",fontSize:18,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
+              <textarea id="sf-notes" rows={2} placeholder="Website URL, vibe description, signature drinks..." style={{width:"100%",padding:"14px 16px",borderRadius:8,border:"1px solid #D8E2EA",fontSize:18,resize:"vertical",outline:"none",background:"#F5F7FA",boxSizing:"border-box"}}/>
             </div>
             </div>
             <div style={{display:"flex",gap:12,marginTop:24}}>
-              <button onClick={()=>setModal(false)} style={{flex:1,padding:"16px",borderRadius:12,border:"2px solid #D8E2EA",background:"transparent",color:"#4A6274",fontWeight:600,fontSize:18,cursor:"pointer"}}>Cancel</button>
+              <button onClick={()=>setModal(false)} style={{flex:1,padding:"16px",borderRadius:8,border:"1px solid #D8E2EA",background:"transparent",color:"#4A6274",fontWeight:600,fontSize:18,cursor:"pointer"}}>Cancel</button>
               <button className="btn-glow" onClick={async()=>{
                 const name=document.getElementById("sf-0")?.value?.trim();
                 const town=document.getElementById("sf-1")?.value?.trim();
@@ -1164,7 +1178,7 @@ function App(){
                   alert("Something went wrong saving your submission. Please try again, or use the full form on the Submit page.");
                   console.error(ex);
                 }
-              }} style={{flex:1,padding:"16px",borderRadius:12,border:"none",background:"linear-gradient(135deg,#2D6A8F,#E8614D)",color:"#fff",fontWeight:700,fontSize:18,cursor:"pointer"}}>Submit →</button>
+              }} style={{flex:1,padding:"16px",borderRadius:8,border:"none",background:"#2D6A8F",color:"#fff",fontWeight:700,fontSize:18,cursor:"pointer"}}>Submit →</button>
             </div>
           </div>
         </div>

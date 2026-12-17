@@ -19,18 +19,16 @@
 <meta property="og:image" content="https://michiganhappyhour.com/img/hero.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://michiganhappyhour.com/for-business/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <style>
 :root{
   --ink:#14202c; --muted:#5f7385; --line:#d5e0e8; --paper:#f3f6f8;
   --blue:#2D6A8F; --coral:#E8614D; --cream:#fff8f3;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'IBM Plex Sans',sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}a:hover{color:var(--coral)}
-.sf{font-family:Fraunces,Georgia,serif}
+.sf{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.025em}
 .nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:rgba(20,32,44,.92);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav-inner{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .nav a.brand{color:#fff;font-weight:700;font-size:18px}
@@ -45,29 +43,29 @@ a{color:var(--blue);text-decoration:none}a:hover{color:var(--coral)}
 .hero-inner p{font-size:clamp(17px,2.4vw,20px);color:#d5e0ea;max-width:38ch;line-height:1.55;margin-bottom:24px}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;border:none;cursor:pointer}
-.btn-primary{background:linear-gradient(135deg,var(--coral),#f0806e);color:#fff}
-.btn-secondary{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.28)}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-secondary{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28)}
 .section{max-width:1080px;margin:0 auto;padding:56px 20px}
 .section h2{font-size:clamp(26px,4vw,36px);margin-bottom:10px}
 .section .lead{color:var(--muted);font-size:18px;line-height:1.6;max-width:54ch;margin-bottom:28px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.tile{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:22px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px}
 .tile h3{font-size:18px;margin-bottom:8px}
 .tile p{color:var(--muted);font-size:15px;line-height:1.55}
-.metrics{background:linear-gradient(135deg,#1b2c3b,#2d4a5e);color:#fff;border-radius:20px;padding:28px;margin-top:8px}
+.metrics{background:#1b2c3b;color:#fff;border-radius:8px;padding:28px;margin-top:8px}
 .metrics h2{color:#fff}
 .metrics .lead{color:#b8cbd9}
 .metric-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .metric{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px}
-.metric .n{font-family:Fraunces,Georgia,serif;font-size:34px;font-weight:800}
+.metric .n{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:34px;font-weight:800}
 .metric .l{color:#b8cbd9;font-size:14px;margin-top:4px}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.plan{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
 .plan.featured{border-color:var(--coral);box-shadow:0 10px 30px rgba(232,97,77,.12)}
 .plan h3{font-size:22px}
 .plan ul{list-style:none;display:grid;gap:8px;color:var(--muted);font-size:15px;line-height:1.45;flex:1}
 .plan li::before{content:"→ ";color:var(--coral);font-weight:700}
-.form-card{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:24px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
 label{display:block;font-weight:600;margin:0 0 6px;font-size:14px;color:#4A6274}
 input,select,textarea{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:10px;font:inherit;margin-bottom:12px;background:#fafcfd}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -75,14 +73,14 @@ input,select,textarea{width:100%;padding:12px 14px;border:2px solid var(--line);
 .note{font-size:13px;color:var(--muted);margin-top:8px}
 footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:center;color:var(--muted);font-size:14px;line-height:1.9}
 #form-msg{margin-top:10px;font-weight:600}
-.post-claim{display:none;margin-top:8px;padding:22px;border-radius:16px;border:1.5px solid #b7e4c7;background:linear-gradient(180deg,#f3fbf6,#fff)}
+.post-claim{display:none;margin-top:8px;padding:22px;border-radius:8px;border:1px solid #b7e4c7;background:#f3fbf6}
 .post-claim.is-visible{display:block}
 .post-claim .ok-line{color:#16A34A;font-weight:700;font-size:16px;margin-bottom:16px}
-.upsell{border:1.5px solid rgba(232,97,77,.35);background:linear-gradient(135deg,#fff8f3,#eff6ff);border-radius:14px;padding:18px}
-.upsell h3{font-family:Fraunces,Georgia,serif;font-size:22px;margin-bottom:8px;color:var(--ink)}
+.upsell{border:1px solid rgba(232,97,77,.35);background:#F7F8FA;border-radius:14px;padding:18px}
+.upsell h3{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:22px;margin-bottom:8px;color:var(--ink)}
 .upsell p{color:var(--muted);font-size:15px;line-height:1.55;margin-bottom:14px;max-width:48ch}
-.upsell .price{font-family:Fraunces,Georgia,serif;font-weight:800;color:var(--coral)}
-.btn-ghost{background:transparent;color:var(--muted);border:1.5px solid var(--line);padding:12px 18px;border-radius:12px;font-weight:600;font-size:15px;cursor:pointer}
+.upsell .price{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-weight:800;color:var(--coral)}
+.btn-ghost{background:transparent;color:var(--muted);border:1px solid var(--line);padding:12px 18px;border-radius:12px;font-weight:600;font-size:15px;cursor:pointer}
 .btn-ghost:hover{color:var(--ink);border-color:#b8c9d6}
 </style>
 </head>
@@ -114,7 +112,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
 
 <section class="section">
   <h2 class="sf">Why venues use this</h2>
-  <p class="lead">People landing here aren’t browsing recipes — they’re picking a patio, a brewery, or a $6 cocktail tonight. That’s the moment your listing should be sharp.</p>
+  <p class="lead">People landing here aren’t browsing recipes. they’re picking a patio, a brewery, or a $6 cocktail tonight. That’s the moment your listing should be sharp.</p>
   <div class="grid">
     <div class="tile"><h3>High-intent traffic</h3><p>Visitors filter by day, region, “live now,” and directions. We track Call, Map, Directions, and Details per venue.</p></div>
     <div class="tile"><h3>Accurate specials win</h3><p>Stale hours kill trust. Claimed listings can update deals anytime so you don’t lose the click to a competitor.</p></div>
@@ -125,7 +123,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
 <section class="section" style="padding-top:0">
   <div class="metrics">
     <h2 class="sf">What we measure for you</h2>
-    <p class="lead">Same KPIs you’d want in a sales report — built into the product.</p>
+    <p class="lead">Same KPIs you’d want in a sales report. built into the product.</p>
     <div class="metric-row">
       <div class="metric"><div class="n">Call</div><div class="l">Phone taps from your listing</div></div>
       <div class="metric"><div class="n">Map</div><div class="l">Map opens &amp; pin views</div></div>
@@ -141,7 +139,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
   <div class="plans">
     <div class="plan">
       <h3 class="sf">Free listing</h3>
-      <div style="font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:800;color:var(--ink)">$0</div>
+      <div style="font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:28px;font-weight:800;color:var(--ink)">$0</div>
       <ul>
         <li>Appear in search &amp; region pages</li>
         <li>Hours, deals, phone, directions</li>
@@ -151,7 +149,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
     </div>
     <div class="plan">
       <h3 class="sf">Claimed</h3>
-      <div style="font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:800;color:var(--ink)">Free to request</div>
+      <div style="font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:28px;font-weight:800;color:var(--ink)">Free to request</div>
       <p style="color:var(--muted);font-size:14px;margin-top:-4px">We verify ownership, then unlock reporting.</p>
       <ul>
         <li>Green Verified badge on your listing</li>
@@ -163,7 +161,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
     </div>
     <div class="plan featured">
       <h3 class="sf">Featured</h3>
-      <div style="font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:800;color:var(--coral)">$79<span style="font-size:16px;font-weight:700;color:var(--muted)">/mo</span></div>
+      <div style="font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:28px;font-weight:800;color:var(--coral)">$79<span style="font-size:16px;font-weight:700;color:var(--muted)">/mo</span></div>
       <p style="color:var(--muted);font-size:14px;margin-top:-4px">Monthly via Stripe. Cancel anytime.</p>
       <ul>
         <li>Priority placement in your region</li>
@@ -178,7 +176,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
 
 <section class="section" id="claim">
   <h2 class="sf">Request a claim or Featured spot</h2>
-  <p class="lead">Tell us who you are and which listing to verify. Choose Featured to pay $79/mo online (Stripe) — or request a free claim first.</p>
+  <p class="lead">Tell us who you are and which listing to verify. Choose Featured to pay $79/mo online (Stripe). or request a free claim first.</p>
   <div class="form-card">
     <form id="biz-form">
       <input type="hidden" name="submission_type" value="claim_request">
@@ -238,22 +236,22 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
       <div style="position:absolute;left:-9999px" aria-hidden="true"><input name="company" tabindex="-1" autocomplete="off"></div>
       <div class="cta-row" style="margin-top:4px">
         <button class="btn btn-primary" type="submit" id="biz-btn">Submit request</button>
-        <button class="btn btn-secondary" type="button" id="pay-btn" style="display:none;color:#fff;border-color:transparent;background:linear-gradient(135deg,#2D6A8F,#E8614D)">Pay $79/mo with Stripe</button>
+        <button class="btn btn-secondary" type="button" id="pay-btn" style="display:none;color:#fff;border-color:transparent;background:#2D6A8F">Pay $79/mo with Stripe</button>
       </div>
       <div id="form-msg" class="note"></div>
     </form>
     <div id="post-claim" class="post-claim" hidden>
-      <div class="ok-line" id="post-claim-ok">Got it — your claim request is saved. We’ll review and follow up shortly.</div>
+      <div class="ok-line" id="post-claim-ok">Got it. your claim request is saved. We’ll review and follow up shortly.</div>
       <div class="upsell" id="featured-upsell">
         <h3>Want the top spot while we’re verifying?</h3>
-        <p>Featured puts you first in your region with a Verified badge — <span class="price">$79/mo</span>, cancel anytime. Checkout takes about a minute; we already have your details.</p>
+        <p>Featured puts you first in your region with a Verified badge. <span class="price">$79/mo</span>, cancel anytime. Checkout takes about a minute; we already have your details.</p>
         <div class="cta-row" id="upsell-actions">
-          <button type="button" class="btn btn-primary" id="upsell-pay">Go Featured — $79/mo</button>
+          <button type="button" class="btn btn-primary" id="upsell-pay">Go Featured. $79/mo</button>
           <button type="button" class="btn-ghost" id="upsell-later">Maybe later</button>
         </div>
         <div id="upsell-msg" class="note" style="font-weight:600;margin-top:10px"></div>
         <div id="upsell-fallback" style="display:none">
-          <p style="margin-bottom:12px">Online checkout isn’t set up yet — we’ll follow up about Featured, or you can reach us now:</p>
+          <p style="margin-bottom:12px">Online checkout isn’t set up yet. we’ll follow up about Featured, or you can reach us now:</p>
           <div class="cta-row">
             <a class="btn btn-primary" id="upsell-mailto" href="mailto:hello@michiganhappyhour.com">Email us about Featured</a>
             <button type="button" class="btn-ghost" id="upsell-later-fallback">Maybe later</button>
@@ -391,7 +389,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
       }
       if (activePay) {
         activePay.disabled = false;
-        activePay.textContent = source ? 'Go Featured — $79/mo' : 'Pay $79/mo with Stripe';
+        activePay.textContent = source ? 'Go Featured. $79/mo' : 'Pay $79/mo with Stripe';
       }
     });
   }
@@ -406,10 +404,10 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
     postClaim.hidden = false;
     postClaim.classList.add('is-visible');
     if (featuredUpsell) featuredUpsell.style.display = '';
-    var subject = 'Featured listing — ' + (claim.name || 'my venue') +
+    var subject = 'Featured listing. ' + (claim.name || 'my venue') +
       (claim.town ? ' (' + claim.town + ')' : '');
     var body = [
-      'Hi — I just requested a claim and want Featured ($79/mo).',
+      'Hi. I just requested a claim and want Featured ($79/mo).',
       '',
       'Business: ' + (claim.name || ''),
       'Town: ' + (claim.town || ''),
@@ -545,7 +543,7 @@ footer{border-top:1.5px solid var(--line);padding:32px 20px 48px;text-align:cent
         });
       } else {
         msg.style.color = '#16A34A';
-        msg.textContent = 'Got it — your request is saved. We’ll review and follow up shortly.';
+        msg.textContent = 'Got it. your request is saved. We’ll review and follow up shortly.';
         form.reset();
         syncPayButton();
       }

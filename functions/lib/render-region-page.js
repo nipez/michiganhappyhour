@@ -12,9 +12,9 @@ export const REGION_META = {
     title: "Traverse City Happy Hour Listings (2026)",
     ogTitle: "Traverse City Happy Hour Listings | Map & Directory",
     desc:
-      "Directory of Traverse City happy hour listings — downtown, Commons, and bayfront bars mapped. For neighborhoods & itineraries, see the city guide.",
+      "Directory of Traverse City happy hour listings: downtown, Commons, and bayfront bars mapped. For neighborhoods and itineraries, see the city guide.",
     blurb:
-      "Browse every published Traverse City listing — downtown, Commons, and bayfront — then open the city guide for neighborhoods and itineraries.",
+      "Browse every published Traverse City listing downtown, at the Commons, and on the bayfront. Then open the city guide for neighborhoods and itineraries.",
     blog: "/blog/traverse-city-happy-hour-guide",
     blogLabel: "Neighborhood guide",
     blogAnchor: "Read the Traverse City happy hour guide",
@@ -49,14 +49,14 @@ export const REGION_META = {
     name: "Charlevoix & Petoskey",
     emoji: "🪨",
     blurb:
-      "Mushroom houses, Hemingway history, and the Gaslight District — plus brewery and bistro happy hours worth planning around.",
+      "Mushroom houses, Hemingway history, and the Gaslight District, plus brewery and bistro happy hours worth planning around.",
     blog: "/blog/charlevoix-petoskey-happy-hour-guide"
   },
   "bellaire-mancelona": {
     name: "Bellaire & Antrim County",
     emoji: "🏔️",
     blurb:
-      "Home of Short’s Brewing — the craft beer pilgrimage of Northern Michigan — plus nearby bistros with real happy hour windows."
+      "Home of Short’s Brewing, the craft beer pilgrimage of Northern Michigan, plus nearby bistros with real happy hour windows."
   },
   mackinaw: {
     name: "Mackinaw City & Mackinac Island",
@@ -68,7 +68,7 @@ export const REGION_META = {
     name: "Grand Rapids",
     emoji: "🍺",
     blurb:
-      "Beer City USA happy hours deliver serious value — brewery pints, Wealthy Street cocktails, and downtown after-work deals.",
+      "Beer City USA happy hours with real value: brewery pints, Wealthy Street cocktails, and downtown after-work deals.",
     blog: "/blog/grand-rapids-happy-hour-guide",
     neighborhoodBlog: "/blog/grand-rapids-neighborhood-happy-hour-guide",
     neighborhoodBlogAnchor: "Grand Rapids neighborhood guide"
@@ -86,7 +86,7 @@ export const REGION_META = {
     name: "Detroit",
     emoji: "🏭",
     blurb:
-      "From Corktown speakeasies to Midtown taprooms and Greektown taverns — real weekday hours and drink specials so you can plan after-work without guessing.",
+      "From Corktown speakeasies to Midtown taprooms and Greektown taverns. Real weekday hours and drink specials so you can plan after-work without guessing.",
     blog: "/blog/detroit-happy-hour-guide",
     neighborhoodBlog: "/blog/royal-oak-ferndale-happy-hour-guide",
     neighborhoodBlogAnchor: "Royal Oak & Ferndale neighborhood guide"
@@ -95,35 +95,35 @@ export const REGION_META = {
     name: "Kalamazoo",
     emoji: "🍻",
     blurb:
-      "Home of Bell's and a deep craft scene — brewery pints, downtown cocktails, and food specials with real hours.",
+      "Home of Bell's and a deep craft scene: brewery pints, downtown cocktails, and food specials with real hours.",
     blog: "/blog/kalamazoo-happy-hour-guide"
   },
   lansing: {
     name: "Lansing & East Lansing",
     emoji: "🏛️",
     blurb:
-      "Capitol after-work and campus weeknights covered — real hours and specials across Lansing and East Lansing.",
+      "Capitol after-work and campus weeknights covered, with real hours and specials across Lansing and East Lansing.",
     blog: "/blog/lansing-happy-hour-guide"
   },
   holland: {
     name: "Holland",
     emoji: "🌷",
     blurb:
-      "Downtown Holland happy hours mix brewery classics with lakeshore dining — real hours and drink specials.",
+      "Downtown Holland happy hours mix brewery classics with lakeshore dining, with real hours and drink specials.",
     blog: "/blog/holland-happy-hour-guide"
   },
   muskegon: {
     name: "Muskegon",
     emoji: "⚓",
     blurb:
-      "Port-city happy hours with beach-town energy — craft beer, waterfront decks, and downtown bars.",
+      "Port-city happy hours with beach-town energy: craft beer, waterfront decks, and downtown bars.",
     blog: "/blog/muskegon-happy-hour-guide"
   },
   marquette: {
     name: "Marquette (UP)",
     emoji: "🏔️",
     blurb:
-      "Lake Superior energy — craft beer patios, waterfront pubs, and wine bars with real hours.",
+      "Lake Superior energy: craft beer patios, waterfront pubs, and wine bars with real hours.",
     blog: "/blog/marquette-happy-hour-guide"
   },
   "tri-cities": {
@@ -144,14 +144,14 @@ export const REGION_META = {
     name: "Port Huron & Thumb",
     emoji: "⚓",
     blurb:
-      "Blue Water Bridge energy — downtown Port Huron pubs, marina decks, and Thumb-side taverns with real after-work hours.",
+      "Blue Water Bridge energy: downtown Port Huron pubs, marina decks, and Thumb-side taverns with real after-work hours.",
     blog: "/blog/port-huron-happy-hour-guide"
   },
   jackson: {
     name: "Jackson",
     emoji: "🚂",
     blurb:
-      "Downtown Jackson and the Cascades corridor — brewery pints, classic taverns, and weeknight drink specials."
+      "Downtown Jackson and the Cascades corridor: brewery pints, classic taverns, and weeknight drink specials."
   },
   "battle-creek": {
     name: "Battle Creek",
@@ -163,69 +163,69 @@ export const REGION_META = {
     name: "SW Michigan",
     emoji: "🏖️",
     blurb:
-      "Benton Harbor, St. Joseph, and Niles — lakeshore decks, brewery pours, and harbor-town happy hours."
+      "Benton Harbor, St. Joseph, and Niles: lakeshore decks, brewery pours, and harbor-town happy hours."
   },
   "monroe-adrian": {
     name: "Monroe & Adrian",
     emoji: "🌽",
     blurb:
-      "Southeast Michigan beyond Detroit — Monroe riverfront and Adrian downtown spots with real specials."
+      "Southeast Michigan beyond Detroit: Monroe riverfront and Adrian downtown spots with real specials."
   },
   "mount-pleasant": {
     name: "Mount Pleasant",
     emoji: "🎓",
     blurb:
-      "Central Michigan campus and downtown — craft beer, cocktails, and weeknight deals around CMU."
+      "Central Michigan campus and downtown: craft beer, cocktails, and weeknight deals around CMU."
   },
   cadillac: {
     name: "Cadillac",
     emoji: "🌲",
     blurb:
-      "North-central Michigan’s lake-town after-work scene — pubs, brewery pours, and downtown specials."
+      "North-central Michigan’s lake-town after-work scene: pubs, brewery pours, and downtown specials."
   },
   "west-shore": {
     name: "Ludington & Manistee",
     emoji: "🌅",
     blurb:
-      "Lake Michigan west shore — Ludington and Manistee waterfront bars, breweries, and sunset decks."
+      "Lake Michigan west shore: Ludington and Manistee waterfront bars, breweries, and sunset decks."
   },
   "northeast-mi": {
     name: "Northeast Michigan",
     emoji: "🌲",
     blurb:
-      "Alpena, Gaylord, and Grayling — Up North taverns and brewery stops along the northeast corridor."
+      "Alpena, Gaylord, and Grayling: Up North taverns and brewery stops along the northeast corridor."
   },
   "up-west": {
     name: "Western UP",
     emoji: "❄️",
     blurb:
-      "Houghton–Hancock and Iron Mountain — Keweenaw and western UP pubs with Superior-side energy.",
+      "Houghton–Hancock and Iron Mountain: Keweenaw and western UP pubs with Superior-side energy.",
     blog: "/blog/upper-peninsula-happy-hour-road-trip"
   },
   "up-east": {
     name: "Eastern UP",
     emoji: "🚢",
     blurb:
-      "Sault Ste. Marie and Escanaba — locks-town and bayfront happy hours across the eastern UP.",
+      "Sault Ste. Marie and Escanaba: locks-town and bayfront happy hours across the eastern UP.",
     blog: "/blog/upper-peninsula-happy-hour-road-trip"
   },
   livingston: {
     name: "Brighton & Howell",
     emoji: "🛣️",
     blurb:
-      "Livingston County corridor — Brighton and Howell downtowns with brewery pours and weeknight specials between Detroit and Lansing."
+      "Livingston County corridor: Brighton and Howell downtowns with brewery pours and weeknight specials between Detroit and Lansing."
   },
   "south-central": {
     name: "South Central Michigan",
     emoji: "🌾",
     blurb:
-      "Coldwater, Hillsdale, Sturgis, Three Rivers, and Marshall — south-border taverns and brewery stops with real after-work hours."
+      "Coldwater, Hillsdale, Sturgis, Three Rivers, and Marshall: south-border taverns and brewery stops with real after-work hours."
   },
   "west-central": {
     name: "West Central Michigan",
     emoji: "🌲",
     blurb:
-      "Big Rapids, Clare, Fremont, and Newaygo — US-131 corridor pubs and campus-town pours across west-central Michigan."
+      "Big Rapids, Clare, Fremont, and Newaygo: US-131 corridor pubs and campus-town pours across west-central Michigan."
   }
 };
 
@@ -286,7 +286,7 @@ export function renderRegionPage(regionId, venues, allRegionCounts = {}, sponsor
   const ogTitle = meta.ogTitle || `${name} Happy Hour Guide | Best Deals & Hours`;
   const desc = (
     meta.desc ||
-    `Find the best ${name} happy hours — ${count} bars, breweries & restaurants with hours, drink specials, and maps. Updated ${year}.`
+    `Find the best ${name} happy hours. ${count} bars, breweries & restaurants with hours, drink specials, and maps. Updated ${year}.`
   ).slice(0, 160);
   const canonical = `https://michiganhappyhour.com/regions/${regionId}`;
   const interactive = `/?region=${encodeURIComponent(regionId)}#listings-top`;
@@ -344,7 +344,7 @@ export function renderRegionPage(regionId, venues, allRegionCounts = {}, sponsor
     .map((id) => {
       const m = REGION_META[id];
       const n = allRegionCounts[id] || 0;
-      return `<a href="/regions/${id}" style="padding:10px 18px;border-radius:24px;border:1.5px solid #D8E2EA;background:#fff;color:#4A6274;font-size:15px;font-weight:500;text-decoration:none;display:inline-block">${m.emoji} ${escapeHtml(m.name)}${n ? ` (${n})` : ""}</a>`;
+      return `<a href="/regions/${id}" style="padding:10px 18px;border-radius:6px;border:1px solid #D8E2EA;background:#fff;color:#4A6274;font-size:15px;font-weight:500;text-decoration:none;display:inline-block">${escapeHtml(m.name)}${n ? ` (${n})` : ""}</a>`;
     })
     .join("\n");
 
@@ -367,7 +367,7 @@ export function renderRegionPage(regionId, venues, allRegionCounts = {}, sponsor
   const townLinks = getQualifyingTowns(venues)
     .map(
       (t) =>
-        `<a href="${escapeAttr(canonicalTownPath(t.slug))}" style="padding:10px 18px;border-radius:24px;border:1.5px solid #D8E2EA;background:#fff;color:#4A6274;font-size:15px;font-weight:500;text-decoration:none;display:inline-block">${escapeHtml(t.name)} (${t.withHours.length})</a>`
+        `<a href="${escapeAttr(canonicalTownPath(t.slug))}" style="padding:10px 18px;border-radius:6px;border:1px solid #D8E2EA;background:#fff;color:#4A6274;font-size:15px;font-weight:500;text-decoration:none;display:inline-block">${escapeHtml(t.name)} (${t.withHours.length})</a>`
     )
     .join("\n");
   const townsBlock = townLinks
@@ -402,28 +402,27 @@ export function renderRegionPage(regionId, venues, allRegionCounts = {}, sponsor
 <meta name="twitter:title" content="${escapeAttr(title)}">
 <meta name="twitter:description" content="${escapeAttr(desc)}">
 <meta name="twitter:image" content="https://michiganhappyhour.com/img/hero.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <script type="application/ld+json">${JSON.stringify(itemList)}</script>
 <script type="application/ld+json">${JSON.stringify(breadcrumbLd)}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',-apple-system,sans-serif;background:#F5F7FA;color:#1B2838;-webkit-font-smoothing:antialiased}
-.sf{font-family:'Playfair Display',Georgia,serif}
+.sf{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.025em}
 a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 .w{max-width:960px;margin:0 auto;padding:0 20px}
 .bc{padding:16px 0;font-size:15px;color:#8AA3B5}.bc a{color:#6B8A9E}
-.hb{background:linear-gradient(135deg,#1B2838,#2D4A5E);padding:20px 0}
+.hb{background:#1B2838;padding:20px 0}
 .hb .w{display:flex;align-items:center;justify-content:space-between}
 .hb a{color:#E8614D;font-weight:700;font-size:18px}
 .hb .sn{color:#fff;font-size:20px;font-weight:700}
-.bg{display:inline-block;padding:5px 14px;border-radius:20px;font-size:15px;font-weight:600}
-.bt{display:inline-flex;align-items:center;gap:6px;padding:14px 24px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none}
-.bp{background:linear-gradient(135deg,#2D6A8F,#E8614D);color:#fff}
-.bo{background:#F5F7FA;border:2px solid #D8E2EA;color:#4A6274}
-.nc{display:block;background:#fff;border-radius:12px;border:1.5px solid #D8E2EA;padding:16px 18px;transition:all 0.2s;text-decoration:none;color:inherit}
-.nc:hover{border-color:#E8614D;box-shadow:0 4px 16px rgba(232,97,77,0.1)}
-.ft{border-top:2px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:40px;color:#8AA3B5;font-size:15px;line-height:2}
+.bg{display:inline-block;padding:4px 10px;border-radius:6px;font-size:14px;font-weight:600}
+.bt{display:inline-flex;align-items:center;gap:6px;padding:14px 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none}
+.bp{background:#2D6A8F;color:#fff}
+.bo{background:#F5F7FA;border:1px solid #D8E2EA;color:#4A6274}
+.nc{display:block;background:#fff;border-radius:8px;border:1px solid #D8E2EA;padding:16px 18px;transition:border-color .15s;text-decoration:none;color:inherit}
+.nc:hover{border-color:#E8614D}
+.ft{border-top:1px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:40px;color:#8AA3B5;font-size:15px;line-height:2}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
 ${SPONSOR_SLOT_CSS}
 @media(max-width:600px){.w{padding:0 16px}}
@@ -434,7 +433,6 @@ ${SPONSOR_SLOT_CSS}
 <div class="w">
 <div class="bc"><a href="/">Home</a> &rarr; ${escapeHtml(name)}</div>
 <div style="margin-bottom:28px">
-<div style="font-size:40px;margin-bottom:8px">${meta.emoji}</div>
 <h1 class="sf" style="font-size:clamp(28px,5vw,40px);font-weight:800;margin-bottom:10px">${escapeHtml(h1)}</h1>
 <p style="font-size:18px;color:#4A6274;line-height:1.6;max-width:640px">${escapeHtml(meta.blurb)}</p>
 <div style="margin-top:12px;font-size:16px;color:#2D6A8F;font-weight:700">${count} happy hour spot${count === 1 ? "" : "s"}</div>
@@ -450,10 +448,10 @@ ${cards || `<p style="color:#6B8A9E">No published spots in this region yet.</p>`
 </div>
 ${blogBlock}
 ${townsBlock}
-<h2 class="sf" style="font-size:22px;margin:32px 0 16px">Explore Other Regions</h2>
+<h2 class="sf" style="font-size:22px;margin:32px 0 16px">More regions</h2>
 <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px">${otherRegions}</div>
 <div style="text-align:center;margin:32px 0"><a href="/" class="bt bp" style="font-size:18px;padding:16px 32px">&larr; Browse All Happy Hours</a></div>
-<footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>Built by <a href="https://solutionstud.io/">Solution Studio</a><br>Visit our sister site, <a href="https://traversecitywinetour.com">Traverse City Wine Tour</a><br>Listings are community-sourced &middot; Hours and deals may change &mdash; <a href="/submit/" style="color:#E8614D">suggest an update</a><br><span style="color:#A8BFCC">&copy; ${new Date().getFullYear()} MichiganHappyHour.com</span></footer>
+<footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>Built by <a href="https://solutionstud.io/">Solution Studio</a><br>Visit our sister site, <a href="https://traversecitywinetour.com">Traverse City Wine Tour</a><br>Listings are community-sourced &middot; Hours and deals may change. <a href="/submit/" style="color:#E8614D">suggest an update</a><br><span style="color:#A8BFCC">&copy; ${new Date().getFullYear()} MichiganHappyHour.com</span></footer>
 </div>
 <script src="/js/cta-track.js" defer></script>
 </body>

@@ -60,11 +60,11 @@ export async function onRequestGet(context) {
 function htmlPage(message, status) {
   return new Response(
     `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Manage billing | Michigan Happy Hour</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <style>
-body{font-family:'IBM Plex Sans',sans-serif;background:#eef2f5;color:#14202c;padding:40px 16px;line-height:1.55}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#eef2f5;color:#14202c;padding:40px 16px;line-height:1.55}
 .wrap{max-width:520px;margin:0 auto;background:#fff;border:1px solid #d5e0e8;border-radius:16px;padding:28px}
-h1{font-family:Fraunces,Georgia,serif;font-size:28px;margin:0 0 12px}
+h1{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:28px;margin:0 0 12px}
 p{color:#5f7385;margin:0 0 14px}
 a{color:#2D6A8F;font-weight:600}
 </style></head><body><div class="wrap"><h1>Manage billing</h1><p>${escapeHtml(message)}</p><p><a href="/for-business/">Business page</a> · <a href="/">Home</a></p></div></body></html>`,

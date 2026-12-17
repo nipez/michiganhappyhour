@@ -36,29 +36,28 @@ function pageShell({ title, description, canonicalPath, h1, lead, bodyHtml }) {
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Michigan Happy Hour Guide">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/fonts.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',-apple-system,sans-serif;background:#F5F7FA;color:#1B2838;-webkit-font-smoothing:antialiased}
-.sf{font-family:'Playfair Display',Georgia,serif}
+.sf{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.025em}
 a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
 .w{max-width:900px;margin:0 auto;padding:0 20px}
-.hb{background:linear-gradient(135deg,#1B2838,#2D4A5E);padding:20px 0}
+.hb{background:#1B2838;padding:20px 0}
 .hb .w{display:flex;align-items:center;justify-content:space-between}
 .hb a{color:#E8614D;font-weight:700;font-size:16px}.hb .sn{color:#fff;font-size:20px;font-weight:700}
 .hero{padding:36px 0 12px}
-.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.hero h1{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-0.03em;margin-bottom:10px}
 .hero p{color:#4A6274;font-size:17px;line-height:1.55;max-width:640px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;padding:20px 0 40px}
-.card{display:block;background:#fff;border:1.5px solid #D8E2EA;border-radius:14px;padding:16px 18px;transition:border-color .15s,box-shadow .15s;color:inherit}
-.card:hover{border-color:#E8614D;box-shadow:0 4px 16px rgba(232,97,77,0.1)}
+.card{display:block;background:#fff;border:1px solid #D8E2EA;border-radius:8px;padding:16px 18px;transition:border-color .15s;color:inherit}
+.card:hover{border-color:#E8614D}
 .card .name{font-weight:700;font-size:17px;margin-bottom:4px}
 .card .meta{font-size:14px;color:#8AA3B5}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 24px}
-.chip{display:inline-block;padding:10px 16px;border-radius:24px;border:1.5px solid #D8E2EA;background:#fff;font-size:15px;font-weight:500;color:#4A6274}
+.chip{display:inline-block;padding:8px 14px;border-radius:6px;border:1px solid #D8E2EA;background:#fff;font-size:14px;font-weight:500;color:#4A6274}
 .chip:hover{border-color:#E8614D;color:#E8614D}
-.ft{border-top:2px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:24px;color:#8AA3B5;font-size:15px;line-height:2}
+.ft{border-top:1px solid #D8E2EA;padding:32px 0;text-align:center;margin-top:24px;color:#8AA3B5;font-size:15px;line-height:2}
 </style>
 </head>
 <body>
@@ -71,7 +70,7 @@ a{color:#2D6A8F;text-decoration:none}a:hover{color:#E8614D}
   ${bodyHtml}
 </div>
 <footer class="ft"><div class="sf" style="font-size:18px;font-weight:700;color:#2D6A8F;margin-bottom:6px">Michigan Happy Hour Guide</div>
-Listings are community-sourced &middot; Hours and deals may change &mdash; <a href="/submit/" style="color:#E8614D">suggest an update</a><br>
+Listings are community-sourced &middot; Hours and deals may change. <a href="/submit/" style="color:#E8614D">suggest an update</a><br>
 <span style="color:#A8BFCC">&copy; ${year} MichiganHappyHour.com</span></footer>
 </body>
 </html>`;
@@ -127,12 +126,12 @@ export function renderTownsIndex(towns = []) {
   });
 }
 
-/** /collections — list curated collections. */
+/** /collections — list collections. */
 export function renderCollectionsIndex() {
   const cards = Object.entries(COLLECTION_META)
     .map(
       ([id, meta]) =>
-        `<a class="card" href="/collections/${escapeAttr(id)}"><div class="name">${escapeHtml(meta.emoji || "")} ${escapeHtml(meta.name)}</div><div class="meta">${escapeHtml(meta.blurb || "")}</div></a>`
+        `<a class="card" href="/collections/${escapeAttr(id)}"><div class="name">${escapeHtml(meta.name)}</div><div class="meta">${escapeHtml(meta.blurb || "")}</div></a>`
     )
     .join("");
 
