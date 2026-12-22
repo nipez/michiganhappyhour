@@ -35,7 +35,10 @@ function pageShell({ title, description, canonicalPath, h1, lead, bodyHtml }) {
 <meta property="og:url" content="${escapeAttr(canonical)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Michigan Happy Hour Guide">
-<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/css/fonts.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
