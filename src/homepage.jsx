@@ -726,6 +726,7 @@ function App(){
           <a href="/" className="serif" style={{color:"#fff",fontWeight:800,fontSize:20,textDecoration:"none",letterSpacing:-0.3}}>Michigan Happy Hour</a>
           <div className="nav-links">
             <button onClick={scrollToListings} style={{background:"none",border:"none",color:"#D5E0EA",fontWeight:600,fontSize:14,cursor:"pointer"}}>Today's deals</button>
+            <a href="/deals/" style={{color:"#D5E0EA",fontWeight:600,fontSize:14,textDecoration:"none"}}>Meal deals</a>
             <a href="/blog/" style={{color:"#D5E0EA",fontWeight:600,fontSize:14,textDecoration:"none"}}>Blog</a>
             <a href="/map/" style={{color:"#D5E0EA",fontWeight:600,fontSize:14,textDecoration:"none"}}>Map</a>
             <a className="nav-for-biz" href="/for-business/" style={{color:"#FFB3A6",fontWeight:700,fontSize:14,textDecoration:"none"}}>For business</a>
@@ -1087,6 +1088,7 @@ function App(){
         <footer style={{borderTop:"1px solid #D8E2EA",padding:"32px 0 48px",textAlign:"center"}}>
           <div className="serif" style={{fontSize:22,fontWeight:700,color:"#2D6A8F",marginBottom:8}}>MichiganHappyHour.com</div>
           <div style={{display:"flex",justifyContent:"center",gap:20,flexWrap:"wrap",marginBottom:16}}>
+            <a href="/deals/" style={{color:"#4A6274",fontWeight:600,fontSize:16,textDecoration:"none"}}>Meal deals</a>
             <a href="/blog/" style={{color:"#4A6274",fontWeight:600,fontSize:16,textDecoration:"none"}}>Blog</a>
             <a href="/map/" style={{color:"#4A6274",fontWeight:600,fontSize:16,textDecoration:"none"}}>Map</a>
             <a href="/submit/" style={{color:"#4A6274",fontWeight:600,fontSize:16,textDecoration:"none"}}>Submit a spot</a>
