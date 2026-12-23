@@ -79,6 +79,7 @@ const STATIC = [
   { loc: "/blog/lansing-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/kalamazoo-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/flint-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
+  { loc: "/blog/happy-hour-today-michigan", priority: "0.85", changefreq: "weekly" },
   { loc: "/blog/holland-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/muskegon-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/marquette-happy-hour-guide", priority: "0.75", changefreq: "weekly" },

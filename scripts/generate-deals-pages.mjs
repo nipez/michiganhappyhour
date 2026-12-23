@@ -125,7 +125,10 @@ function headHtml({ title, description, canonical, schemas = [], extra = "" }) {
 <meta name="twitter:image" content="https://michiganhappyhour.com/img/hero.jpg">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/deals.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍻</text></svg>">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 ${schemaTags}
 ${extra}
 </head>`;
