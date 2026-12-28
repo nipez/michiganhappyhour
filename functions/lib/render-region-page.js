@@ -12,7 +12,7 @@ export const REGION_META = {
     title: "Traverse City Happy Hours (2027)",
     ogTitle: "Traverse City Happy Hours (2027) | Verified Listings",
     desc:
-      "68 Traverse City happy hour listings — 21 with verified windows like Little Fleet $5 drafts, Mama Lu's $7 margs, and Low Bar cocktails. Downtown, Commons & bayfront mapped.",
+      "68 Traverse City happy hour spots — 21 with verified times like Little Fleet $5 drafts, Mama Lu's $7 margs & Low Bar cocktails. Downtown & bayfront mapped.",
     blurb:
       "Browse every published Traverse City listing downtown, at the Commons, and on the bayfront. Then open the city guide for neighborhoods and itineraries.",
     blog: "/blog/traverse-city-happy-hour-guide",
@@ -284,10 +284,14 @@ export function renderRegionPage(regionId, venues, allRegionCounts = {}, sponsor
   ).slice(0, 60);
   const h1 = meta.h1 || `${name} Happy Hour Guide`;
   const ogTitle = meta.ogTitle || `${name} Happy Hour Guide | Best Deals & Hours`;
-  const desc = (
+  const rawDesc =
     meta.desc ||
-    `Find the best ${name} happy hours. ${count} bars, breweries & restaurants with hours, drink specials, and maps. Updated ${year}.`
-  ).slice(0, 160);
+    `Find the best ${name} happy hours. ${count} bars, breweries & restaurants with hours, drink specials, and maps. Updated ${year}.`;
+  // Keep SERP metas ≤155 and never cut mid-word.
+  const desc =
+    rawDesc.length <= 155
+      ? rawDesc
+      : rawDesc.slice(0, 155).replace(/\s+\S*$/, "").replace(/[—–,;:]\s*$/, "").trim();
   const canonical = `https://michiganhappyhour.com/regions/${regionId}`;
   const interactive = `/?region=${encodeURIComponent(regionId)}#listings-top`;
 
