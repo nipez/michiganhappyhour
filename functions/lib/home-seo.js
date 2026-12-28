@@ -11,20 +11,19 @@ export function buildHomeSeo(count) {
   const n = Number.isFinite(count) && count > 0 ? Math.floor(count) : 1270;
   const countLabel = n.toLocaleString("en-US");
 
-  // CTR test: day-intent + city/day framing (keep ≤60).
-  let title = "Happy Hour Near Me Today: Michigan Deals by City & Day";
-  if (title.length > 60) {
-    title = title.slice(0, 60);
+  // ~55–62 chars: near-me + Michigan + verified hours intent.
+  let title = "Happy Hour Near Me Today: Michigan Hours & Drink Specials";
+  if (title.length > 62) {
+    title = title.slice(0, 62);
   }
 
-  // Lead with today's deals in major metros; keep under ~155 chars.
-  let desc =
-    `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City. ${countLabel} MI spots with verified hours, specials & maps by city and day.`;
-  if (desc.length > 155) {
-    desc = `Today's happy hour deals in Detroit, Grand Rapids, Ann Arbor & Traverse City. ${countLabel} MI spots with verified hours & maps.`;
+  // ~145–158 chars: lead with count + verified hours/specials + major cities.
+  let desc = `Find happy hour near you in Michigan — ${countLabel} bars with verified hours, drink & food specials, plus maps for Detroit, Grand Rapids, Ann Arbor & Traverse City.`;
+  if (desc.length > 158) {
+    desc = `Happy hour near me in Michigan: ${countLabel} spots with verified times, drink specials & maps across Detroit, Grand Rapids, Ann Arbor & Traverse City.`;
   }
-  if (desc.length > 155) {
-    desc = desc.slice(0, 152).replace(/\s+\S*$/, "") + "…";
+  if (desc.length > 158) {
+    desc = desc.slice(0, 157).replace(/\s+\S*$/, "") + "…";
   }
 
   return { title, desc, ogTitle: title, countLabel };
