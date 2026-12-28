@@ -9,10 +9,10 @@ export const REGION_META = {
     emoji: "🏙️",
     // Distinct from the editorial blog guide (primary for "traverse city happy hour").
     h1: "Traverse City Happy Hour Spots",
-    title: "Traverse City Happy Hour Listings (2026)",
-    ogTitle: "Traverse City Happy Hour Listings | Map & Directory",
+    title: "Traverse City Happy Hours (2027)",
+    ogTitle: "Traverse City Happy Hours (2027) | Verified Listings",
     desc:
-      "Directory of Traverse City happy hour listings: downtown, Commons, and bayfront bars mapped. For neighborhoods and itineraries, see the city guide.",
+      "68 Traverse City happy hour listings — 21 with verified windows like Little Fleet $5 drafts, Mama Lu's $7 margs, and Low Bar cocktails. Downtown, Commons & bayfront mapped.",
     blurb:
       "Browse every published Traverse City listing downtown, at the Commons, and on the bayfront. Then open the city guide for neighborhoods and itineraries.",
     blog: "/blog/traverse-city-happy-hour-guide",
