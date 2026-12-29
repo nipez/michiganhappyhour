@@ -194,14 +194,16 @@ Optional lead alerts:
 printf '%s' 'https://hooks.zapier.com/...' | npx wrangler pages secret put LEAD_WEBHOOK_URL --project-name=nwmichhappyhour
 ```
 
-2. **Email to your inbox** (Resend) — fires for new listing submissions, **update tips**, venue claim / for-business leads, and completed Featured or local-sponsor Stripe checkouts. Logs a warning and no-ops (never fails the form) until all three are set:
+2. **Email to your inbox** (Resend) — **off by default**. When enabled, fires for new listing submissions, **update tips**, venue claim / for-business leads, and completed Featured or local-sponsor Stripe checkouts. Missing secrets log a warning and skip (never fail the form).
+
+**Standing rule:** Resend must only be used from Nick’s personal Resend account (`nickperez@gmail.com`) — never the Element Longevity account / `elementlongevity.com`.
+
+To turn lead alerts on: create a **sending-only** API key in that personal Resend account; use a sender on a domain verified there (e.g. `alerts@michiganhappyhour.com` once `michiganhappyhour.com` is verified at https://resend.com/domains); then set these Pages production secrets:
 
 ```bash
-# One-time: verify a sender domain in Resend (https://resend.com/domains).
-# elementlongevity.com is verified — use e.g. alerts@elementlongevity.com.
 printf '%s' 're_...' | npx wrangler pages secret put RESEND_API_KEY --project-name=nwmichhappyhour
-printf '%s' 'you@example.com' | npx wrangler pages secret put LEAD_ALERT_EMAIL --project-name=nwmichhappyhour
-printf '%s' 'Michigan Happy Hour <alerts@elementlongevity.com>' | npx wrangler pages secret put LEAD_ALERT_FROM --project-name=nwmichhappyhour
+printf '%s' 'nickperez@gmail.com' | npx wrangler pages secret put LEAD_ALERT_EMAIL --project-name=nwmichhappyhour
+printf '%s' 'Michigan Happy Hour <alerts@michiganhappyhour.com>' | npx wrangler pages secret put LEAD_ALERT_FROM --project-name=nwmichhappyhour
 ```
 
 `LEAD_ALERT_EMAIL` is the notify / owner inbox (only recipient for **owner** alerts — not venue owners or the public). Optional alias: `NOTIFY_EMAIL` if `LEAD_ALERT_EMAIL` is unset. Emails are sent in the background via `waitUntil` so form/checkout responses never wait on or fail because of Resend.
