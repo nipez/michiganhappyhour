@@ -967,16 +967,22 @@ function App(){
           </div>
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,220px),1fr))",gap:10}}>
             <a href="/blog/detroit-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
-              <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>UPDATED · CITY GUIDE</div>
-              <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Detroit happy hours</div>
+              <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE · VERIFIED HOURS</div>
+              <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Detroit happy hour guide</div>
+              <div style={{fontSize:13,color:"#6B8A9E",marginTop:4,lineHeight:1.4}}>Neighborhood windows from Corktown to Midtown</div>
             </a>
             <a href="/blog/grand-rapids-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>UPDATED · CITY GUIDE</div>
               <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Grand Rapids happy hours</div>
             </a>
+            <a href="/regions/traverse-city" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
+              <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>REGION · 68 LISTINGS</div>
+              <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Traverse City happy hour listings</div>
+              <div style={{fontSize:13,color:"#6B8A9E",marginTop:4,lineHeight:1.4}}>Downtown, Commons & bayfront mapped</div>
+            </a>
             <a href="/blog/traverse-city-happy-hour-guide" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
-              <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>UPDATED · CITY GUIDE</div>
-              <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Traverse City happy hours</div>
+              <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>CITY GUIDE</div>
+              <div style={{fontSize:16,fontWeight:700,color:"#1B2838"}}>Traverse City happy hour guide</div>
             </a>
             <a href="/blog/holiday-new-years-eve-happy-hours-michigan" style={{display:"block",padding:"16px",borderRadius:8,background:"#fff",border:"1px solid #D8E2EA",textDecoration:"none"}}>
               <div style={{fontSize:13,color:"#8AA3B5",fontWeight:700,marginBottom:4}}>NEW · SEASONAL</div>

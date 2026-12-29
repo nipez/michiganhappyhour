@@ -38,7 +38,13 @@ const REGION_LABELS = {
 
 /** City / theme guides for internal linking from spot PDPs */
 const REGION_GUIDES = {
-  "traverse-city": { href: "/blog/traverse-city-happy-hour-guide", label: "Traverse City happy hour guide" },
+  // CTR: TC SERP traffic is on /regions/traverse-city — send Northern MI spots there.
+  "traverse-city": { href: "/regions/traverse-city", label: "Traverse City happy hour listings" },
+  leelanau: { href: "/regions/traverse-city", label: "Traverse City area happy hours" },
+  "old-mission": { href: "/regions/traverse-city", label: "Traverse City area happy hours" },
+  "elk-rapids": { href: "/regions/traverse-city", label: "Traverse City area happy hours" },
+  "frankfort-benzie": { href: "/regions/traverse-city", label: "Traverse City area happy hours" },
+  "bellaire-mancelona": { href: "/regions/traverse-city", label: "Traverse City area happy hours" },
   "grand-rapids": { href: "/blog/grand-rapids-happy-hour-guide", label: "Grand Rapids happy hour guide" },
   "ann-arbor": { href: "/blog/ann-arbor-happy-hour-guide", label: "Ann Arbor happy hour guide" },
   detroit: { href: "/blog/detroit-happy-hour-guide", label: "Detroit happy hour guide" },
@@ -57,6 +63,11 @@ const REGION_GUIDES = {
   "up-west": { href: "/blog/upper-peninsula-happy-hour-road-trip", label: "UP happy hour road trip" },
   "up-east": { href: "/blog/upper-peninsula-happy-hour-road-trip", label: "UP happy hour road trip" }
 };
+
+/** Exported for tests — contextual guide/region link for a venue region. */
+export function guideLinkForRegion(regionId) {
+  return REGION_GUIDES[regionId] || null;
+}
 
 export function venueSlug(row) {
   if (row.spot_path) {
@@ -106,6 +117,19 @@ function compactTime(t) {
   return `${hour}${mins}${m[3].toLowerCase()}`;
 }
 
+/** "4:00 PM"–"6:00 PM" → "4-6pm" when same meridiem; else "4pm-6pm". */
+function compactRange(hhStart, hhEnd) {
+  const a = String(hhStart || "").trim().match(/^(\d{1,2})(?::(\d{2}))?\s*(AM|PM)$/i);
+  const b = String(hhEnd || "").trim().match(/^(\d{1,2})(?::(\d{2}))?\s*(AM|PM)$/i);
+  if (!a || !b) return `${compactTime(hhStart)}-${compactTime(hhEnd)}`;
+  const aMins = a[2] && a[2] !== "00" ? `:${a[2]}` : "";
+  const bMins = b[2] && b[2] !== "00" ? `:${b[2]}` : "";
+  if (a[3].toUpperCase() === b[3].toUpperCase() && !aMins) {
+    return `${a[1]}${aMins}-${b[1]}${bMins}${b[3].toLowerCase()}`;
+  }
+  return `${compactTime(hhStart)}-${compactTime(hhEnd)}`;
+}
+
 /**
  * Day + hours snippet for titles, e.g. "Mon-Fri 3-6pm".
  * @param {unknown} hhDays
@@ -114,7 +138,7 @@ function compactTime(t) {
  */
 export function scheduleSnippet(hhDays, hhStart, hhEnd) {
   if (!hhStart || !hhEnd) return "";
-  const range = `${compactTime(hhStart)}-${compactTime(hhEnd)}`;
+  const range = compactRange(hhStart, hhEnd);
   const days = abbreviateDays(hhDays);
   if (!days || days === "Every day") return range;
   return `${days} ${range}`;
@@ -134,8 +158,14 @@ function nameIncludesTown(name, town) {
   return String(name).toLowerCase().includes(String(town).toLowerCase());
 }
 
+const SERP_YEAR = 2027;
+const TITLE_MAX = 65;
+const DESC_MAX = 158;
+
 /**
- * CTR-first spot SEO: "<Name> Happy Hour Times & Deals | <City>" (+ day/hours when it fits).
+ * CTR-first spot SEO:
+ *   "[Venue] [City] Happy Hour: [Days] [Times] & Specials (2027)" when compact
+ *   "[Venue] [City] Happy Hour: Times, Drink Specials & Menu (2027)" fallback
  * @param {string} name
  * @param {string} town
  * @param {string} hhStart
@@ -150,43 +180,42 @@ export function buildSpotSeo(name, town, hhStart, hhEnd, deals, category = "", s
   const realDeals = verifiedDeals(deals);
   const hasHours = Boolean(hhStart && hhEnd);
   const cat = (category || "spot").toLowerCase();
-  const hook = dealHook(deals);
-  const year = new Date().getFullYear();
   const seoName = (slug && SEO_NAME_BY_SLUG[slug]) || name;
+  // Drop trailing ", Wine Bar" style category suffixes when titles overflow.
+  const shortName = String(seoName)
+    .replace(/\s*[,–—]\s*(wine bar|cocktail bar|restaurant|taproom|brewpub)\s*$/i, "")
+    .trim() || seoName;
   const schedule = scheduleSnippet(hhDays, hhStart, hhEnd);
   const citySuffix = town && !nameIncludesTown(seoName, town) ? town : "";
+  const names = shortName !== seoName ? [seoName, shortName] : [seoName];
 
-  // Template: "<Name> Happy Hour Times & Deals | <City>" (+ day/hours when ≤60).
-  const timesDealsCity = citySuffix
-    ? `${seoName} Happy Hour Times & Deals | ${citySuffix}`
-    : `${seoName} Happy Hour Times & Deals`;
-  const withScheduleCity =
-    schedule && citySuffix
-      ? `${seoName} Happy Hour | ${schedule} | ${citySuffix}`
-      : "";
-  const withScheduleOnly = schedule ? `${seoName} Happy Hour | ${schedule}` : "";
-  const timesDealsSchedule =
-    schedule && !citySuffix ? `${seoName} Happy Hour Times & Deals | ${schedule}` : "";
+  const candidates = [];
+  for (const n of names) {
+    const withCity = citySuffix && !nameIncludesTown(n, town) ? `${n} ${citySuffix}` : n;
+    if (schedule) {
+      candidates.push(`${withCity} Happy Hour: ${schedule} & Specials (${SERP_YEAR})`);
+      if (withCity !== n) candidates.push(`${n} Happy Hour: ${schedule} & Specials (${SERP_YEAR})`);
+    }
+  }
+  for (const n of names) {
+    const withCity = citySuffix && !nameIncludesTown(n, town) ? `${n} ${citySuffix}` : n;
+    candidates.push(`${withCity} Happy Hour: Times, Drink Specials & Menu (${SERP_YEAR})`);
+    if (withCity !== n) {
+      candidates.push(`${n} Happy Hour: Times, Drink Specials & Menu (${SERP_YEAR})`);
+    }
+  }
+  candidates.push(`${shortName} Happy Hour (${SERP_YEAR})`);
 
-  let title;
-  if (withScheduleCity && withScheduleCity.length <= 60) {
-    title = withScheduleCity;
-  } else if (timesDealsCity.length <= 60) {
-    title = timesDealsCity;
-  } else if (timesDealsSchedule && timesDealsSchedule.length <= 60) {
-    title = timesDealsSchedule;
-  } else if (withScheduleOnly && withScheduleOnly.length <= 60) {
-    title = withScheduleOnly;
-  } else if (hook && `${seoName} Happy Hour | ${hook}`.length <= 60) {
-    title = `${seoName} Happy Hour | ${hook}`;
-  } else {
-    title = (citySuffix ? `${seoName} Happy Hour | ${citySuffix}` : `${seoName} Happy Hour`).slice(
-      0,
-      60
-    );
+  let title = candidates.find((t) => t.length <= TITLE_MAX);
+  if (!title) {
+    const fallback = `${shortName} Happy Hour (${SERP_YEAR})`;
+    title =
+      fallback.length <= TITLE_MAX
+        ? fallback
+        : fallback.slice(0, TITLE_MAX - 1).replace(/\s+\S*$/, "") + "…";
   }
 
-  // Meta: concrete deals/days/times when known; graceful fallback when missing.
+  // Meta: lead with verified days/times + real deals; honest fallback when missing.
   let desc;
   const place = !town
     ? seoName
@@ -200,16 +229,16 @@ export function buildSpotSeo(name, town, hhStart, hhEnd, deals, category = "", s
       ? abbreviateDays(hhDays)
       : "");
   if (realDeals.length && when) {
-    desc = `${place} happy hour (${when}): ${realDeals.slice(0, 3).join(", ")}. Map, phone & directions — updated ${year}.`;
+    desc = `${when} at ${place}: ${realDeals.slice(0, 3).join(", ")}. Map, phone & directions — updated ${SERP_YEAR}.`;
   } else if (realDeals.length) {
-    desc = `${place} happy hour — ${realDeals.slice(0, 3).join(", ")}. Location, map, phone & how to confirm today's specials. Updated ${year}.`;
+    desc = `${place} happy hour — ${realDeals.slice(0, 3).join(", ")}. Location, map & phone — updated ${SERP_YEAR}.`;
   } else if (when) {
-    desc = `${place}: happy hour ${when}. See current ${cat} drink & food specials, map pin, and directions — updated ${year}.`;
+    desc = `${place}: happy hour ${when}. Check current ${cat} drink & food specials, map pin, and directions — updated ${SERP_YEAR}.`;
   } else {
-    desc = `${place} happy hour — hours & deals vary. See location, map, phone, and how to confirm today's ${cat} specials. Updated ${year}.`;
+    desc = `${place} happy hour — verified times not listed yet. See location, map, phone, and how to confirm today's ${cat} specials (${SERP_YEAR}).`;
   }
-  if (desc.length > 155) {
-    desc = desc.slice(0, 152).replace(/\s+\S*$/, "") + "…";
+  if (desc.length > DESC_MAX) {
+    desc = desc.slice(0, DESC_MAX - 1).replace(/\s+\S*$/, "") + "…";
   }
 
   const ogTitle = title;
