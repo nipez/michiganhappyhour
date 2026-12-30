@@ -1,0 +1,905 @@
+{
+  "summary": {
+    "verified_date": "2026-12-17",
+    "total": 44,
+    "by_city": {
+      "traverse-city": 8,
+      "grand-rapids": 24,
+      "detroit": 12
+    },
+    "target": "15 to 25 per city",
+    "target_met": {
+      "traverse-city": false,
+      "grand-rapids": true,
+      "detroit": false
+    },
+    "by_category": {
+      "traverse-city": {
+        "burger-deal": 1,
+        "dinner-special": 1,
+        "lunch-special": 5,
+        "combo": 1
+      },
+      "grand-rapids": {
+        "burger-deal": 9,
+        "combo": 1,
+        "dinner-special": 11,
+        "lunch-special": 2,
+        "kids-eat-free": 1
+      },
+      "detroit": {
+        "burger-deal": 5,
+        "lunch-special": 3,
+        "dinner-special": 3,
+        "taco-tuesday": 1
+      }
+    },
+    "specialty_pages": {
+      "/deals/burger-deals-traverse-city/": {
+        "verified": 1,
+        "note": "Only 7 Monks Burger Mondays $10 with fries is a verified TC burger deal under $15. Not enough for a standalone page on its own; show it on /deals/traverse-city/ or hold the page."
+      },
+      "/deals/taco-tuesday-traverse-city/": {
+        "verified": 0,
+        "launch": false
+      },
+      "/deals/taco-tuesday-grand-rapids/": {
+        "verified": 0,
+        "launch": false,
+        "note": "Only per-taco prices found."
+      },
+      "/deals/taco-tuesday-detroit/": {
+        "verified": 1,
+        "launch": false,
+        "note": "Nuevo Seoul 3 tacos $10 only."
+      },
+      "kids-eat-free": {
+        "verified": 1,
+        "launch": false,
+        "note": "Rio Grand Steakhouse Sunday, GR."
+      }
+    }
+  },
+  "deals": [
+    {
+      "venue_slug": "7-monks-taproom-traverse-city",
+      "restrictions": "Drink not included.",
+      "notes": "Menu lists the double smash at $16.50 regular price. Fall 2026 promo graphic: https://www.7monkstap.com/wp-content/uploads/2016/08/7Monks_BurgerMondays_Fall2026-WEB.jpg. Best fit for the under-$15 burger page.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "7 Monks Taproom",
+      "city": "traverse-city",
+      "area_label": "Traverse City",
+      "deal_title": "Burger Mondays",
+      "category": "burger-deal",
+      "price": "$10",
+      "whats_included": "Greasy Spoon Double Smash Burger (two smashed beef patties) with shoestring fries. The happy hour page also lists the Falafel Burger or Hot Honey Fried Chicken Sandwich with fries at $10.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "3:00 pm to 10:00 pm (listed Mondays Dec 7, 14, 21, 28 2026 and Jan 4 2027)",
+      "source_url": "https://www.7monkstap.com/traverse-city/happy-hour/"
+    },
+    {
+      "venue_slug": "7-monks-taproom-traverse-city",
+      "restrictions": "",
+      "notes": "Menu marks the bowl Wednesday only at $10. Graphic: https://www.7monkstap.com/wp-content/uploads/2016/08/Unbelieva-Bowl-Wednesdays-WEB.jpg. Not a burger.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "7 Monks Taproom",
+      "city": "traverse-city",
+      "area_label": "Traverse City",
+      "deal_title": "Unbelieva-Bowl Wednesdays",
+      "category": "dinner-special",
+      "price": "$10",
+      "whats_included": "Unbelieva-Bowl: kimchi fried rice with gochugaru pork, salted cabbage, scallion, toasted sesame, fried egg.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "Wednesday (promo calls it the monthly bowl feature for $10 every Wednesday)",
+      "source_url": "https://www.7monkstap.com/traverse-city/menu-desktop/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Shareable pizza; days of week not limited on the page.",
+      "notes": "Same page also lists $2.00 off subs at lunch. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Dino's Pizza",
+      "city": "traverse-city",
+      "area_label": "Traverse City",
+      "deal_title": "Lunch Special: Medium 2-topping pizza plus 20 oz Coke",
+      "category": "lunch-special",
+      "price": "$13.99",
+      "whats_included": "1 medium 2-topping pizza plus 1 20 oz Coke.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "time_window": "Daily, noon to 4:00 pm",
+      "source_url": "https://www.tcdinospizza.com/newpage"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Sized for two people.",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Dino's Pizza",
+      "city": "traverse-city",
+      "area_label": "Traverse City",
+      "deal_title": "Lunch Special: Large 2-topping pizza plus two 20 oz Cokes",
+      "category": "lunch-special",
+      "price": "$17.99",
+      "whats_included": "1 large 2-topping pizza plus 2 20 oz Cokes.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "time_window": "Daily, noon to 4:00 pm",
+      "source_url": "https://www.tcdinospizza.com/newpage"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Standing lunch menu rather than a discount night. Example: Chicken Chow Mein $11.50 at lunch vs Sesame Chicken $15.95 on the dinner menu. Not in /api/venues. Borderline for 'deal' labeling.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "China Fair",
+      "city": "traverse-city",
+      "area_label": "Traverse City",
+      "deal_title": "Lunch menu combinations",
+      "category": "lunch-special",
+      "price": "from $11.50",
+      "whats_included": "Lunch entrees/combinations; combinations come with white rice or Chinese fried rice and an egg roll (per dinner menu wording for combinations).",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "time_window": "11:00 am to 4:00 pm (Sunday lunch starts 11:30 am)",
+      "source_url": "https://tcchinafair.com/lunch-menu"
+    },
+    {
+      "venue_slug": "minervas-traverse-city",
+      "restrictions": "",
+      "notes": "Days not stated on the menu page; confirm before showing day filters. Standing lunch menu item.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Minervas",
+      "city": "traverse-city",
+      "area_label": "Traverse City",
+      "deal_title": "Pick 2 Lunch",
+      "category": "lunch-special",
+      "price": "$14.50",
+      "whats_included": "One lunch-sized portion from each group: (1) 1/2 TC chicken salad, 1/2 reuben, grilled cheese, or 1/2 BLT; (2) house chop salad, caesar salad, white chicken chili, soup of the day, or fruit.",
+      "days": [],
+      "time_window": "Lunch (specific hours not captured)",
+      "source_url": "https://www.minervasrestaurants.com/traverse-city-menus/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Grinder is charged at regular price; the deal is the free chips and drink.",
+      "notes": "Grinder prices from menu images https://www.tcmancinos.com/grinders.html (Jan 2026): 8-inch Italian $10.69, Club $10.69, Turkey $9.99, Ham & Cheese $8.69, Pizza $9.39, Seafood $11.99. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Mancino's Pizza & Grinders of Traverse City",
+      "city": "traverse-city",
+      "area_label": "Traverse City (Chum's Corner, 841 US-31 South)",
+      "deal_title": "Weekday 8-inch Grinder Special with free chips and fountain pop",
+      "category": "lunch-special",
+      "price": "$8.69 to $11.99 (8-inch grinder of the day, regular price)",
+      "whats_included": "8-inch grinder of the day plus free chips and fountain pop. Mon Italian, Tue Club, Wed Turkey, Thu Ham & Cheese, Fri Pizza or Seafood.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "time_window": "11:00 am to 3:00 pm",
+      "source_url": "https://www.tcmancinos.com/specials.html"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Extra charge for premium toppings. Shareable.",
+      "notes": "From the all-day pizza specials flyer on the specials page. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Mancino's Pizza & Grinders of Traverse City",
+      "city": "traverse-city",
+      "area_label": "Traverse City (Chum's Corner, 841 US-31 South)",
+      "deal_title": "All Day Pizza Special: 12-inch 2-topping plus garlic bread nuggets",
+      "category": "combo",
+      "price": "$13.99 plus tax",
+      "whats_included": "12-inch medium 2-topping pizza plus 12 garlic bread nuggets with sauce or ranch.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "time_window": "All day",
+      "source_url": "https://www.tcmancinos.com/specials.html"
+    },
+    {
+      "venue_slug": "7-monks-taproom-grand-rapids",
+      "restrictions": "Drink not included.",
+      "notes": "GR menu lists the double smash at $15.50 with fries.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "7 Monks Taproom",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Burger Mondays",
+      "category": "burger-deal",
+      "price": "$10",
+      "whats_included": "Greasy Spoon Double Smash Burger, Falafel Burger, or Hot Honey Fried Chicken Sandwich, all served with fries.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "Monday",
+      "source_url": "https://www.7monkstap.com/grand-rapids/happy-hour/"
+    },
+    {
+      "venue_slug": "hopcat-grand-rapids",
+      "restrictions": "",
+      "notes": "/api/venues lists '$8 BYO burgers' for this venue; live page shows $9 for the Thursday combo. Update the venue record separately if desired.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "HopCat",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Thursday burger, fries and draft",
+      "category": "burger-deal",
+      "price": "$9",
+      "whats_included": "Single patty burger, Cosmik Fries and any draft.",
+      "days": [
+        "Thu"
+      ],
+      "time_window": "3 pm to 6 pm",
+      "source_url": "https://www.hopcat.com/grand-rapids"
+    },
+    {
+      "venue_slug": "rezervoir-lounge-grand-rapids",
+      "restrictions": "",
+      "notes": "Checked on the dated specials calendar (Monday Dec 21, 2026 listing).",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Rezervoir Lounge",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (Creston)",
+      "deal_title": "Pizza & Pint Monday",
+      "category": "combo",
+      "price": "$13",
+      "whats_included": "Small 3-topping pizza and a happy hour drink.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "3 to 7 PM",
+      "source_url": "https://rezlounge.com/grand-rapids-creston-rezervoir-lounge-happy-hours-specials"
+    },
+    {
+      "venue_slug": "rezervoir-lounge-grand-rapids",
+      "restrictions": "",
+      "notes": "Checked on the dated specials calendar (Wednesday Dec 23, 2026 listing).",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Rezervoir Lounge",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (Creston)",
+      "deal_title": "Burger Wednesday",
+      "category": "burger-deal",
+      "price": "$14",
+      "whats_included": "Choice of 1 of 6 burgers and a happy hour drink.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "3 to 6 PM",
+      "source_url": "https://rezlounge.com/grand-rapids-creston-rezervoir-lounge-happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "In-house only.",
+      "notes": "Page also lists a Traditional Spaghetti Special $8.45 and 16-inch pepperoni pizza $9.99 on Monday. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Fred's Italian Restaurant",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (Northview Heights)",
+      "deal_title": "Monday Spaghetti Night",
+      "category": "dinner-special",
+      "price": "$7.45 plus tax",
+      "whats_included": "Spaghetti night special.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "Monday",
+      "source_url": "https://fredsitalian.net/grand-rapids-fred-s-italian-restaurant-happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Fred's Italian Restaurant",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (Northview Heights)",
+      "deal_title": "Tuesday Lasagna Special",
+      "category": "dinner-special",
+      "price": "$10.99",
+      "whats_included": "Lasagna special (16-inch pepperoni pizza $9.99 also listed).",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Tuesday",
+      "source_url": "https://fredsitalian.net/grand-rapids-fred-s-italian-restaurant-happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Dine-in only.",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Fred's Italian Restaurant",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (Northview Heights)",
+      "deal_title": "Wednesday Burger and Fries",
+      "category": "burger-deal",
+      "price": "$10",
+      "whats_included": "Burger and fries.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "Wednesday",
+      "source_url": "https://fredsitalian.net/grand-rapids-fred-s-italian-restaurant-happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Dine-in only.",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Fred's Italian Restaurant",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (Northview Heights)",
+      "deal_title": "Thursday Sampler Platter",
+      "category": "dinner-special",
+      "price": "$10.99",
+      "whats_included": "Sampler platter of lasagna, manicotti and cannelloni.",
+      "days": [
+        "Thu"
+      ],
+      "time_window": "11 AM to 10 PM",
+      "source_url": "https://fredsitalian.net/grand-rapids-fred-s-italian-restaurant-happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Pick up only.",
+      "notes": "Ada location. Do not attach to vitale-s-sports-bar-grand-rapids unless confirmed to be the same venue.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Vitale's of Ada",
+      "city": "grand-rapids",
+      "area_label": "Ada (Grand Rapids area)",
+      "deal_title": "Weekday lunch 9-inch 2-item pizza",
+      "category": "lunch-special",
+      "price": "$5.99",
+      "whats_included": "9-inch 2-item pizza.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "time_window": "11 AM to 3 PM",
+      "source_url": "https://vitalesada.com/happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Not in /api/venues. Meatloaf Monday is 50% off with no price, not included.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "123 Tavern",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Burger Night",
+      "category": "burger-deal",
+      "price": "$15",
+      "whats_included": "Classic Smash Burger and a brew.",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Tuesday",
+      "source_url": "https://123gr.com"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Lunch specials 'starting at $8.95' also advertised but details not readable; not included. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Charlie's Bar & Grille",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (North Park)",
+      "deal_title": "Monday small wet burrito",
+      "category": "dinner-special",
+      "price": "$10.95",
+      "whats_included": "Small wet burrito.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "Daily special (hours Mon to Sat 11 AM to 9 PM)",
+      "source_url": "https://charliesbarandgrille.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Lunch specials 'starting at $8.95' also advertised but details not readable; not included. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Charlie's Bar & Grille",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (North Park)",
+      "deal_title": "Tuesday burger and beer",
+      "category": "burger-deal",
+      "price": "$10.95",
+      "whats_included": "Burger and beer.",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Daily special (hours Mon to Sat 11 AM to 9 PM)",
+      "source_url": "https://charliesbarandgrille.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Lunch specials 'starting at $8.95' also advertised but details not readable; not included. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Charlie's Bar & Grille",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (North Park)",
+      "deal_title": "Wednesday all-you-can-eat fish and chips",
+      "category": "dinner-special",
+      "price": "$15.95",
+      "whats_included": "All-you-can-eat fish and chips.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "Daily special (hours Mon to Sat 11 AM to 9 PM)",
+      "source_url": "https://charliesbarandgrille.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Lunch specials 'starting at $8.95' also advertised but details not readable; not included. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Charlie's Bar & Grille",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (North Park)",
+      "deal_title": "Thursday 6 oz sizzler dinner",
+      "category": "dinner-special",
+      "price": "$14.95",
+      "whats_included": "6 oz sizzler dinner.",
+      "days": [
+        "Thu"
+      ],
+      "time_window": "Daily special (hours Mon to Sat 11 AM to 9 PM)",
+      "source_url": "https://charliesbarandgrille.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Tuesday $5 tacos and Thursday 99 cent wings are per item, not listed as meal deals. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Noco Provisions",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Monday Burgers & Brews",
+      "category": "burger-deal",
+      "price": "$15",
+      "whats_included": "Burger and a pint.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "Monday",
+      "source_url": "https://nocogr.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Listed for Dec 17, 24, 31 2026. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Long Road Distillers",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids (537 Leonard St NW)",
+      "deal_title": "Thursday Burger Special with unlimited fries",
+      "category": "burger-deal",
+      "price": "$15",
+      "whats_included": "Choice of burger, a draft cocktail and unlimited fries.",
+      "days": [
+        "Thu"
+      ],
+      "time_window": "Open to close (listed Thu to Fri 4 to 11)",
+      "source_url": "https://longroaddistillers.com/events/list/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Price is for two diners.",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Rio Grand Steakhouse",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Monday and Tuesday two dinners for $28",
+      "category": "dinner-special",
+      "price": "$28 for two",
+      "whats_included": "Two dinners, each with choice of one side.",
+      "days": [
+        "Mon",
+        "Tue"
+      ],
+      "time_window": "Monday and Tuesday",
+      "source_url": "https://riograndsteakhouse.com/daily-specials/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Dine-in.",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Rio Grand Steakhouse",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Wednesday all-you-can-eat pork ribs",
+      "category": "dinner-special",
+      "price": "$23.99",
+      "whats_included": "All-you-can-eat pork ribs with steak fries and coleslaw.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "Wednesday",
+      "source_url": "https://riograndsteakhouse.com/daily-specials/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "With purchase of each adult entree.",
+      "notes": "Only kids-eat-free deal confirmed on a restaurant site. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Rio Grand Steakhouse",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Sunday kids eat free",
+      "category": "kids-eat-free",
+      "price": "Free",
+      "whats_included": "Free meal from the kids menu.",
+      "days": [
+        "Sun"
+      ],
+      "time_window": "Sunday",
+      "source_url": "https://riograndsteakhouse.com/daily-specials/"
+    },
+    {
+      "venue_slug": "vander-mill-grand-rapids-grand-rapids",
+      "restrictions": "",
+      "notes": "Weekly specials on the Grand Rapids food menu.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Vander Mill Grand Rapids",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Tuesday burger and pint",
+      "category": "burger-deal",
+      "price": "$14",
+      "whats_included": "Burger and a pint.",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Starting 6 pm",
+      "source_url": "https://vandermill.com/food-menu/"
+    },
+    {
+      "venue_slug": "vander-mill-grand-rapids-grand-rapids",
+      "restrictions": "",
+      "notes": "Kids pay $5, not free, so not kids-eat-free. Confirm exact menu URL.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Vander Mill Grand Rapids",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Wednesday kids eat for $5",
+      "category": "dinner-special",
+      "price": "$5",
+      "whats_included": "Kids meal.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "All day",
+      "source_url": "https://vandermill.com/food-menu/"
+    },
+    {
+      "venue_slug": "vander-mill-grand-rapids-grand-rapids",
+      "restrictions": "",
+      "notes": "Confirm exact menu URL.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Vander Mill Grand Rapids",
+      "city": "grand-rapids",
+      "area_label": "Grand Rapids",
+      "deal_title": "Friday lunch specials",
+      "category": "lunch-special",
+      "price": "$12 select sandwiches, $10 select salads",
+      "whats_included": "Select sandwiches or select salads.",
+      "days": [
+        "Fri"
+      ],
+      "time_window": "11 am to 2 pm",
+      "source_url": "https://vandermill.com/food-menu/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "PDF path is dated 2025/10 but is linked from the current GR location page. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Peppino's Sports Grille",
+      "city": "grand-rapids",
+      "area_label": "Downtown Grand Rapids",
+      "deal_title": "Monday 10-inch one-topping pizza",
+      "category": "dinner-special",
+      "price": "$3.99",
+      "whats_included": "10-inch one-topping pizza.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "6 PM to 11 PM",
+      "source_url": "https://www.peppinospizza.com/wp-content/uploads/2025/10/peppinos-pizza-downtown-daily-specials-menu.pdf"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Same PDF caveat.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Peppino's Sports Grille",
+      "city": "grand-rapids",
+      "area_label": "Downtown Grand Rapids",
+      "deal_title": "Wednesday one-topping deep dish pizza",
+      "category": "dinner-special",
+      "price": "$9.99",
+      "whats_included": "One-topping deep dish pizza.",
+      "days": [
+        "Wed"
+      ],
+      "time_window": "6 PM to 11 PM",
+      "source_url": "https://www.peppinospizza.com/wp-content/uploads/2025/10/peppinos-pizza-downtown-daily-specials-menu.pdf"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Dine-in only.",
+      "notes": "From December 2026 flyers on the Detroit location page. /api/venues only has Hamlin Pub Flint.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Hamlin Pub",
+      "city": "detroit",
+      "area_label": "Downtown Detroit (313 Park Ave)",
+      "deal_title": "Tuesday Burger & Brew",
+      "category": "burger-deal",
+      "price": "$9.99",
+      "whats_included": "Angus burger with lettuce, tomato, onions, pickles and fries, plus a 12 oz domestic beer or soda.",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Tuesday",
+      "source_url": "https://hamlinpubs.com/locations/detroit/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "December 2026 flyer.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Hamlin Pub",
+      "city": "detroit",
+      "area_label": "Downtown Detroit (313 Park Ave)",
+      "deal_title": "Weekday lunch special: Chicken & Brew or Burger & Brew",
+      "category": "lunch-special",
+      "price": "$10.99",
+      "whats_included": "Chicken & Brew or Burger & Brew.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "time_window": "11 AM to 2 PM",
+      "source_url": "https://hamlinpubs.com/locations/detroit/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Dine-in or carryout.",
+      "notes": "December 2026 flyer.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Hamlin Pub",
+      "city": "detroit",
+      "area_label": "Downtown Detroit (313 Park Ave)",
+      "deal_title": "Friday perch dinner",
+      "category": "dinner-special",
+      "price": "$13.99",
+      "whats_included": "Half pound hand-breaded Zander perch with fries.",
+      "days": [
+        "Fri"
+      ],
+      "time_window": "Friday",
+      "source_url": "https://hamlinpubs.com/locations/detroit/"
+    },
+    {
+      "venue_slug": "hopcat-detroit-detroit",
+      "restrictions": "",
+      "notes": "",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "HopCat Detroit",
+      "city": "detroit",
+      "area_label": "Detroit",
+      "deal_title": "Thursday burger, fries and draft",
+      "category": "burger-deal",
+      "price": "$9",
+      "whats_included": "Single patty burger, Cosmik Fries and any draft.",
+      "days": [
+        "Thu"
+      ],
+      "time_window": "3 to 6 pm",
+      "source_url": "https://www.hopcat.com/detroit/home"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "Excludes birria.",
+      "notes": "Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Nuevo Seoul",
+      "city": "detroit",
+      "area_label": "Detroit",
+      "deal_title": "Taco Tuesday: 3 tacos for $10",
+      "category": "taco-tuesday",
+      "price": "$10",
+      "whats_included": "3 tacos.",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Tuesday",
+      "source_url": "https://eatatnuevoseoul.com/taco-tuesday"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Day mapping inferred from page order: tabs MONDAY to FRIDAY precede the specials in the same order (salads, gyros with fries, large pizzas half off, wraps, burger/fries/soda). Confirm the tab mapping before publishing. Wednesday half-off large pizzas has no fixed price and is not listed. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Niki's Pizza",
+      "city": "detroit",
+      "area_label": "Detroit (Greektown/Bricktown, 735 Beaubien)",
+      "deal_title": "Monday salads",
+      "category": "lunch-special",
+      "price": "$10",
+      "whats_included": "Salads.",
+      "days": [
+        "Mon"
+      ],
+      "time_window": "Monday special",
+      "source_url": "https://nikispizzadetroit.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Day mapping inferred from page order: tabs MONDAY to FRIDAY precede the specials in the same order (salads, gyros with fries, large pizzas half off, wraps, burger/fries/soda). Confirm the tab mapping before publishing. Wednesday half-off large pizzas has no fixed price and is not listed. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Niki's Pizza",
+      "city": "detroit",
+      "area_label": "Detroit (Greektown/Bricktown, 735 Beaubien)",
+      "deal_title": "Tuesday gyros with fries",
+      "category": "dinner-special",
+      "price": "$10",
+      "whats_included": "Gyros with fries.",
+      "days": [
+        "Tue"
+      ],
+      "time_window": "Tueday special",
+      "source_url": "https://nikispizzadetroit.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Day mapping inferred from page order: tabs MONDAY to FRIDAY precede the specials in the same order (salads, gyros with fries, large pizzas half off, wraps, burger/fries/soda). Confirm the tab mapping before publishing. Wednesday half-off large pizzas has no fixed price and is not listed. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Niki's Pizza",
+      "city": "detroit",
+      "area_label": "Detroit (Greektown/Bricktown, 735 Beaubien)",
+      "deal_title": "Thursday wraps",
+      "category": "dinner-special",
+      "price": "$10",
+      "whats_included": "Wraps.",
+      "days": [
+        "Thu"
+      ],
+      "time_window": "Thursday special",
+      "source_url": "https://nikispizzadetroit.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Day mapping inferred from page order: tabs MONDAY to FRIDAY precede the specials in the same order (salads, gyros with fries, large pizzas half off, wraps, burger/fries/soda). Confirm the tab mapping before publishing. Wednesday half-off large pizzas has no fixed price and is not listed. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Niki's Pizza",
+      "city": "detroit",
+      "area_label": "Detroit (Greektown/Bricktown, 735 Beaubien)",
+      "deal_title": "Friday burger, fries and soda",
+      "category": "burger-deal",
+      "price": "$12",
+      "whats_included": "1/2 lb burger, fries and soda.",
+      "days": [
+        "Fri"
+      ],
+      "time_window": "Friday special",
+      "source_url": "https://nikispizzadetroit.com/"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Metro Detroit, label Royal Oak. Tuesday $4 tacos are per taco, not listed. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Royal Oak Brewery",
+      "city": "detroit",
+      "area_label": "Royal Oak (metro Detroit)",
+      "deal_title": "$13 weekday lunch special",
+      "category": "lunch-special",
+      "price": "$13",
+      "whats_included": "Choice of 10 lunch entrees, each served with a beer, soda or iced tea.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "time_window": "11:30 AM to 2:00 PM",
+      "source_url": "https://royaloakbrewery.com/royal-oak-downtown-royal-oak-royal-oak-brewery-happy-hours-specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Shown on the specials calendar for the week of Dec 17 to 23, 2026. Metro, label Ferndale. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Nopal Family Mexican",
+      "city": "detroit",
+      "area_label": "Ferndale (metro Detroit)",
+      "deal_title": "Cheeseburger and fries",
+      "category": "burger-deal",
+      "price": "$10",
+      "whats_included": "Cheeseburger and fries.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "time_window": "All day, every day",
+      "source_url": "https://nopalfamilymexicanferndale.com/specials"
+    },
+    {
+      "venue_slug": null,
+      "restrictions": "",
+      "notes": "Happy hour food item; fries not stated, so do not present as a burger-and-fries combo. Not in /api/venues.",
+      "verified_date": "2026-12-17",
+      "restaurant_name": "Parlay Detroit",
+      "city": "detroit",
+      "area_label": "Downtown Detroit",
+      "deal_title": "Happy hour Parlay Burger",
+      "category": "burger-deal",
+      "price": "$12",
+      "whats_included": "Parlay Burger (double burger). Fries not stated.",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "time_window": "3 to 6 PM",
+      "source_url": "https://www.parlaydetroit.com/downtown-detroit-happy-hour"
+    }
+  ]
+}
