@@ -90,6 +90,7 @@ const STATIC = [
   { loc: "/blog/grand-rapids-neighborhood-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/ann-arbor-neighborhood-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/bay-city-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
+  { loc: "/blog/saginaw-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/tri-cities-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/port-huron-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
   { loc: "/blog/charlevoix-petoskey-happy-hour-guide", priority: "0.75", changefreq: "weekly" },
